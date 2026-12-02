@@ -1,4 +1,6 @@
-# Storyboard — Sans rien retenir (≈ 75 s, provisoire)
+# Storyboard — Sans rien retenir
+
+> Les temps ci-dessous sont ceux de l'animation. La vidéo finale (64,5 s) les recale sur la voix de John via la table `WARP`.
 
 Format 1080 × 1920, 9:16, 30 i/s, MP4 H.264 sans piste audio. Motion design entièrement généré par le code de `animation/` (aucune banque d'images, aucun visage). Repères estimés pour ≈ 70 s de voix ; recalage sur l'enregistrement de John via la table `WARP` de `animation.html`.
 

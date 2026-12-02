@@ -1,9 +1,16 @@
 # Rapport de production
 
-- Durée : ≈ 75 s proposée (≈ 70 s de voix + ≈ 5 s de visuel final), **à confirmer par John** / recaler sur son enregistrement.
-- Format : vertical 9:16, 1080 × 1920, 30 i/s ; MP4 H.264, yuv420p ; aucune piste audio.
-- Revue Claude : `06-claude-review.md`. Voix off : `07-final-voiceover.md`. Storyboard : `10-storyboard.md`.
-- Animation : `animation/animation.html` (motion design en code), rendue par `animation/render.js` (Playwright + ffmpeg) ou par le workflow GitHub « Rendu vidéo ».
-- Direction artistique : palette bleu profond, turquoise, or doux, cuivre, blanc ; Cormorant Garamond et Montserrat Light (SIL OFL), dans `animation/fonts/`.
-- État : rendu de travail sur repères estimés. Rendu final après réception de l'enregistrement de John.
-- Validation éditoriale finale : John.
+- Durée : **64,5 s** (59,5 s de voix + 5 s de visuel final), calée sur l'enregistrement ElevenLabs de John du 02/12/2026 (`animation/voix-off.mp3`, voix « Louis », modèle v3).
+- Calage : silences mesurés automatiquement (ffmpeg silencedetect), table `WARP` dans `animation/animation.html`. Un décalage de quelques dixièmes de seconde reste possible ; il se corrige dans Canva en glissant la piste voix.
+- Format : vertical 9:16, 1080 × 1920, 30 i/s ; MP4 H.264, yuv420p.
+- Audio : aucune piste audio dans `export/003-engagement-et-devotion.mp4` (vérifié, voir `export/controle-technique.txt`).
+- Version avec voix (contrôle) : `export/003-engagement-et-devotion-avec-voix.mp4` (AAC). La version silencieuse reste la référence pour Canva.
+- Images : 6 visuels fournis par John (`animation/visuels/`, 1440 × 2560), vérifiés : sans texte, sans visage, sans main. Motion design conservé pour les ruptures (« PLUS TARD ? », balance donner ⇄ recevoir) et les éléments de lumière.
+- Revue Claude : `06-claude-review.md`. Voix off : `07-final-voiceover.md`. Storyboard : `10-storyboard.md`. Brief images : `11-brief-visuels.md`.
+- Polices : Cormorant Garamond et Montserrat (SIL OFL), dans `animation/fonts/`.
+
+## Contrôle qualité
+- Fidélité : idées de la source conservées, formulations et progression propres à HumanKind Rising.
+- Écart d'enregistrement : le modèle v3 ignore les balises `<break>` ; ses pauses naturelles conviennent, la voix fait 59,5 s au lieu des ≈ 70 s estimées. Durée de la vidéo ajustée en conséquence.
+- La lune de `demi_lune` est un croissant (léger écart avec le brief), sans incidence.
+- Validation éditoriale finale et publication : John.

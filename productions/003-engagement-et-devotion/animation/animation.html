@@ -18,7 +18,7 @@
 // Animation déterministe : renderFrame(t) dessine l'image à l'instant t (secondes).
 // Métaphore directrice : l'eau retenue → la rivière qui se donne → le soleil qui rayonne sans s'épuiser.
 // Repères provisoires (voix estimée à ≈ 70 s). Recaler WARP sur l'enregistrement de John.
-const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 75;  // ≈ 70 s de voix + 5 s de visuel final
+const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 64.5;  // 59,5 s de voix (enregistrement ElevenLabs de John) + 5 s de visuel final
 const C = {
   deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0],
   turq: [64, 200, 196], turqSoft: [120, 220, 214],
@@ -337,7 +337,7 @@ function sceneRadiate(t) {
   });
   // le centre : toujours entier
   const pulse = 1 + 0.04 * Math.sin(t * 1.6);
-  const coreA = a * (has("rayons") ? lerp(0.4, 1, ss(52.5, 55, t)) : 1);
+  const coreA = a * (has("rayons") ? lerp(0.4, 1, ss(52.5, 55, t)) : 1) * (has("ocean") ? 1 - ss(52.6, 55.2, t) : 1);  // le soleil de l'image prend le relais
   const rg = ctx.createRadialGradient(sx, sy, 0, sx, sy, 260 * pulse);
   rg.addColorStop(0, rgba(C.white, 0.95 * coreA)); rg.addColorStop(0.18, rgba(C.gold, 0.85 * coreA)); rg.addColorStop(0.5, rgba(C.copper, 0.25 * coreA)); rg.addColorStop(1, rgba(C.copper, 0));
   ctx.fillStyle = rg; ctx.fillRect(sx - 300, sy - 300, 600, 600);
@@ -422,8 +422,10 @@ function lessons(t) {
 }
 
 // ---------- calage sur la voix off ----------
-// [temps voix, temps animation]. Identité tant que l'enregistrement de John n'est pas reçu.
-const WARP = [[0, 0], [75, 75]];
+// [temps voix, temps animation]. Repères mesurés sur l'enregistrement de John (détection des silences, 02/12/2026).
+const WARP = [[0, 0], [2.5, 4.6], [11.7, 16.3], [15.4, 21.4], [22.6, 31.2], [24.4, 32.0], [25.6, 33.4], [26.8, 34.8],
+  [29.0, 35.6], [30.9, 39.1], [34.4, 42.0], [37.5, 45.5], [43.6, 52.1], [49.0, 59.0], [50.6, 61.0], [52.9, 61.7],
+  [54.3, 62.8], [57.0, 64.0], [59.4, 67.0], [64.5, 75]];
 function warp(t) {
   for (let i = 1; i < WARP.length; i++) if (t <= WARP[i][0]) {
     const [a0, b0] = WARP[i - 1], [a1, b1] = WARP[i];
