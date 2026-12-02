@@ -192,7 +192,7 @@ function camera(t) {
 
 // Plan 1 — le cercle à moitié tracé
 function sceneHalf(t) {
-  const a = ss(0.2, 1.2, t) * (1 - ss(4.2, 5.4, t));
+  const a = ss(0.2, 1.2, t) * (1 - ss(4.2, 5.4, t)) * (has("demi_lune") ? 0.45 : 1);
   if (a <= 0) return;
   const rad = 250, rot = -Math.PI / 2 + t * 0.06;
   const draw = easeIO(ss(0.3, 2.6, t));
@@ -337,11 +337,12 @@ function sceneRadiate(t) {
   });
   // le centre : toujours entier
   const pulse = 1 + 0.04 * Math.sin(t * 1.6);
+  const coreA = a * (has("rayons") ? lerp(0.4, 1, ss(52.5, 55, t)) : 1);
   const rg = ctx.createRadialGradient(sx, sy, 0, sx, sy, 260 * pulse);
-  rg.addColorStop(0, rgba(C.white, 0.95 * a)); rg.addColorStop(0.18, rgba(C.gold, 0.85 * a)); rg.addColorStop(0.5, rgba(C.copper, 0.25 * a)); rg.addColorStop(1, rgba(C.copper, 0));
+  rg.addColorStop(0, rgba(C.white, 0.95 * coreA)); rg.addColorStop(0.18, rgba(C.gold, 0.85 * coreA)); rg.addColorStop(0.5, rgba(C.copper, 0.25 * coreA)); rg.addColorStop(1, rgba(C.copper, 0));
   ctx.fillStyle = rg; ctx.fillRect(sx - 300, sy - 300, 600, 600);
   ctx.beginPath(); ctx.arc(sx, sy, 92 * pulse, 0, 6.283);
-  glowStroke(C.gold, 0.8 * a * (1 - up), 2.5, 24);
+  glowStroke(C.gold, 0.8 * coreA * (1 - up), 2.5, 24);
 }
 
 // Plan 8 — l'horizon, la mer, les reflets
