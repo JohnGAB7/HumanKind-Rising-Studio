@@ -14,12 +14,19 @@ on:
 permissions:
   contents: write
 
+# Un seul rendu à la fois par branche (évite deux dépôts de MP4 concurrents)
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
 
       - name: Choisir la production
         id: prod
@@ -94,4 +101,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$D"
           git commit -m "Rendu vidéo ${{ steps.prod.outputs.name }} [skip ci]" || exit 0
+          git pull --rebase origin ${{ github.ref_name }}
           git push origin HEAD:${{ github.ref_name }}
