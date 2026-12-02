@@ -406,6 +406,20 @@ function ctaIcons(t, y) {
   });
 }
 
+// Signature finale : colombe 🕊️ + HUMANKIND RISING + POUR LA BEAUTÉ DE LA VIE
+const DOVE = new Image();
+const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
+function signature(t) {
+  const da = ss(67.4, 68.6, t);
+  if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
+    const s = 128 * lerp(0.9, 1, easeIO(da)), y = 1330 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
+    ctx.save(); ctx.globalAlpha = da; ctx.shadowColor = rgba(C.gold, 0.55 * da); ctx.shadowBlur = 30;
+    ctx.drawImage(DOVE, CX - s / 2, y - s / 2, s, s); ctx.restore();
+  }
+  text("HUMANKIND RISING", CX, 1450, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(68.0, 69.0, t), rise: 14, glow: 20 });
+  text("POUR LA BEAUTÉ DE LA VIE", CX, 1515, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(68.6, 69.6, t), rise: 10 });
+}
+
 // ---------- textes à l'écran (idées fortes, jamais la voix off) ----------
 function lessons(t) {
   words("À moitié ?", CX, 420, t, 1.2, 4.6, { size: 110, style: "italic" });
@@ -452,13 +466,9 @@ function renderFrame(t) {
   drawDust(t);
   sceneMarket(t);
   lessons(t);
-  // colombe, appel, signature
-  const da = ss(59.6, 61, t);
-  const dy = lerp(1150, 700, easeIO(ss(59.6, 66, t)));
-  dove(CX + 30 + Math.sin(t * 0.8) * 20, dy, lerp(0.7, 1.35, ss(59.6, 65.5, t)), Math.sin(t * 4.2), da);
+  // appel, puis signature : colombe 🕊️ (image de l'émoji) au-dessus du nom, en fondu doux
   ctaIcons(t, 1380);
-  text("HumanKind Rising", CX, 1440, { size: 82, alpha: ss(67.6, 68.6, t), rise: 16, glow: 26 });
-  text("POUR LA BEAUTÉ DE LA VIE", CX, 1530, { font: "Montserrat", weight: 300, size: 30, spacing: 10, color: C.gold, alpha: ss(68.2, 69.2, t) });
+  signature(t);
   const vg = ctx.createRadialGradient(CX, CY, 500, CX, CY, 1250);
   vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.45)");
   ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
@@ -469,7 +479,7 @@ function renderFrame(t) {
 window.DURATION = DURATION;
 window.renderFrame = renderFrame;
 window.prepare = async () => {};
-window.ready = Promise.all([...Object.keys(STILLS).map(loadStill),
+window.ready = Promise.all([doveReady,...Object.keys(STILLS).map(loadStill),
   document.fonts.load('400 80px "Cormorant"'),
   document.fonts.load('italic 400 80px "Cormorant"'),
   document.fonts.load('300 40px "Montserrat"'),
