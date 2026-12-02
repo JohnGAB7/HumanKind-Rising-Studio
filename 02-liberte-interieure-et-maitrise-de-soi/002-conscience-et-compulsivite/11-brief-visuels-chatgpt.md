@@ -25,4 +25,4 @@ Bonjour ChatGPT. Claude monte la vidéo (69 s, verticale) et a besoin de **6 ima
 
 ## Livraison
 
-Nommer les fichiers exactement comme ci-dessus (`.png` ou `.jpg`), puis John les dépose dans le dépôt, dossier `productions/002-conscience-et-compulsivite/animation/visuels/`, ou les envoie à Claude dans le fil de travail. Le rendu se relance alors automatiquement.
+Nommer les fichiers exactement comme ci-dessus (`.png` ou `.jpg`), puis John les dépose dans le dépôt, dossier `02-liberte-interieure-et-maitrise-de-soi/002-conscience-et-compulsivite/animation/visuels/`, ou les envoie à Claude dans le fil de travail. Le rendu se relance alors automatiquement.

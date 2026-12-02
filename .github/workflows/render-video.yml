@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
     inputs:
       production:
-        description: "Dossier de la production (ex. 002-conscience-et-compulsivite)"
+        description: "Production (ex. 002-conscience-et-compulsivite), cherchée dans les grands dossiers thématiques"
         required: true
         default: "002-conscience-et-compulsivite"
   push:
     paths:
-      - "productions/*/animation/**"
+      - "*/*/animation/**"
 
 permissions:
   contents: write
@@ -26,10 +26,13 @@ jobs:
         run: |
           P="${{ github.event.inputs.production }}"
           if [ -z "$P" ]; then
-            P=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null | grep -oP '^productions/\K[^/]+(?=/animation/)' | head -1)
+            P=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null | grep -oP '^[^/]+/\K[^/]+(?=/animation/)' | head -1)
           fi
           [ -z "$P" ] && P="002-conscience-et-compulsivite"
+          DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
+          [ -z "$DIR" ] && { echo "Production $P introuvable"; exit 1; }
           echo "name=$P" >> "$GITHUB_OUTPUT"
+          echo "dir=$DIR" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-node@v4
         with:
@@ -46,10 +49,10 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: node productions/${{ steps.prod.outputs.name }}/animation/footage.js
+        run: node ${{ steps.prod.outputs.dir }}/animation/footage.js
 
       - name: Rendre la vidéo
-        run: node productions/${{ steps.prod.outputs.name }}/animation/render.js --workers 4 --out "$PWD/${{ steps.prod.outputs.name }}.mp4" --frames-dir "$RUNNER_TEMP/frames"
+        run: node ${{ steps.prod.outputs.dir }}/animation/render.js --workers 4 --out "$PWD/${{ steps.prod.outputs.name }}.mp4" --frames-dir "$RUNNER_TEMP/frames"
 
       - name: Contrôle technique
         run: |
@@ -60,7 +63,7 @@ jobs:
 
       - name: Version avec voix off (si fournie)
         run: |
-          V="productions/${{ steps.prod.outputs.name }}/animation/voix-off.mp3"
+          V="${{ steps.prod.outputs.dir }}/animation/voix-off.mp3"
           if [ -f "$V" ]; then
             ffmpeg -y -loglevel error -i "${{ steps.prod.outputs.name }}.mp4" -i "$V" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -af apad -shortest -movflags +faststart "${{ steps.prod.outputs.name }}-avec-voix.mp4"
             ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name -of default=nw=1 "${{ steps.prod.outputs.name }}-avec-voix.mp4" | sed 's/^/avec-voix: /' >> controle.txt
@@ -76,7 +79,7 @@ jobs:
 
       - name: Déposer le MP4 dans le dossier de la production
         run: |
-          D="productions/${{ steps.prod.outputs.name }}/export"
+          D="${{ steps.prod.outputs.dir }}/export"
           mkdir -p "$D"
           mv "${{ steps.prod.outputs.name }}.mp4" "$D/"
           [ -f "${{ steps.prod.outputs.name }}-avec-voix.mp4" ] && mv "${{ steps.prod.outputs.name }}-avec-voix.mp4" "$D/"
