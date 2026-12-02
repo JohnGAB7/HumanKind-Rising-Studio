@@ -75,6 +75,13 @@ function text(str, x, y, { font = "Cormorant", size = 88, style = "normal", weig
   ctx.font = `${style} ${weight} ${size}px "${font}"`;
   ctx.letterSpacing = spacing + "px";
   ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  if (COVER > 0.05) {
+    const w = ctx.measureText(str).width * 0.75 + size;
+    ctx.save(); ctx.translate(x, y); ctx.scale(w / size, 1.1);
+    const vg = ctx.createRadialGradient(0, 0, 0, 0, 0, size);
+    vg.addColorStop(0, `rgba(4,10,22,${0.45 * alpha * COVER})`); vg.addColorStop(1, "rgba(4,10,22,0)");
+    ctx.fillStyle = vg; ctx.fillRect(-size, -size, size * 2, size * 2); ctx.restore();
+  }
   ctx.shadowColor = "rgba(0,0,0,0.6)"; ctx.shadowBlur = glow;
   ctx.fillStyle = rgba(color, alpha);
   ctx.fillText(str, x + spacing / 2, y + (1 - alpha) * rise);
@@ -107,6 +114,42 @@ function dot(x, y, r, c, a, blur = 12) {
   ctx.save(); ctx.shadowColor = rgba(c, a); ctx.shadowBlur = blur;
   ctx.fillStyle = rgba(c, a); ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); ctx.restore();
 }
+
+// ---------- images fournies (animation/visuels/), facultatives ----------
+// Chaque image fixe est animée (zoom lent, dérive, fondus). Sans image, le motion design seul est rendu.
+const STILLS = {
+  demi_lune: t => env(t, 0, 5.2, 0.01, 1.0),
+  bassin:    t => env(t, 4.4, 16.3, 1.2, 0.3),
+  riviere:   t => env(t, 21.2, 31.8, 1.4, 1.0),
+  berge:     t => env(t, 31.0, 39.1, 1.2, 0.5),
+  rayons:    t => env(t, 45.2, 54.0, 1.4, 1.8),
+  ocean:     t => env(t, 52.4, 80, 2.4, 0.01),
+};
+const SPAN = { demi_lune: [0, 5.2], bassin: [4.4, 16.3], riviere: [21.2, 31.8], berge: [31, 39.1], rayons: [45.2, 54], ocean: [52.4, 75] };
+const IMGS = {};
+const has = id => !!IMGS[id];
+function loadStill(id) {
+  const tryExt = exts => exts.length ? new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = `visuels/${id}.${exts[0]}`; })
+    .then(im => im || tryExt(exts.slice(1))) : Promise.resolve(null);
+  return tryExt(["jpg", "png", "jpeg", "webp"]).then(im => { if (im) IMGS[id] = im; });
+}
+function drawStills(t) {
+  let cover = 0;
+  Object.keys(STILLS).forEach((id, n) => {
+    const im = IMGS[id]; if (!im) return;
+    const a = STILLS[id](t); if (a <= 0) return;
+    const [s0, s1] = SPAN[id], k = clamp((t - s0) / (s1 - s0));
+    const z = 1.06 + 0.14 * easeIO(k);
+    const dx = Math.sin(k * 2.6 + n) * 36, dy = (id === "riviere" ? lerp(-60, 60, k) : lerp(24, -24, k));
+    const sc = Math.max(W / im.width, H / im.height);
+    ctx.save(); ctx.globalAlpha = a; ctx.translate(CX + dx, CY + dy); ctx.scale(z * sc, z * sc);
+    ctx.drawImage(im, -im.width / 2, -im.height / 2); ctx.restore();
+    cover = Math.max(cover, a);
+  });
+  ctx.fillStyle = rgba(C.night, 0.34 * cover); ctx.fillRect(0, 0, W, H);   // voile pour l'unité et la lisibilité
+  return cover;
+}
+let COVER = 0;
 
 // ---------- fond ----------
 const blackK = t => Math.max(ss(16.0, 16.5, t) * (1 - ss(20.9, 21.6, t)), ss(38.8, 39.3, t) * (1 - ss(45.0, 45.8, t)));
@@ -198,7 +241,7 @@ function sceneWater(t) {
     glowStroke(C.copper, 0.9, 4, 20);
     ctx.restore();
   }
-  ctx.save(); ctx.globalAlpha = a;
+  ctx.save(); ctx.globalAlpha = a * (has("riviere") && t > 22 ? 0.6 : 1);
   drops.forEach((d, i) => {
     if (i / NP > fill && t < 21.4) return;
     const [x, y, k] = dropPos(d, i, t);
@@ -277,7 +320,7 @@ function sceneMarket(t) {
 // Plan 7 — le centre qui rayonne sans s'épuiser, puis devient soleil (plan 8)
 function sunPos(t) { return [CX, lerp(CY, 1180, easeIO(ss(52.2, 56.5, t)))]; }
 function sceneRadiate(t) {
-  const a = ss(45.4, 46.6, t);
+  const a = ss(45.4, 46.6, t) * (has("ocean") ? 1 - 0.75 * ss(55, 59, t) : 1);
   if (a <= 0) return;
   const [sx, sy] = sunPos(t);
   const up = ss(52.5, 56, t);
@@ -303,6 +346,7 @@ function sceneRadiate(t) {
 
 // Plan 8 — l'horizon, la mer, les reflets
 function sceneHorizon(t) {
+  if (has("ocean")) return;
   const a = ss(52.6, 56.0, t);
   if (a <= 0) return;
   const hy = 1180;
@@ -393,6 +437,7 @@ function renderFrame(t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.globalAlpha = 1;
   background(t);
+  COVER = drawStills(t);
   ctx.save();
   camera(t);
   sceneHorizon(t);
@@ -421,7 +466,7 @@ function renderFrame(t) {
 window.DURATION = DURATION;
 window.renderFrame = renderFrame;
 window.prepare = async () => {};
-window.ready = Promise.all([
+window.ready = Promise.all([...Object.keys(STILLS).map(loadStill),
   document.fonts.load('400 80px "Cormorant"'),
   document.fonts.load('italic 400 80px "Cormorant"'),
   document.fonts.load('300 40px "Montserrat"'),
