@@ -49,7 +49,9 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: node ${{ steps.prod.outputs.dir }}/animation/footage.js
+        run: |
+          F="${{ steps.prod.outputs.dir }}/animation/footage.js"
+          if [ -f "$F" ]; then node "$F"; else echo "Pas de footage.js : rien à récupérer."; fi
 
       - name: Rendre la vidéo
         run: node ${{ steps.prod.outputs.dir }}/animation/render.js --workers 4 --out "$PWD/${{ steps.prod.outputs.name }}.mp4" --frames-dir "$RUNNER_TEMP/frames"
@@ -81,8 +83,12 @@ jobs:
         run: |
           D="${{ steps.prod.outputs.dir }}/export"
           mkdir -p "$D"
-          mv "${{ steps.prod.outputs.name }}.mp4" "$D/"
-          [ -f "${{ steps.prod.outputs.name }}-avec-voix.mp4" ] && mv "${{ steps.prod.outputs.name }}-avec-voix.mp4" "$D/"
+          # Consigne du 02/12/2026 : avec une voix off, livrer uniquement la version avec voix
+          if [ -f "${{ steps.prod.outputs.name }}-avec-voix.mp4" ]; then
+            mv "${{ steps.prod.outputs.name }}-avec-voix.mp4" "$D/"
+          else
+            mv "${{ steps.prod.outputs.name }}.mp4" "$D/"
+          fi
           mv controle.txt "$D/controle-technique.txt"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
