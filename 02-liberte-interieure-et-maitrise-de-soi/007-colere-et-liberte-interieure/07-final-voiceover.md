@@ -1,28 +1,34 @@
 # Voix off définitive — HumanKind Rising
 
-**Titre de travail : Un choix intérieur**
+**Titre de travail : Le mode d'emploi**
 
-Statut : proposition Claude du 03/12/2026, à valider par John. ≈ 156 mots, durée estimée ≈ 80 s (+ ≈ 3 s de visuel final).
+Statut : **définitive (v3)** du 03/12/2026, après la relecture de ChatGPT. À enregistrer par John. ≈ 196 mots, durée estimée ≈ 75 s au rythme de ta voix sur la 011 (+ visuels de fin avec l'appel et la signature).
 
-Adaptation originale HumanKind Rising : seules les idées de la source (la colère est quelque chose que l'on fait et non que l'on subit ; on ne décide pas de ce que font les autres, mais on peut décider de ce qui se passe en soi ; personne ne choisirait la colère plutôt que la joie ; on n'a jamais appris comment fonctionne notre intérieur) sont conservées. L'accroche, les images, l'ordre et les formulations sont propres à HumanKind Rising, et ne sont pas des citations.
+Adaptation originale HumanKind Rising. Idées de la source conservées : la colère ne nous arrive pas, nous la faisons ; nous ne l'aimons pas, alors pourquoi la faire ; nous ne décidons pas de ce que font les autres, mais nous pouvons décider de ce qui se passe en nous ; entre la colère et la joie, chacun choisirait la joie ; si cela ne se produit pas, c'est que personne n'a regardé le « mode d'emploi » de notre fonctionnement. Les formulations sont propres à HumanKind Rising et ne sont pas des citations.
+
+## Historique
+
+La v1 reposait sur « dedans, personne ne décide à ta place ». C'est trop proche de la 010 publiée le 01/12 (« ne confie ce pouvoir à personne ») et des vidéos du 19/05 et du 05/09 (voir `docs/CATALOGUE-TIKTOK.md`). La v2 s'appuie sur l'image propre à cette source, jamais traitée sur le compte : **le mode d'emploi** que personne ne nous a donné.
+
+v3 : deux retouches de ChatGPT intégrées (« Tu ne peux pas décider à leur place » ; « tu peux apprendre à choisir ce qui se passe en toi », pour ne pas promettre une maîtrise immédiate) et reprise de sa conclusion préférée de la v1 : « voir l'étincelle… avant l'incendie ».
 
 ---
 
-Quelqu'un te coupe la parole. Une remarque te blesse. Et la colère monte… comme si elle venait d'ailleurs.
+Tu as reçu la machine la plus sophistiquée qui soit. Ton propre être. Mais personne ne t'a jamais donné le mode d'emploi.
 
-Pourtant, regarde de plus près. Elle ne tombe pas du ciel. Elle naît en toi.
+Alors, quand une parole te blesse, tu dis : « La colère m'est tombée dessus. »
 
-Dehors, tu ne décides presque de rien. Les autres parleront, agiront, se tromperont, à leur façon.
+Pourtant, la colère ne t'arrive pas. C'est toi qui la fais.
 
-Mais dedans ? C'est le seul endroit où personne d'autre ne décide à ta place.
+Et si l'on te demandait : est-ce que tu aimes ça ? Tu répondrais non. Alors pourquoi la fabriquer ?
 
-Si tu pouvais choisir ce qui s'y passe, qu'y mettrais-tu ? De la brûlure… ou de la clarté ?
+Autour de toi, les autres feront toujours des choses qui te déplaisent. Tu ne peux pas décider à leur place.
 
-Personne ne choisirait de souffrir. Et pourtant, nous laissons la colère s'installer, faute d'avoir appris comment notre intérieur fonctionne.
+Mais à l'intérieur, tu peux apprendre à choisir ce qui se passe en toi. Et si tu pouvais choisir… la colère, ou la joie ?
 
-On nous a appris à lire, à compter, à réussir. Jamais à habiter notre propre esprit.
+Chacun veut pour lui-même ce qu'il y a de plus doux. Si ce n'est pas ce qui se passe en toi, ce n'est pas un manque de volonté. C'est que personne n'a jamais ouvert le mode d'emploi.
 
-Cela commence par un regard : voir l'étincelle… avant l'incendie.
+Alors écris-le, en te regardant fonctionner. Et apprends à voir l'étincelle… avant l'incendie.
 
 Si ces mots t'ont parlé, partage-les à quelqu'un qui compte, et abonne-toi pour continuer ce chemin ensemble.
 
@@ -31,21 +37,21 @@ Si ces mots t'ont parlé, partage-les à quelqu'un qui compte, et abonne-toi pou
 ## Version balisée ElevenLabs (Multilingual v2)
 
 ```
-Quelqu'un te coupe la parole. Une remarque te blesse. <break time="0.4s" /> Et la colère monte… <break time="0.3s" /> comme si elle venait d'ailleurs. <break time="0.8s" />
+Tu as reçu la machine la plus sophistiquée qui soit. <break time="0.3s" /> Ton propre être. <break time="0.5s" /> Mais personne ne t'a jamais donné le mode d'emploi. <break time="0.9s" />
 
-Pourtant, regarde de plus près. <break time="0.3s" /> Elle ne tombe pas du ciel. <break time="0.3s" /> Elle naît en toi. <break time="0.7s" />
+Alors, quand une parole te blesse, <break time="0.2s" /> tu dis : <break time="0.2s" /> « La colère m'est tombée dessus. » <break time="0.7s" />
 
-Dehors, tu ne décides presque de rien. <break time="0.3s" /> Les autres parleront, agiront, se tromperont, <break time="0.2s" /> à leur façon. <break time="0.7s" />
+Pourtant, la colère ne t'arrive pas. <break time="0.4s" /> C'est toi qui la fais. <break time="0.9s" />
 
-Mais dedans ? <break time="0.4s" /> C'est le seul endroit où personne d'autre ne décide à ta place. <break time="0.8s" />
+Et si l'on te demandait : <break time="0.2s" /> est-ce que tu aimes ça ? <break time="0.4s" /> Tu répondrais non. <break time="0.3s" /> Alors pourquoi la fabriquer ? <break time="0.9s" />
 
-Si tu pouvais choisir ce qui s'y passe, <break time="0.3s" /> qu'y mettrais-tu ? <break time="0.3s" /> De la brûlure… <break time="0.3s" /> ou de la clarté ? <break time="1.0s" />
+Autour de toi, les autres feront toujours des choses qui te déplaisent. <break time="0.3s" /> Tu ne peux pas décider à leur place. <break time="0.7s" />
 
-Personne ne choisirait de souffrir. <break time="0.3s" /> Et pourtant, nous laissons la colère s'installer, <break time="0.2s" /> faute d'avoir appris comment notre intérieur fonctionne. <break time="0.7s" />
+Mais à l'intérieur, <break time="0.3s" /> tu peux apprendre à choisir ce qui se passe en toi. <break time="0.5s" /> Et si tu pouvais choisir… <break time="0.4s" /> la colère, <break time="0.3s" /> ou la joie ? <break time="1.0s" />
 
-On nous a appris à lire, à compter, à réussir. <break time="0.3s" /> Jamais à habiter notre propre esprit. <break time="0.8s" />
+Chacun veut pour lui-même ce qu'il y a de plus doux. <break time="0.3s" /> Si ce n'est pas ce qui se passe en toi, <break time="0.2s" /> ce n'est pas un manque de volonté. <break time="0.4s" /> C'est que personne n'a jamais ouvert le mode d'emploi. <break time="0.9s" />
 
-Cela commence par un regard : <break time="0.3s" /> voir l'étincelle… <break time="0.3s" /> avant l'incendie. <break time="1.3s" />
+Alors écris-le, <break time="0.3s" /> en te regardant fonctionner. <break time="0.5s" /> Et apprends à voir l'étincelle… <break time="0.4s" /> avant l'incendie. <break time="1.6s" />
 
 Si ces mots t'ont parlé, <break time="0.2s" /> partage-les à quelqu'un qui compte, <break time="0.2s" /> et abonne-toi pour continuer ce chemin ensemble.
 ```
