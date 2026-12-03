@@ -1,0 +1,722 @@
+[
+{
+"w": "Combien",
+"start": 0.0,
+"end": 0.34
+},
+{
+"w": "de",
+"start": 0.34,
+"end": 0.56
+},
+{
+"w": "fois",
+"start": 0.56,
+"end": 0.74
+},
+{
+"w": "prenons",
+"start": 0.74,
+"end": 1.06
+},
+{
+"w": "-nous",
+"start": 1.06,
+"end": 1.24
+},
+{
+"w": "notre",
+"start": 1.24,
+"end": 1.54
+},
+{
+"w": "téléphone",
+"start": 1.54,
+"end": 2.26
+},
+{
+"w": "sans",
+"start": 2.26,
+"end": 3.24
+},
+{
+"w": "l",
+"start": 3.24,
+"end": 3.36
+},
+{
+"w": "'avoir",
+"start": 3.36,
+"end": 3.56
+},
+{
+"w": "vraiment",
+"start": 3.56,
+"end": 3.92
+},
+{
+"w": "décidé",
+"start": 3.92,
+"end": 4.56
+},
+{
+"w": "?",
+"start": 4.56,
+"end": 5.8
+},
+{
+"w": "Nos",
+"start": 5.8,
+"end": 5.94
+},
+{
+"w": "outils",
+"start": 5.94,
+"end": 6.22
+},
+{
+"w": "nous",
+"start": 6.22,
+"end": 6.4
+},
+{
+"w": "ont",
+"start": 6.4,
+"end": 6.52
+},
+{
+"w": "offert",
+"start": 6.52,
+"end": 6.82
+},
+{
+"w": "un",
+"start": 6.82,
+"end": 7.0
+},
+{
+"w": "temps",
+"start": 7.0,
+"end": 7.24
+},
+{
+"w": "immense,",
+"start": 7.24,
+"end": 8.02
+},
+{
+"w": "ils",
+"start": 8.78,
+"end": 8.96
+},
+{
+"w": "relient,",
+"start": 8.96,
+"end": 9.48
+},
+{
+"w": "informent,",
+"start": 9.98,
+"end": 10.6
+},
+{
+"w": "simplifient.",
+"start": 10.98,
+"end": 11.9
+},
+{
+"w": "Ce",
+"start": 12.96,
+"end": 13.12
+},
+{
+"w": "ne",
+"start": 13.12,
+"end": 13.18
+},
+{
+"w": "sont",
+"start": 13.18,
+"end": 13.34
+},
+{
+"w": "pas",
+"start": 13.34,
+"end": 13.52
+},
+{
+"w": "eux",
+"start": 13.52,
+"end": 13.66
+},
+{
+"w": "qui",
+"start": 13.66,
+"end": 13.78
+},
+{
+"w": "nous",
+"start": 13.78,
+"end": 13.96
+},
+{
+"w": "échappent,",
+"start": 13.96,
+"end": 15.04
+},
+{
+"w": "c",
+"start": 15.18,
+"end": 15.3
+},
+{
+"w": "'est",
+"start": 15.3,
+"end": 15.32
+},
+{
+"w": "la",
+"start": 15.32,
+"end": 15.54
+},
+{
+"w": "compulsion,",
+"start": 15.54,
+"end": 16.16
+},
+{
+"w": "ce",
+"start": 17.12,
+"end": 17.3
+},
+{
+"w": "geste",
+"start": 17.3,
+"end": 17.7
+},
+{
+"w": "qui",
+"start": 17.7,
+"end": 17.98
+},
+{
+"w": "revient",
+"start": 17.98,
+"end": 18.48
+},
+{
+"w": "encore",
+"start": 18.48,
+"end": 19.12
+},
+{
+"w": "et",
+"start": 19.12,
+"end": 19.24
+},
+{
+"w": "encore",
+"start": 19.24,
+"end": 20.1
+},
+{
+"w": "jusqu",
+"start": 20.1,
+"end": 20.62
+},
+{
+"w": "'à",
+"start": 20.62,
+"end": 20.76
+},
+{
+"w": "remplir",
+"start": 20.76,
+"end": 21.24
+},
+{
+"w": "chaque",
+"start": 21.24,
+"end": 21.5
+},
+{
+"w": "silence.",
+"start": 21.5,
+"end": 22.26
+},
+{
+"w": "Devant",
+"start": 23.52,
+"end": 23.8
+},
+{
+"w": "un",
+"start": 23.8,
+"end": 23.96
+},
+{
+"w": "écran,",
+"start": 23.96,
+"end": 24.48
+},
+{
+"w": "une",
+"start": 24.66,
+"end": 24.88
+},
+{
+"w": "assiette,",
+"start": 24.88,
+"end": 25.44
+},
+{
+"w": "un",
+"start": 25.68,
+"end": 25.8
+},
+{
+"w": "verre,",
+"start": 25.8,
+"end": 26.76
+},
+{
+"w": "le",
+"start": 27.26,
+"end": 27.38
+},
+{
+"w": "même",
+"start": 27.38,
+"end": 27.58
+},
+{
+"w": "automatisme.",
+"start": 27.58,
+"end": 28.48
+},
+{
+"w": "Et",
+"start": 29.28,
+"end": 29.84
+},
+{
+"w": "ce",
+"start": 29.84,
+"end": 30.02
+},
+{
+"w": "qui",
+"start": 30.02,
+"end": 30.2
+},
+{
+"w": "devait",
+"start": 30.2,
+"end": 30.42
+},
+{
+"w": "nous",
+"start": 30.42,
+"end": 30.62
+},
+{
+"w": "soulager",
+"start": 30.62,
+"end": 31.04
+},
+{
+"w": "finit",
+"start": 31.04,
+"end": 31.36
+},
+{
+"w": "par",
+"start": 31.36,
+"end": 31.58
+},
+{
+"w": "nous",
+"start": 31.58,
+"end": 31.76
+},
+{
+"w": "peser.",
+"start": 31.76,
+"end": 33.14
+},
+{
+"w": "Alors",
+"start": 33.42,
+"end": 33.54
+},
+{
+"w": "on",
+"start": 33.54,
+"end": 33.76
+},
+{
+"w": "sert",
+"start": 33.76,
+"end": 33.94
+},
+{
+"w": "les",
+"start": 33.94,
+"end": 34.16
+},
+{
+"w": "poings,",
+"start": 34.16,
+"end": 34.82
+},
+{
+"w": "on",
+"start": 35.28,
+"end": 35.42
+},
+{
+"w": "se",
+"start": 35.42,
+"end": 35.82
+},
+{
+"w": "promet",
+"start": 35.82,
+"end": 36.0
+},
+{
+"w": "de",
+"start": 36.0,
+"end": 36.2
+},
+{
+"w": "résister.",
+"start": 36.2,
+"end": 36.96
+},
+{
+"w": "Mais",
+"start": 38.32,
+"end": 38.46
+},
+{
+"w": "résister,",
+"start": 38.46,
+"end": 39.26
+},
+{
+"w": "c",
+"start": 39.68,
+"end": 39.74
+},
+{
+"w": "'est",
+"start": 39.74,
+"end": 39.84
+},
+{
+"w": "encore",
+"start": 39.84,
+"end": 40.16
+},
+{
+"w": "être",
+"start": 40.16,
+"end": 40.4
+},
+{
+"w": "tiré",
+"start": 40.4,
+"end": 40.7
+},
+{
+"w": "dans",
+"start": 40.7,
+"end": 40.88
+},
+{
+"w": "deux",
+"start": 40.88,
+"end": 41.12
+},
+{
+"w": "directions.",
+"start": 41.12,
+"end": 41.82
+},
+{
+"w": "Face",
+"start": 43.44,
+"end": 43.64
+},
+{
+"w": "à",
+"start": 43.64,
+"end": 43.78
+},
+{
+"w": "la",
+"start": 43.78,
+"end": 43.98
+},
+{
+"w": "compulsion,",
+"start": 43.98,
+"end": 44.54
+},
+{
+"w": "il",
+"start": 45.06,
+"end": 45.26
+},
+{
+"w": "existe",
+"start": 45.26,
+"end": 45.5
+},
+{
+"w": "une",
+"start": 45.5,
+"end": 45.78
+},
+{
+"w": "autre",
+"start": 45.78,
+"end": 46.06
+},
+{
+"w": "force,",
+"start": 46.06,
+"end": 46.52
+},
+{
+"w": "plus",
+"start": 47.06,
+"end": 47.34
+},
+{
+"w": "silencieuse.",
+"start": 47.34,
+"end": 48.14
+},
+{
+"w": "La",
+"start": 49.2,
+"end": 49.38
+},
+{
+"w": "conscience.",
+"start": 49.38,
+"end": 50.1
+},
+{
+"w": "Remarquez",
+"start": 51.72,
+"end": 52.1
+},
+{
+"w": "l",
+"start": 52.1,
+"end": 52.24
+},
+{
+"w": "'élan",
+"start": 52.24,
+"end": 52.5
+},
+{
+"w": "au",
+"start": 52.5,
+"end": 52.8
+},
+{
+"w": "moment",
+"start": 52.8,
+"end": 53.0
+},
+{
+"w": "où",
+"start": 53.0,
+"end": 53.2
+},
+{
+"w": "il",
+"start": 53.2,
+"end": 53.4
+},
+{
+"w": "naît.",
+"start": 53.4,
+"end": 53.9
+},
+{
+"w": "Le",
+"start": 54.64,
+"end": 54.9
+},
+{
+"w": "voir",
+"start": 54.9,
+"end": 55.46
+},
+{
+"w": "sans",
+"start": 55.46,
+"end": 56.04
+},
+{
+"w": "le",
+"start": 56.04,
+"end": 56.34
+},
+{
+"w": "suivre,",
+"start": 56.34,
+"end": 56.82
+},
+{
+"w": "sans",
+"start": 57.6,
+"end": 57.68
+},
+{
+"w": "le",
+"start": 57.68,
+"end": 57.94
+},
+{
+"w": "combattre.",
+"start": 57.94,
+"end": 59.0
+},
+{
+"w": "Là",
+"start": 59.6,
+"end": 59.74
+},
+{
+"w": "où",
+"start": 59.74,
+"end": 59.86
+},
+{
+"w": "la",
+"start": 59.86,
+"end": 60.16
+},
+{
+"w": "compulsion",
+"start": 60.16,
+"end": 60.6
+},
+{
+"w": "agit",
+"start": 60.6,
+"end": 60.98
+},
+{
+"w": "à",
+"start": 60.98,
+"end": 61.1
+},
+{
+"w": "notre",
+"start": 61.1,
+"end": 61.36
+},
+{
+"w": "place,",
+"start": 61.36,
+"end": 61.92
+},
+{
+"w": "la",
+"start": 62.6,
+"end": 62.7
+},
+{
+"w": "conscience",
+"start": 62.7,
+"end": 63.16
+},
+{
+"w": "nous",
+"start": 63.16,
+"end": 63.4
+},
+{
+"w": "rend",
+"start": 63.4,
+"end": 63.56
+},
+{
+"w": "la",
+"start": 63.56,
+"end": 63.8
+},
+{
+"w": "main.",
+"start": 63.8,
+"end": 64.0
+},
+{
+"w": "Ce",
+"start": 65.32,
+"end": 65.44
+},
+{
+"w": "n",
+"start": 65.44,
+"end": 65.58
+},
+{
+"w": "'est",
+"start": 65.58,
+"end": 65.64
+},
+{
+"w": "pas",
+"start": 65.64,
+"end": 65.78
+},
+{
+"w": "de",
+"start": 65.78,
+"end": 65.9
+},
+{
+"w": "la",
+"start": 65.9,
+"end": 66.08
+},
+{
+"w": "retenue,",
+"start": 66.08,
+"end": 67.0
+},
+{
+"w": "c",
+"start": 67.84,
+"end": 67.92
+},
+{
+"w": "'est",
+"start": 67.92,
+"end": 68.0
+},
+{
+"w": "de",
+"start": 68.0,
+"end": 68.12
+},
+{
+"w": "la",
+"start": 68.12,
+"end": 68.3
+},
+{
+"w": "liberté.",
+"start": 68.3,
+"end": 68.64
+}
+]
