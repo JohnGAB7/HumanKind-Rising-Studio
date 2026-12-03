@@ -16,11 +16,11 @@
 <script>
 // HumanKind Rising — 011 « Le silence sous le bruit »
 // Animation déterministe : renderFrame(t) dessine l'image à l'instant t (secondes).
-// Calée directement sur la voix off v2 enregistrée par John (62 s ; voix de 3,4 s à 61,9 s), + ≈ 3 s de visuel final.
-// Repères mesurés par détection des silences : bavardage 11,5 · « Pose-le » 15,7 · joie 22,7 · nord/sud 29,3 ·
-// « en toi » 35,7 · gouffre 38,7 · porte 50,8 · CTA 55,9.
-// Rupture sur fond noir de 35,5 à 55,6 s (en toi → gouffre sans fond → porte de lumière).
-const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 65;
+// Calée mot par mot sur la voix off v2 enregistrée par John (62 s), d'après la transcription horodatée
+// voix-off-mots.json : bavardage 9,9 · « Pose-le » 11,5 · joie 19,5 · nord 27,9 · sud 28,6 · « en toi » 35,8 ·
+// gouffre 40,4 · briser 49,5 · vide 52,1 · porte 54,0 · partage 57,6 · abonne-toi 59,4 · fin de voix 61,9.
+// Rupture sur fond noir de 35,5 à 55,6 s. Après la voix : 2 visuels complémentaires avec l'appel et la signature (≈ 8 s).
+const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 70;
 const C = {
   deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0],
   turq: [64, 200, 196], turqSoft: [120, 220, 214],
@@ -88,12 +88,15 @@ function words(str, x, y, t, t0, t1, opts = {}) {
 // ---------- images fixes animées (zoom, dérive, rotation) ----------
 // z : zoom début → fin ; dx, dy : dérive en px ; rot : rotation en radians (début → fin).
 const STILLS = [
-  { id: "torrent",          a: 0.0,  b: 11.1, fi: 1.4, fo: 0.9, z: [1.10, 1.30], dx: [0, 0],    dy: [-30, 40],  rot: [0, 0.015] },
-  { id: "trouble",          a: 10.5, b: 15.7, fi: 0.9, fo: 0.8, z: [1.12, 1.24], dx: [20, -20], dy: [0, 0],     rot: [0, 0.06] },
-  { id: "profondeur",       a: 15.2, b: 23.0, fi: 1.0, fo: 0.9, z: [1.22, 1.10], dx: [0, 0],    dy: [-70, 60],  rot: [0, 0] },
-  { id: "eclosion",         a: 22.5, b: 30.2, fi: 0.9, fo: 0.9, z: [1.30, 1.08], dx: [0, 0],    dy: [20, -10],  rot: [-0.01, 0.01] },
-  { id: "chemin",           a: 29.7, b: 36.4, fi: 0.8, fo: 0.8, z: [1.08, 1.38], dx: [0, 0],    dy: [40, -20],  rot: [0, 0] },
-  { id: "lac-interieur",    a: 54.2, b: 99,   fi: 1.2, fo: 0.01, z: [1.22, 1.10], dx: [30, -30], dy: [0, -20],  rot: [0, 0] },
+  { id: "torrent",          a: 0.0,  b: 6.5,  fi: 0.6, fo: 0.8, z: [1.10, 1.30], dx: [0, 0],    dy: [-30, 40],  rot: [0, 0.015] },
+  { id: "trouble",          a: 6.0,  b: 11.6, fi: 0.8, fo: 0.8, z: [1.12, 1.24], dx: [20, -20], dy: [0, 0],     rot: [0, 0.06] },
+  { id: "profondeur",       a: 11.1, b: 19.6, fi: 0.9, fo: 0.9, z: [1.22, 1.10], dx: [0, 0],    dy: [-70, 60],  rot: [0, 0] },
+  { id: "eclosion",         a: 19.0, b: 26.6, fi: 0.8, fo: 0.8, z: [1.30, 1.08], dx: [0, 0],    dy: [20, -10],  rot: [-0.01, 0.01] },
+  { id: "chemin",           a: 26.0, b: 36.4, fi: 0.8, fo: 0.8, z: [1.08, 1.40], dx: [0, 0],    dy: [40, -20],  rot: [0, 0] },
+  { id: "lac-interieur",    a: 54.4, b: 62.4, fi: 1.2, fo: 0.9, z: [1.22, 1.10], dx: [30, -30], dy: [0, -20],  rot: [0, 0] },
+  // visuels complémentaires après la voix : appel (j'aime, partage, abonnement) puis signature
+  { id: "reflet-interieur", a: 61.6, b: 66.2, fi: 0.9, fo: 0.9, z: [1.16, 1.08], dx: [-25, 25], dy: [0, 0],     rot: [0, 0] },
+  { id: "limpide",          a: 65.4, b: 99,   fi: 1.0, fo: 0.01, z: [1.18, 1.08], dx: [0, 0],    dy: [0, 0],     rot: [0.03, -0.03] },
 ];
 const IMG = {};
 function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
@@ -136,9 +139,9 @@ function drawDust(t, amount, gold = 0) {
 
 // Plan 1 — le flot d'informations : traits lumineux qui dévalent comme des lignes de texte
 function sceneGlyphs(t) {
-  const a = env(t, 1.0, 12.2, 1.6, 1.6);
+  const a = env(t, 0.2, 7.0, 0.8, 1.2);
   if (a <= 0) return;
-  const speed = lerp(0.6, 1.4, ss(1, 9, t));
+  const speed = lerp(0.8, 1.5, ss(0, 5.5, t));
   ctx.save(); ctx.lineCap = "round";
   glyphs.forEach((g, i) => {
     const y = ((g.y + t * g.v * speed) % (H + 200)) - 100;
@@ -153,9 +156,9 @@ function sceneGlyphs(t) {
 
 // Plan 2 — le bavardage qui tourbillonne (sédiments)
 function sceneSediment(t) {
-  const a = env(t, 10.6, 16.2, 1.0, 1.2);
+  const a = env(t, 6.2, 12.8, 1.0, 1.0);
   if (a <= 0) return;
-  const settle = ss(14.6, 16.2, t);     // « Pose-le » : tout retombe
+  const settle = ss(11.4, 12.8, t);     // « Pose-le » : tout retombe
   sediment.forEach((p, i) => {
     const th = p.th + t * p.w * (1 - settle * 0.8);
     const x = CX + Math.cos(th) * p.r;
@@ -167,7 +170,7 @@ function sceneSediment(t) {
 
 // Plan 3 — rayons qui descendent dans la profondeur
 function sceneRays(t) {
-  const a = env(t, 15.6, 23.0, 1.6, 1.0);
+  const a = env(t, 12.6, 19.6, 1.4, 0.9);
   if (a <= 0) return;
   ctx.save(); ctx.globalCompositeOperation = "lighter";
   for (let i = 0; i < 7; i++) {
@@ -183,9 +186,9 @@ function sceneRays(t) {
 
 // Plan 4 — la joie qui rayonne d'elle-même (halo doré)
 function sceneBloom(t) {
-  const a = env(t, 23.2, 30.0, 1.6, 1.2);
+  const a = env(t, 19.4, 26.6, 1.2, 1.0);
   if (a <= 0) return;
-  const r = lerp(120, 820, easeIO(ss(23.2, 28, t))) + Math.sin(t * 1.4) * 30;
+  const r = lerp(120, 820, easeIO(ss(19.5, 25.4, t))) + Math.sin(t * 1.4) * 30;
   const rg = ctx.createRadialGradient(CX, CY, 0, CX, CY, r);
   rg.addColorStop(0, rgba(C.gold, 0.34 * a)); rg.addColorStop(0.5, rgba(C.gold, 0.1 * a)); rg.addColorStop(1, rgba(C.gold, 0));
   ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H); ctx.restore();
@@ -193,12 +196,12 @@ function sceneBloom(t) {
 
 // Plan 5 — vouloir aller quelque part : flèches qui partent vers les bords
 function sceneArrows(t) {
-  const a = env(t, 30.6, 35.4, 0.6, 0.8);
+  const a = env(t, 27.7, 33.2, 0.5, 0.8);
   if (a <= 0) return;
   const dirs = [[0, -1], [0, 1], [-1, 0], [1, 0], [0.7, -0.7], [-0.7, 0.7]];
   ctx.save(); ctx.lineCap = "round";
   dirs.forEach(([dx, dy], i) => {
-    const k = ((t - 30.6) * 0.45 + i * 0.17) % 1;
+    const k = ((t - 27.7) * 0.45 + i * 0.17) % 1;
     const d = lerp(120, 620, k), al = a * Math.sin(k * Math.PI) * 0.8;
     const x = CX + dx * d, y = 1080 + dy * d * 0.8;
     ctx.save(); ctx.translate(x, y); ctx.rotate(Math.atan2(dy, dx));
@@ -233,7 +236,7 @@ function sceneAbyss(t) {
   });
   // la lumière qui chute, suspendue, intacte
   const oy = CY - 40 + Math.sin(t * 0.9) * 14;
-  const warm = ss(44, 49, t);
+  const warm = ss(46.8, 49.6, t);
   const og = ctx.createRadialGradient(CX, oy, 0, CX, oy, lerp(90, 260, warm) * ss(35.6, 37.6, t));
   og.addColorStop(0, rgba(C.white, 0.95)); og.addColorStop(0.18, rgba(C.gold, 0.7)); og.addColorStop(1, rgba(C.gold, 0));
   ctx.fillStyle = og; ctx.fillRect(0, 0, W, H);
@@ -242,16 +245,16 @@ function sceneAbyss(t) {
 
 // Plan 8 — dans le noir, une porte de lumière s'ouvre et inonde l'écran
 function sceneDoor(t) {
-  const a = env(t, 52.6, 56.2, 0.5, 1.6);
+  const a = env(t, 53.2, 56.4, 0.5, 1.6);
   if (a <= 0) return;
-  const open = easeIO(ss(53.0, 55.0, t));
-  const w = lerp(3, 1200, Math.pow(open, 2.2)), h = lerp(260, 2200, easeIO(ss(52.6, 54.6, t))), y = CY;
+  const open = easeIO(ss(53.5, 55.2, t));
+  const w = lerp(3, 1200, Math.pow(open, 2.2)), h = lerp(260, 2200, easeIO(ss(53.2, 54.8, t))), y = CY;
   ctx.save(); ctx.globalCompositeOperation = "lighter";
   const sg = ctx.createRadialGradient(CX, y, 0, CX, y, 800);
   sg.addColorStop(0, rgba(C.gold, 0.5 * a)); sg.addColorStop(1, rgba(C.gold, 0));
   ctx.fillStyle = sg; ctx.fillRect(0, 0, W, H);
   const dg = ctx.createLinearGradient(CX - w / 2, 0, CX + w / 2, 0);
-  dg.addColorStop(0, rgba(C.gold, 0.05 * a)); dg.addColorStop(0.5, rgba(C.white, 0.85 * a)); dg.addColorStop(1, rgba(C.gold, 0.05 * a));
+  dg.addColorStop(0, rgba(C.gold, 0.05 * a)); dg.addColorStop(0.5, rgba(C.white, 0.55 * a)); dg.addColorStop(1, rgba(C.gold, 0.05 * a));
   ctx.fillStyle = dg; ctx.shadowColor = rgba(C.gold, a); ctx.shadowBlur = 80;
   ctx.fillRect(CX - w / 2, y - h / 2, w, h);
   ctx.restore();
@@ -261,8 +264,8 @@ function sceneDoor(t) {
 function ctaIcons(t, y) {
   const items = [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]];
   items.forEach(([kind, label], i) => {
-    const t0 = 56.4 + i * 1.1;
-    const al = ss(t0, t0 + 0.8, t) * (1 - ss(61.2, 62.0, t));
+    const t0 = [56.0, 57.5, 59.4][i];
+    const al = ss(t0, t0 + 0.7, t) * (1 - ss(65.2, 66.0, t));
     if (al <= 0) return;
     const x = CX + (i - 1) * 270, yy = y + (1 - al) * 16;
     ctx.save(); ctx.translate(x, yy); ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round";
@@ -280,32 +283,33 @@ function ctaIcons(t, y) {
 const DOVE = new Image();
 const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
 function signature(t) {
-  const da = ss(61.8, 63.0, t);
+  const da = ss(66.0, 67.2, t);
   if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
     const s = 128 * lerp(0.9, 1, easeIO(da)), y = 1330 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
     ctx.save(); ctx.globalAlpha = da; ctx.shadowColor = rgba(C.gold, 0.55 * da); ctx.shadowBlur = 30;
     ctx.drawImage(DOVE, CX - s / 2, y - s / 2, s, s); ctx.restore();
   }
-  text("HUMANKIND RISING", CX, 1450, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(62.3, 63.3, t), rise: 14, glow: 20 });
-  text("POUR LA BEAUTÉ DE LA VIE", CX, 1515, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(62.8, 63.8, t), rise: 10 });
+  text("HUMANKIND RISING", CX, 1450, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(66.5, 67.5, t), rise: 14, glow: 20 });
+  text("POUR LA BEAUTÉ DE LA VIE", CX, 1515, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(67.0, 68.0, t), rise: 10 });
 }
 
 // ---------- textes à l'écran (une idée par texte, jamais la voix off entière) ----------
 function lessons(t) {
-  words("Tout ce bruit…", CX, 430, t, 3.6, 10.2, { size: 100, style: "italic" });
-  words("Savoir… ou bavardage ?", CX, 430, t, 11.7, 15.2, { size: 86, style: "italic" });
-  // mot seul
-  text("POSE-LE", CX, CY, { font: "Montserrat", weight: 300, size: 60, spacing: lerp(34, 16, ss(15.8, 18, t)), alpha: env(t, 15.8, 19.2, 0.6, 0.8), glow: 24 });
-  words("Une autre intelligence", CX, 1480, t, 19.6, 23.0, { size: 84 });
-  words("La joie,", CX, 1420, t, 25.0, 30.0, { size: 96 });
-  words("ta nature.", CX, 1530, t, 27.8, 30.0, { size: 96, style: "italic", color: C.gold });
-  words("Nord. Sud.", CX, 430, t, 30.9, 35.4, { size: 92 });
-  words("Toujours ailleurs ?", CX, 540, t, 32.6, 35.4, { size: 92, style: "italic", color: C.gold });
-  words("Tout se vit en toi.", CX, 1420, t, 36.0, 39.2, { size: 92, style: "italic" });
-  text("SANS FOND", CX, 560, { font: "Montserrat", weight: 300, size: 54, spacing: 22, alpha: env(t, 39.6, 45.6, 0.8, 0.8), glow: 24, backing: false });
-  words("rien ne te brise.", CX, 1420, t, 47.1, 50.4, { size: 92, style: "italic", color: C.gold });
-  words("Un vide ?", CX, 560, t, 50.9, 53.6, { size: 100, style: "italic" });
-  words("Une porte.", CX, 560, t, 54.9, 57.8, { size: 116, style: "italic" });
+  words("Tout ce bruit…", CX, 430, t, 0.4, 6.2, { size: 100, style: "italic" });
+  words("Savoir… ou bavardage ?", CX, 430, t, 8.4, 11.3, { size: 86, style: "italic" });
+  // mot seul, sur « Pose-le »
+  text("POSE-LE", CX, CY, { font: "Montserrat", weight: 300, size: 60, spacing: lerp(34, 16, ss(11.4, 13.4, t)), alpha: env(t, 11.4, 13.7, 0.4, 0.6), glow: 24 });
+  words("Une autre intelligence", CX, 1480, t, 13.7, 19.3, { size: 84 });
+  words("La joie,", CX, 1420, t, 19.8, 26.4, { size: 96 });
+  words("ta nature.", CX, 1530, t, 24.8, 26.4, { size: 96, style: "italic", color: C.gold });
+  words("Nord.", CX - 130, 430, t, 27.8, 33.2, { size: 92 });
+  words("Sud.", CX + 130, 430, t, 28.6, 33.2, { size: 92 });
+  words("Toujours ailleurs ?", CX, 540, t, 30.8, 35.4, { size: 92, style: "italic", color: C.gold });
+  words("Tout se vit en toi.", CX, 1420, t, 35.8, 38.5, { size: 92, style: "italic" });
+  text("SANS FOND", CX, 560, { font: "Montserrat", weight: 300, size: 54, spacing: 22, alpha: env(t, 40.5, 47.9, 0.7, 0.8), glow: 24, backing: false });
+  words("rien ne te brise.", CX, 1420, t, 48.3, 50.6, { size: 92, style: "italic", color: C.gold });
+  words("Un vide ?", CX, 560, t, 51.8, 53.6, { size: 100, style: "italic" });
+  words("Une porte.", CX, 560, t, 54.0, 57.4, { size: 116, style: "italic" });
 }
 
 // ---------- rendu ----------
@@ -335,7 +339,7 @@ function renderFrame(t) {
   ctaIcons(t, 1380);
   signature(t);
   // fondu d'ouverture et vignette douce
-  ctx.fillStyle = rgba(C.black, 1 - ss(0, 1.2, t)); ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = rgba(C.black, 1 - ss(0, 0.5, t)); ctx.fillRect(0, 0, W, H);
   const vg = ctx.createRadialGradient(CX, CY, 500, CX, CY, 1250);
   vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.45)");
   ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
