@@ -2,7 +2,7 @@
 
 **Titre de travail : Le silence sous le bruit**
 
-Statut : proposition Claude du 03/12/2026, à valider par John. ≈ 166 mots, durée estimée ≈ 84 s (+ ≈ 3 s de visuel final).
+Statut : proposition Claude du 03/12/2026, à valider par John. ≈ 170 mots, durée estimée ≈ 86 s (+ ≈ 3 s de visuel final).
 
 Adaptation originale HumanKind Rising : seules les idées de la source (l'information accumulée n'est souvent que du bavardage dont l'intellect se nourrit ; au-delà existe une intelligence véritable ; la joie devient alors un état naturel et non un but ; on veut toujours aller quelque part, alors que toute expérience de la vie se déroule en soi) sont conservées. L'accroche, les images, l'ordre et les formulations sont propres à HumanKind Rising, et ne sont pas des citations.
 
@@ -22,7 +22,7 @@ Nous voulons sans cesse aller quelque part. Plus loin. Plus haut. Ailleurs.
 
 Pourtant, où que tu ailles, tout ce que tu vis se déroule en toi. Ta joie, ta peur, ton émerveillement : rien de tout cela n'habite le paysage.
 
-Alors pourquoi courir ? Ce que tu cherches n'est pas au bout du chemin. Il est là où tu te tiens.
+Alors, avant d'ajouter une information de plus… offre-toi une seconde de silence. C'est souvent là que l'on commence enfin à voir.
 
 Si ces mots t'ont parlé, partage-les à quelqu'un qui compte, et abonne-toi pour continuer ce chemin ensemble.
 
@@ -45,7 +45,7 @@ Nous voulons sans cesse aller quelque part. <break time="0.3s" /> Plus loin. <br
 
 Pourtant, où que tu ailles, <break time="0.2s" /> tout ce que tu vis se déroule en toi. <break time="0.3s" /> Ta joie, ta peur, ton émerveillement : <break time="0.2s" /> rien de tout cela n'habite le paysage. <break time="0.8s" />
 
-Alors pourquoi courir ? <break time="0.4s" /> Ce que tu cherches n'est pas au bout du chemin. <break time="0.3s" /> Il est là où tu te tiens. <break time="1.3s" />
+Alors, avant d'ajouter une information de plus… <break time="0.4s" /> offre-toi une seconde de silence. <break time="0.8s" /> C'est souvent là <break time="0.2s" /> que l'on commence enfin à voir. <break time="1.3s" />
 
 Si ces mots t'ont parlé, <break time="0.2s" /> partage-les à quelqu'un qui compte, <break time="0.2s" /> et abonne-toi pour continuer ce chemin ensemble.
 ```
