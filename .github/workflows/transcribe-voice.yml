@@ -30,7 +30,7 @@ jobs:
             DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
           else
             # sans précision : la première production qui a une voix off mais pas encore ses temps de mots
-            for V in $(ls -t */*/animation/voix-off.mp3); do D=${V%/animation/voix-off.mp3}; [ -f "$D/animation/voix-off-mots.json" ] || { DIR=$D; break; }; done
+            for V in $(ls */*/animation/voix-off.mp3); do D=${V%/animation/voix-off.mp3}; [ -f "$D/animation/voix-off-mots.json" ] || { DIR=$D; break; }; done
           fi
           [ -z "$DIR" ] && { echo "Rien à transcrire"; exit 0; }
           P=$(basename "$DIR")
