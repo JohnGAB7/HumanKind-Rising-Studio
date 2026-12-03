@@ -22,4 +22,5 @@ Consulter [`EDITORIAL_INDEX.md`](./EDITORIAL_INDEX.md) pour le catalogue central
 - [`COPYRIGHT_AND_ORIGINALITY.md`](./COPYRIGHT_AND_ORIGINALITY.md)
 - [`EDITORIAL_WORKFLOW.md`](./EDITORIAL_WORKFLOW.md)
 - [`VIDEO_PRODUCTION_SPEC.md`](./VIDEO_PRODUCTION_SPEC.md)
+- [`docs/PRODUCTION_TEMPLATE.md`](./docs/PRODUCTION_TEMPLATE.md) — structure d’un dossier de production
 - [`templates/`](./templates/)

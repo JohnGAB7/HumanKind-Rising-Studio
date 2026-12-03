@@ -1,0 +1,105 @@
+name: Rendu vidéo (MP4 silencieux)
+
+on:
+  workflow_dispatch:
+    inputs:
+      production:
+        description: "Production (ex. 002-conscience-et-compulsivite), cherchée dans les grands dossiers thématiques"
+        required: true
+        default: "002-conscience-et-compulsivite"
+  push:
+    paths:
+      - "*/*/animation/**"
+
+permissions:
+  contents: write
+
+# Un seul rendu à la fois par branche (évite deux dépôts de MP4 concurrents)
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: Choisir la production
+        id: prod
+        run: |
+          P="${{ github.event.inputs.production }}"
+          if [ -z "$P" ]; then
+            P=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null | grep -oP '^[^/]+/\K[^/]+(?=/animation/)' | head -1)
+          fi
+          [ -z "$P" ] && P="002-conscience-et-compulsivite"
+          DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
+          [ -z "$DIR" ] && { echo "Production $P introuvable"; exit 1; }
+          echo "name=$P" >> "$GITHUB_OUTPUT"
+          echo "dir=$DIR" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Installer Playwright, Chromium et ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm init -y >/dev/null
+          npm install playwright@1.48.2
+          npx playwright install --with-deps chromium
+
+      - name: Récupérer les plans de nature (Pixabay ou Pexels)
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          F="${{ steps.prod.outputs.dir }}/animation/footage.js"
+          if [ -f "$F" ]; then node "$F"; else echo "Pas de footage.js : rien à récupérer."; fi
+
+      - name: Rendre la vidéo
+        run: node ${{ steps.prod.outputs.dir }}/animation/render.js --workers 4 --out "$PWD/${{ steps.prod.outputs.name }}.mp4" --frames-dir "$RUNNER_TEMP/frames"
+
+      - name: Contrôle technique
+        run: |
+          F="${{ steps.prod.outputs.name }}.mp4"
+          ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name,width,height,r_frame_rate,pix_fmt -of default=nw=1 "$F" | tee controle.txt
+          if ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$F" | grep -q .; then echo "ERREUR : piste audio présente"; exit 1; fi
+          echo "Aucune piste audio : OK" | tee -a controle.txt
+
+      - name: Version avec voix off (si fournie)
+        run: |
+          V="${{ steps.prod.outputs.dir }}/animation/voix-off.mp3"
+          if [ -f "$V" ]; then
+            ffmpeg -y -loglevel error -i "${{ steps.prod.outputs.name }}.mp4" -i "$V" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -af apad -shortest -movflags +faststart "${{ steps.prod.outputs.name }}-avec-voix.mp4"
+            ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name -of default=nw=1 "${{ steps.prod.outputs.name }}-avec-voix.mp4" | sed 's/^/avec-voix: /' >> controle.txt
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.prod.outputs.name }}-video
+          path: |
+            ${{ steps.prod.outputs.name }}.mp4
+            controle.txt
+          retention-days: 30
+
+      - name: Déposer le MP4 dans le dossier de la production
+        run: |
+          D="${{ steps.prod.outputs.dir }}/export"
+          mkdir -p "$D"
+          # Consigne du 02/12/2026 : avec une voix off, livrer uniquement la version avec voix
+          if [ -f "${{ steps.prod.outputs.name }}-avec-voix.mp4" ]; then
+            mv "${{ steps.prod.outputs.name }}-avec-voix.mp4" "$D/"
+          else
+            mv "${{ steps.prod.outputs.name }}.mp4" "$D/"
+          fi
+          mv controle.txt "$D/controle-technique.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$D"
+          git commit -m "Rendu vidéo ${{ steps.prod.outputs.name }} [skip ci]" || exit 0
+          git pull --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}

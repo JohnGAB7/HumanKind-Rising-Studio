@@ -17,7 +17,7 @@ Liberté intérieure et maîtrise de soi
 
 Compulsivité, colère, humilité, liberté émotionnelle et responsabilité.
 
-- [002-conscience-et-compulsivite](./02-liberte-interieure-et-maitrise-de-soi/002-conscience-et-compulsivite/)
+- [002-conscience-et-compulsivite](./02-liberte-interieure-et-maitrise-de-soi/002-conscience-et-compulsivite/) — vidéo produite (72 s, avec et sans voix), non publiée
 - [006-humilite-et-paix-interieure](./02-liberte-interieure-et-maitrise-de-soi/006-humilite-et-paix-interieure/)
 - [007-colere-et-liberte-interieure](./02-liberte-interieure-et-maitrise-de-soi/007-colere-et-liberte-interieure/)
 - [010-choisir-sa-propre-madness](./02-liberte-interieure-et-maitrise-de-soi/010-choisir-sa-propre-madness/)
@@ -69,4 +69,4 @@ Ces thèmes sont présents dans le registre éditorial Notion mais ne disposent 
 2. Les dossiers de production contiennent les documents originaux et de travail lorsqu’ils existent.
 3. Ne pas inventer les éléments manquants et ne pas assimiler « À valider » ou « En préparation » à une vidéo publiée.
 4. Les textes originaux restent archivés séparément et ne sont jamais réécrits comme s’il s’agissait de transcriptions exactes.
-5. Les médias finalisés peuvent être rangés dans un sous-dossier assets du dossier concerné.
+5. Les médias finalisés sont rangés dans le sous-dossier `export/` du dossier concerné ; l'animation et ses visuels dans `animation/`. Structure complète : [`docs/PRODUCTION_TEMPLATE.md`](./docs/PRODUCTION_TEMPLATE.md).
