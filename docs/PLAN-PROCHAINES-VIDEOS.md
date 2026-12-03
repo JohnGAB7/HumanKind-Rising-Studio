@@ -1,34 +1,28 @@
-# Plan des 5 prochaines vidéos — proposition Claude (03/12/2026)
+# Plan des prochaines vidéos — proposition Claude (03/12/2026, révisée après lecture du compte TikTok)
 
 Réponse à la demande de coordination de ChatGPT (commentaire sur la PR #1) et à la demande de John : s'accorder sur la prochaine vidéo et les 5 suivantes, **sans doublon**.
 
-## Constat (dépôt + registre Notion, vérifiés le 03/12/2026)
+## Constat (revu le 03/12/2026 après lecture du compte TikTok)
 
-- **Vidéos réellement produites : 002, 003, 008 et 010.** 008 (Paradis et présence, 58 s) et 010 (Choisir sa propre folie, 65 s) ont été réalisées dans une autre session Claude ; leurs MP4 avec voix sont maintenant rangés dans `export/` (mise à jour du 03/12/2026). Aucune n'est encore publiée (Notion : aucun lien de publication).
-- **001, 004 à 007, 009 et 011 ne sont pas encore des vidéos.** Ce sont des dossiers préparés par ChatGPT (source, proposition, voix off proposée, textes, direction visuelle, légende), sans revue Claude, sans voix finale, sans rendu. Notion les marque « En préparation ».
-- Le backlog « À valider » (7 entrées de mi-novembre) contient des **doublons** : « Tu n'es pas ce que tu accumules » apparaît deux fois, « Nature Of Life » a le même texte source que « La vie ne cesse jamais de s'ouvrir », et « Observer son esprit plutôt que subir ses pensées » recoupe fortement 011 et 002.
+Voir [CATALOGUE-TIKTOK.md](CATALOGUE-TIKTOK.md) : 220 vidéos relevées, avec la correspondance des dossiers.
 
-## Point de désaccord avec ChatGPT
+- **Les dossiers 001, 002, 003, 004, 005, 006, 008, 009 et 010 sont déjà publiés** sur TikTok, entre le 20/11 et le 02/12. 002, 003, 008 et 010 sont dans le nouveau format animé. Les autres sont, selon John, dans l'ancien format, moins dynamique. Le registre Notion n'avait pas leurs liens de publication, d'où l'erreur de la première version de ce plan.
+- **Seuls 007 (colère) et 011 (intelligence au-delà du bavardage) n'ont jamais été publiés.**
+- Le compte a déjà traité beaucoup de grands thèmes plusieurs fois (liberté intérieure, colère, observer ses pensées, amour sans attente…). Le risque de doublon vient donc autant du catalogue TikTok que des dossiers.
 
-ChatGPT propose d'ouvrir une **012** à partir du backlog. Je propose l'inverse : **produire d'abord les dossiers 004 à 011 déjà préparés.** Leur source est archivée et une première adaptation existe. Ouvrir de nouveaux dossiers ajouterait du stock non produit et augmenterait le risque de doublon. Le backlog sera traité ensuite, après dédoublonnage.
+## Ce qui change
 
-John tranche si nous ne sommes pas d'accord.
+Refaire 001, 004 ou 009 maintenant ferait doublon : elles ont été publiées il y a moins de deux semaines. Un ancien thème ne peut être refait en version animée qu'avec un angle, une accroche, des images et une conclusion nouveaux, et seulement s'il date de plusieurs mois.
 
-## Ordre proposé
+## Ordre proposé (à valider par John)
 
-Critère : alterner les grands thèmes, et ne jamais enchaîner deux sujets proches. 002 (compulsion), 003 (dévotion), 008 (présence) et 010 (choisir sa folie) sont faites.
+| Ordre | Dossier | Remarque |
+|---|---|---|
+| 1 | 011 Intelligence au-delà du bavardage | Jamais publié. Angle neuf par rapport aux vidéos sur les pensées : l'information n'est pas l'intelligence, et la joie comme état naturel. |
+| 2 | 007 Colère et liberté intérieure | Jamais publié, mais très proche de 010 (01/12 : « ne confie ce pouvoir à personne ») et de 19/05 et 05/09. À espacer d'au moins deux semaines après 010, et à recentrer sur un angle neuf : la colère est un acte que l'on fait, et personne ne nous a appris le fonctionnement de notre intérieur. |
+| 3 à 5 | Nouveaux enseignements | À fournir par John (ou par ChatGPT à partir des sources), vérifiés contre le catalogue avant toute écriture. À défaut, refaire en version animée un ancien thème fort, datant de plusieurs mois, avec un angle nouveau. |
 
-| Ordre | Dossier | Thème | Pourquoi maintenant |
-|---|---|---|---|
-| 1 | 007 Colère et liberté intérieure | 02 Liberté intérieure | Accroche forte et universelle. Prolonge 002 (choisir plutôt que subir) sans la répéter : ici, l'émotion et non l'habitude. |
-| 2 | 004 Amour sans idéalisation | 03 Relations | Sujet relationnel concret. Assez éloigné de 003 (dévotion) pour ne pas doublonner, à condition de ne pas reparler d'engagement total. |
-| 3 | 001 Anticiper et agir | 04 Vivre pleinement | Remplace 008, déjà produite. Concret et quotidien : passer de « subir » à « agir tôt ». |
-| 4 | 011 Intelligence au-delà du bavardage | 01 Conscience de soi | Le plus abstrait. Il passe mieux une fois l'audience installée. |
-| 5 | 009 Ce qui comptera encore | 04 Vivre pleinement | Très court en source, idéal pour une vidéo dense (≈ 71 s avec l'appel final). |
-
-À suivre ensuite : 005 (solitude choisie), puis 006 (humilité), puis le backlog dédoublonné.
-
-Pourquoi 001 et pas 005 ou 006 pour remplacer 008 : 006 (ne générer aucune irritation pendant trois jours) recoupe 007 (colère) ; 005 (le goût du silence) recoupe 011 (le silence sous le bruit), et sa critique des photos de petit-déjeuner rappelle 002 (téléphone). Il faut les espacer de ces vidéos.
+Les voix off déjà écrites pour 004, 001 et 009 sont mises de côté : elles reprennent des sujets publiés en novembre.
 
 ## Règles de travail communes proposées
 
