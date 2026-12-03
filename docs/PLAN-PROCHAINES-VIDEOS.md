@@ -20,7 +20,7 @@ Refaire 001, 004 ou 009 maintenant ferait doublon : elles ont été publiées il
 |---|---|---|
 | 1 | 011 Intelligence au-delà du bavardage | Jamais publié. Angle neuf par rapport aux vidéos sur les pensées : l'information n'est pas l'intelligence, et la joie comme état naturel. |
 | 2 | 007 Colère et liberté intérieure | Jamais publié, mais très proche de 010 (01/12 : « ne confie ce pouvoir à personne ») et de 19/05 et 05/09. À espacer d'au moins deux semaines après 010, et à recentrer sur un angle neuf : la colère est un acte que l'on fait, et personne ne nous a appris le fonctionnement de notre intérieur. |
-| 3 à 5 | Nouveaux enseignements | À fournir par John (ou par ChatGPT à partir des sources), vérifiés contre le catalogue avant toute écriture. À défaut, refaire en version animée un ancien thème fort, datant de plusieurs mois, avec un angle nouveau. |
+| 3 à 5 | Nouveaux enseignements | **Décision de John (03/12/2026)** : 3 nouvelles sources, fournies par John ou par ChatGPT, vérifiées contre le catalogue avant toute écriture. |
 
 Les voix off déjà écrites pour 004, 001 et 009 sont mises de côté : elles reprennent des sujets publiés en novembre.
 
