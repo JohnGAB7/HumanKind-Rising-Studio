@@ -34,7 +34,7 @@ jobs:
           fi
           [ -z "$DIR" ] && { echo "Rien à transcrire"; exit 0; }
           P=$(basename "$DIR")
-          pip install -q faster-whisper==1.0.3
+          pip install -q faster-whisper==1.0.3 requests
           python - "$DIR" <<'PY'
           import sys, json
           from faster_whisper import WhisperModel
