@@ -2,27 +2,33 @@
 
 **Titre de travail : Le silence sous le bruit**
 
-Statut : proposition Claude du 03/12/2026, à valider par John. ≈ 170 mots, durée estimée ≈ 86 s (+ ≈ 3 s de visuel final).
+Statut : **v2** du 03/12/2026, après la revue de ChatGPT sur la PR #2. À valider par John. ≈ 160 mots, durée estimée ≈ 82 s (+ ≈ 3 s de visuel final).
 
-Adaptation originale HumanKind Rising : seules les idées de la source (l'information accumulée n'est souvent que du bavardage dont l'intellect se nourrit ; au-delà existe une intelligence véritable ; la joie devient alors un état naturel et non un but ; on veut toujours aller quelque part, alors que toute expérience de la vie se déroule en soi) sont conservées. L'accroche, les images, l'ordre et les formulations sont propres à HumanKind Rising, et ne sont pas des citations.
+Adaptation originale HumanKind Rising. Idées de la source conservées : l'information accumulée n'est souvent que du bavardage dont l'intellect se nourrit ; si on la dépose, une intelligence véritable fonctionne et l'on n'est plus séparé du créateur ; la joie devient alors naturelle (ni aspirée, ni attendue, ni créée) ; sans elle on veut toujours aller quelque part, quelle que soit la direction ; toute la vie se déroule en soi ; le sans-limite est un gouffre sans fond, et un gouffre sans fond n'est pas dangereux ; ce n'est pas un piège mais une porte. Les formulations sont propres à HumanKind Rising et ne sont pas des citations.
+
+## Changements v1 → v2 (revue ChatGPT)
+
+- Retenu : le mécanisme « l'intellect se nourrit du bavardage, il faut le poser » ; la non-séparation avec le créateur ; la triple précision sur la joie ; « nord, sud, peu importe » ; le gouffre sans fond et la porte, cœur de la source, qui remplacent l'ajout « ta joie, ta peur, ton émerveillement ».
+- Adapté : « le Créateur » devient « ce qui t'a créé », plus universel et fidèle à « you and the creator are not different ». La chute « This is not a trap. This is the door » n'est pas traduite mot à mot (règle d'originalité) : « Ce que tu prenais pour un vide… est peut-être une porte. »
+- Gardé de la v1 : l'accroche sur les informations. Le CTA vient après une vraie respiration (2,5 s avant réduction).
 
 ---
 
-Chaque jour, nous avalons des milliers d'informations. Ce que l'un a dit. Ce que l'autre a fait. Ce qu'il faudrait penser.
+Chaque jour, nous avalons des milliers d'informations. Ce que l'un a dit. Ce que l'autre a fait.
 
-Notre mental s'en nourrit, s'en remplit… et appelle cela savoir.
+Notre intellect s'en nourrit… mais une bonne part n'est que du bavardage.
 
-Mais une tête pleine n'est pas forcément une tête claire.
+Pose-le, un instant. Une autre intelligence s'éveille : celle où plus rien ne te sépare de ce qui t'a créé.
 
-Sous ce bruit, il existe une autre intelligence. Plus silencieuse. Qui n'a besoin de rien accumuler pour voir.
+Alors la joie n'est plus à poursuivre, ni à attendre, ni à fabriquer. Elle est ta nature.
 
-Quand elle s'éveille, la joie cesse d'être un objectif. Elle devient simplement… notre état naturel.
+Sans elle, au nord, au sud, peu importe : il faut toujours aller quelque part.
 
-Nous voulons sans cesse aller quelque part. Plus loin. Plus haut. Ailleurs.
+Pourtant, où que tu ailles, toute ta vie se déroule en toi.
 
-Pourtant, où que tu ailles, tout ce que tu vis se déroule en toi. Ta joie, ta peur, ton émerveillement : rien de tout cela n'habite le paysage.
+Le sans-limite ressemble à un gouffre sans fond. Mais dans une chute, ce qui blesse, c'est le fond. Sans fond… rien ne peut te briser.
 
-Alors, avant d'ajouter une information de plus… offre-toi une seconde de silence. C'est souvent là que l'on commence enfin à voir.
+Ce que tu prenais pour un vide… est peut-être une porte.
 
 Si ces mots t'ont parlé, partage-les à quelqu'un qui compte, et abonne-toi pour continuer ce chemin ensemble.
 
@@ -31,21 +37,21 @@ Si ces mots t'ont parlé, partage-les à quelqu'un qui compte, et abonne-toi pou
 ## Version balisée ElevenLabs (Multilingual v2)
 
 ```
-Chaque jour, nous avalons des milliers d'informations. <break time="0.3s" /> Ce que l'un a dit. <break time="0.2s" /> Ce que l'autre a fait. <break time="0.2s" /> Ce qu'il faudrait penser. <break time="0.7s" />
+Chaque jour, nous avalons des milliers d'informations. <break time="0.3s" /> Ce que l'un a dit. <break time="0.2s" /> Ce que l'autre a fait. <break time="0.7s" />
 
-Notre mental s'en nourrit, <break time="0.2s" /> s'en remplit… <break time="0.3s" /> et appelle cela savoir. <break time="0.8s" />
+Notre intellect s'en nourrit… <break time="0.3s" /> mais une bonne part n'est que du bavardage. <break time="0.8s" />
 
-Mais une tête pleine n'est pas forcément une tête claire. <break time="0.8s" />
+Pose-le, un instant. <break time="0.4s" /> Une autre intelligence s'éveille : <break time="0.3s" /> celle où plus rien ne te sépare <break time="0.2s" /> de ce qui t'a créé. <break time="1.0s" />
 
-Sous ce bruit, il existe une autre intelligence. <break time="0.3s" /> Plus silencieuse. <break time="0.3s" /> Qui n'a besoin de rien accumuler pour voir. <break time="0.8s" />
+Alors la joie n'est plus à poursuivre, <break time="0.2s" /> ni à attendre, <break time="0.2s" /> ni à fabriquer. <break time="0.3s" /> Elle est ta nature. <break time="0.8s" />
 
-Quand elle s'éveille, <break time="0.2s" /> la joie cesse d'être un objectif. <break time="0.3s" /> Elle devient simplement… <break time="0.3s" /> notre état naturel. <break time="0.8s" />
+Sans elle, <break time="0.2s" /> au nord, au sud, <break time="0.2s" /> peu importe : <break time="0.2s" /> il faut toujours aller quelque part. <break time="0.7s" />
 
-Nous voulons sans cesse aller quelque part. <break time="0.3s" /> Plus loin. <break time="0.2s" /> Plus haut. <break time="0.2s" /> Ailleurs. <break time="0.7s" />
+Pourtant, où que tu ailles, <break time="0.3s" /> toute ta vie se déroule en toi. <break time="0.8s" />
 
-Pourtant, où que tu ailles, <break time="0.2s" /> tout ce que tu vis se déroule en toi. <break time="0.3s" /> Ta joie, ta peur, ton émerveillement : <break time="0.2s" /> rien de tout cela n'habite le paysage. <break time="0.8s" />
+Le sans-limite ressemble à un gouffre sans fond. <break time="0.4s" /> Mais dans une chute, <break time="0.2s" /> ce qui blesse, c'est le fond. <break time="0.3s" /> Sans fond… <break time="0.3s" /> rien ne peut te briser. <break time="1.0s" />
 
-Alors, avant d'ajouter une information de plus… <break time="0.4s" /> offre-toi une seconde de silence. <break time="0.8s" /> C'est souvent là <break time="0.2s" /> que l'on commence enfin à voir. <break time="1.3s" />
+Ce que tu prenais pour un vide… <break time="0.4s" /> est peut-être une porte. <break time="1.6s" />
 
 Si ces mots t'ont parlé, <break time="0.2s" /> partage-les à quelqu'un qui compte, <break time="0.2s" /> et abonne-toi pour continuer ce chemin ensemble.
 ```
