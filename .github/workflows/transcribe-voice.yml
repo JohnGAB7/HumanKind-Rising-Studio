@@ -5,7 +5,11 @@ on:
     inputs:
       production:
         description: "Production (ex. 011-intelligence-et-abandon-du-bavardage)"
-        required: true
+        required: false
+  push:
+    paths:
+      - ".github/workflows/transcribe-voice.yml"
+      - "*/*/animation/voix-off.mp3"
 
 permissions:
   contents: write
@@ -22,7 +26,14 @@ jobs:
       - name: Transcrire voix-off.mp3 avec les temps de chaque mot
         run: |
           P="${{ github.event.inputs.production }}"
-          DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
+          if [ -n "$P" ]; then
+            DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
+          else
+            # sans précision : la première production qui a une voix off mais pas encore ses temps de mots
+            for V in $(ls -t */*/animation/voix-off.mp3); do D=${V%/animation/voix-off.mp3}; [ -f "$D/animation/voix-off-mots.json" ] || { DIR=$D; break; }; done
+          fi
+          [ -z "$DIR" ] && { echo "Rien à transcrire"; exit 0; }
+          P=$(basename "$DIR")
           pip install -q faster-whisper==1.0.3
           python - "$DIR" <<'PY'
           import sys, json
