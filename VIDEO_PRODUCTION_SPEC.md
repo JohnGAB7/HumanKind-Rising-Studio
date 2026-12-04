@@ -21,3 +21,8 @@
 - **Appel final** : afficher les pictogrammes j'aime, partager et s'abonner comme dans la 003, même si la voix ne dit pas « like ».
 - **Calage** : voix, textes et images alignés mot par mot. Le workflow `transcribe-voice.yml` produit `animation/voix-off-mots.json` (temps de chaque mot) dès que `voix-off.mp3` est déposé ; on cale l'animation sur ce fichier.
 - **Visuels** : on n'utilise pas forcément toutes les images ; priorité à l'impact. Les visuels en plus peuvent servir après la voix, pour l'appel et la signature, sans casser l'alignement.
+
+## Règle de John du 04/12/2026
+
+- Le **texte final** de la voix off (simple et balisé pour ElevenLabs) n'est donné à John **qu'après la revue de ChatGPT**. Claude examine cette revue (garder, modifier, refuser, en argumentant), puis livre la version définitive.
+- Le catalogue `docs/CATALOGUE-TIKTOK.md` est la référence anti-doublon : on ne retourne pas sur TikTok pour vérifier un sujet. John signale ses publications et Claude met le catalogue à jour.
