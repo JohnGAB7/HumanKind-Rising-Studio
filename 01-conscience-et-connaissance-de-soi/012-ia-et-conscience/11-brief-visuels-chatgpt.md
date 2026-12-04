@@ -1,8 +1,8 @@
 # Brief visuels pour ChatGPT — 012 « Ce qui n'est pas mécanique »
 
-Version du 04/12/2026, alignée sur la voix off v1 (`07-final-voiceover.md`). À ajuster si la voix off change à la relecture.
+Version du 04/12/2026, alignée sur la voix off définitive v2 (`07-final-voiceover.md`, après la revue de ChatGPT).
 
-Claude anime ces images (zoom lent, dérive, fondus) et dessine lui-même la rupture centrale : sur fond noir, une grille de circuits froide face à un cercle de lumière qui respire (« Une machine peut faire beaucoup à ta place. Jamais être consciente à ta place. »). Les textes, l'appel final et la signature sont ajoutés au montage. Chaque prompt est **autonome** : John peut les envoyer un par un.
+Claude anime ces images (zoom lent, dérive, fondus) et dessine lui-même la rupture centrale : sur fond noir, une grille de circuits froide face à un cercle de lumière qui respire (« Une machine peut faire beaucoup à ta place. Mais personne ne peut devenir conscient à ta place. »). Les textes, l'appel final et la signature sont ajoutés au montage. Chaque prompt est **autonome** : John peut les envoyer un par un.
 
 **Cohérence des 6 images** : photoréalisme cinématographique, palette bleu profond, turquoise, or doux et touches de cuivre, lumière naturelle directionnelle, grain fin. Le tiers central de chaque image reste peu chargé, pour les textes. **Aucun robot, aucun androïde, aucune silhouette humaine, aucun écran avec du texte** : l'IA est suggérée, jamais montrée comme un personnage. Elles ne reprennent ni les visuels de la 007 (rouages, orage, braise, prairie au vent, canyon, aube sur les montagnes, étincelle au-dessus d'un lac) ni ceux de la 011 (eau, lacs, fleur, chemin).
 
@@ -18,9 +18,9 @@ Dépôt : `01-conscience-et-connaissance-de-soi/012-ia-et-conscience/animation/v
 > Image photoréaliste verticale 9:16, 1080×1920. Dans une obscurité bleu nuit, des milliers de minuscules points de lumière turquoise et dorés forment des filaments qui se rejoignent et s'écoulent vers le spectateur, comme une nébuleuse de données vivante. Sensation d'une puissance immense qui approche, belle et un peu vertigineuse. Faible profondeur de champ, centre plus sombre et dégagé. Aucun robot, aucun humain, aucun visage, aucune main, aucun écran, aucun texte, aucun chiffre, aucun logo, aucun filigrane.
 
 ## 2. `deux-regards.jpg`
-**Voix :** « Avec de la peur, tout devient un problème. Avec de l'ouverture, tout devient une possibilité. Le monde est le même. C'est ton regard qui change. »
+**Voix :** « Avec de la peur, tout devient un problème. Avec de l'ouverture, tout devient une possibilité. Le changement est réel. Mais ce que tu en fais dépend de ton regard. »
 
-> Image photoréaliste verticale 9:16, 1080×1920. Un seul et même paysage de collines et de vallée, vu de haut : la moitié supérieure est encore sous un ciel d'orage bleu acier et dans l'ombre, la moitié inférieure est baignée d'une lumière dorée de fin de journée qui perce les nuages. La frontière entre ombre et lumière traverse l'image en douceur. Sensation : le monde est le même, seul l'éclairage change. Palette : bleu profond, gris acier, or doux, cuivre. Aucun humain, aucun bâtiment, aucun visage, aucun texte, aucun logo, aucun filigrane.
+> Image photoréaliste verticale 9:16, 1080×1920. Un seul et même paysage de collines et de vallée, vu de haut : la moitié supérieure est encore sous un ciel d'orage bleu acier et dans l'ombre, la moitié inférieure est baignée d'une lumière dorée de fin de journée qui perce les nuages. La frontière entre ombre et lumière traverse l'image en douceur. Sensation : un même paysage peut être vu comme une menace ou comme une promesse. Palette : bleu profond, gris acier, or doux, cuivre. Aucun humain, aucun bâtiment, aucun visage, aucun texte, aucun logo, aucun filigrane.
 
 ## 3. `repetition.jpg`
 **Voix :** « Pendant des siècles, nous avons mis notre esprit au service de tâches répétitives. Calculer. Classer. Recommencer. »
