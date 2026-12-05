@@ -26,3 +26,4 @@
 
 - Le **texte final** de la voix off (simple et balisé pour ElevenLabs) n'est donné à John **qu'après la revue de ChatGPT**. Claude examine cette revue (garder, modifier, refuser, en argumentant), puis livre la version définitive.
 - Le catalogue `docs/CATALOGUE-TIKTOK.md` est la référence anti-doublon : on ne retourne pas sur TikTok pour vérifier un sujet. John signale ses publications et Claude met le catalogue à jour.
+- Les commentaires GitHub déjà traités sont **supprimés** une fois les décisions reportées dans les fichiers (`07-final-voiceover.md`, tableau « Décisions après la revue »), pour que ChatGPT ne les réanalyse pas. Une seule note d'état reste sur la PR ouverte. Archive des commentaires supprimés : dossier du projet `archives/`.
