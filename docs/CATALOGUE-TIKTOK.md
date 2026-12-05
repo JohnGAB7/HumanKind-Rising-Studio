@@ -23,7 +23,7 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 | 009 Ce qui comptera encore | 26/11/2026 (45 s) | à confirmer par John |
 | 010 Choisir sa propre folie | 01/12/2026 (65 s) | animé |
 | 011 Intelligence au-delà du bavardage | **pas encore publié** | animé, prêt |
-| 012 Ce qui n'est pas mécanique (IA et conscience) | en préparation (voix off v1) | |
+| 012 Ce qui n'est pas mécanique (IA et conscience) | vidéo faite le 05/12, **mise de côté par John** (« ne me parle pas trop ») | animé |
 | 013 L'eau vive (stagnation) | en préparation (voix off v1) | |
 
 Backlog Notion « À valider », déjà publié selon toute probabilité : « Observer son esprit » (17/11), « Le corps et l'esprit : des instruments » (14/11, « tremplin, pas une prison »), « Adapter le passé en sagesse » (12/11), « La vie ne cesse jamais de s'ouvrir » / « Nature Of Life » (03/11). Non retrouvés : « Dépasser les divisions du mental », « Tu n'es pas ce que tu accumules ».
