@@ -22,7 +22,7 @@ Dépôt : `02-liberte-interieure-et-maitrise-de-soi/014-friction-interieure/anim
 
 > Image photoréaliste verticale 9:16, 1080×1920. Gros plan d'une corde épaisse tendue à l'extrême, dont les fibres commencent à s'effilocher au centre, sur un fond sombre bleu nuit ; une lumière rasante cuivrée souligne la tension. Sensation de crispation intérieure, de force qui se retourne contre elle-même. Très minimaliste. Aucune main, aucun humain, aucun texte, aucun logo, aucun filigrane.
 
-## 3. `voilier-libre.jpg`
+## 3. `planeur.jpg`
 **Voix :** « Être à l'aise ne veut pas dire en faire moins. Cela veut dire ne plus te freiner toi-même. »
 
 > Image photoréaliste verticale 9:16, 1080×1920. Un grand oiseau de mer, ailes déployées et immobiles, qui plane sans effort au-dessus d'une falaise dans un vent porteur, lumière dorée du soir. Sensation d'efficacité sans effort, de puissance détendue. Ciel bleu profond qui vire à l'or. L'oiseau est vu de loin, en silhouette élégante. Aucun humain, aucun texte, aucun logo, aucun filigrane.
