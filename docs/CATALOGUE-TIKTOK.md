@@ -2,7 +2,11 @@
 
 Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au total : les plus anciennes n'ont pas été relevées). Source : la liste publique des vidéos du compte, avec la date, la durée et le début de la légende.
 
-**À consulter avant de choisir un sujet ou d'écrire une voix off.** Un thème déjà publié peut être refait dans le nouveau format animé, mais seulement avec un angle, une accroche, des images et une conclusion nouveaux, et pas dans les semaines qui suivent sa première publication.
+**À consulter avant de choisir un sujet ou d'écrire une voix off. C'est la référence : on ne retourne pas sur TikTok pour vérifier un sujet** (chaque relevé du site coûte des crédits).
+
+**Mise à jour** : à chaque publication, John indique la date (ou la vidéo publiée) et Claude met à jour le tableau ci-dessous et la liste complète, dans le même fil. Un nouveau relevé complet du site ne se fait que sur demande de John.
+
+**Dernière mise à jour : 06/12/2026.** Un thème déjà publié peut être refait dans le nouveau format animé, mais seulement avec un angle, une accroche, des images et une conclusion nouveaux, et pas dans les semaines qui suivent sa première publication.
 
 ## Correspondance avec les dossiers du dépôt
 
@@ -14,11 +18,14 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 | 004 Amour sans idéalisation | 29/11/2026 (65 s) | à confirmer par John |
 | 005 Solitude choisie et silence | 28/11/2026 (55 s) | à confirmer par John |
 | 006 Humilité et paix intérieure | 27/11/2026 (55 s) | à confirmer par John |
-| 007 Colère et liberté intérieure | **pas encore publié** | |
+| 007 Colère et liberté intérieure | publiée entre le 03/12 et le 06/12/2026 | animé |
 | 008 Paradis et présence | 30/11/2026 (58 s) | animé |
 | 009 Ce qui comptera encore | 26/11/2026 (45 s) | à confirmer par John |
 | 010 Choisir sa propre folie | 01/12/2026 (65 s) | animé |
-| 011 Intelligence au-delà du bavardage | **pas encore publié** | |
+| 011 Intelligence au-delà du bavardage | publiée entre le 03/12 et le 06/12/2026 | animé |
+| 012 Ce qui n'est pas mécanique (IA et conscience) | vidéo faite le 05/12, **mise de côté par John** (« ne me parle pas trop ») | animé |
+| 013 L'eau vive (stagnation) | publiée entre le 05/12 et le 06/12/2026 | animé |
+| 014 Le frein intérieur (friction, comparaison) | **mis de côté par John le 06/12** (voix off v1 seulement) ; très proche du 31/08 | |
 
 Backlog Notion « À valider », déjà publié selon toute probabilité : « Observer son esprit » (17/11), « Le corps et l'esprit : des instruments » (14/11, « tremplin, pas une prison »), « Adapter le passé en sagesse » (12/11), « La vie ne cesse jamais de s'ouvrir » / « Nature Of Life » (03/11). Non retrouvés : « Dépasser les divisions du mental », « Tu n'es pas ce que tu accumules ».
 
@@ -32,6 +39,8 @@ Backlog Notion « À valider », déjà publié selon toute probabilité : « Ob
 - **Comparaison, être « meilleur » que les autres** : 13/06, 07/06, 09/07, 15/07, 31/08, 28/03.
 - **Conclusions, ne pas savoir** : 16/02, 28/06, 22/07, 24/09, 22/09.
 - **Arriver et repartir les mains vides** : 24/06, 02/08.
+- **Technologie, IA et conscience** : 28/07, 20/10 (et 012 en préparation).
+- **Perfection, s'améliorer, grandir** : 27/03, 03/07, 01/10, 06/09 (et 013 en préparation).
 
 ## Liste complète (date, durée, début de la légende)
 
