@@ -6,7 +6,7 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 
 **Mise à jour** : à chaque publication, John indique la date (ou la vidéo publiée) et Claude met à jour le tableau ci-dessous et la liste complète, dans le même fil. Un nouveau relevé complet du site ne se fait que sur demande de John.
 
-**Dernière mise à jour : 04/12/2026.** Un thème déjà publié peut être refait dans le nouveau format animé, mais seulement avec un angle, une accroche, des images et une conclusion nouveaux, et pas dans les semaines qui suivent sa première publication.
+**Dernière mise à jour : 06/12/2026.** Un thème déjà publié peut être refait dans le nouveau format animé, mais seulement avec un angle, une accroche, des images et une conclusion nouveaux, et pas dans les semaines qui suivent sa première publication.
 
 ## Correspondance avec les dossiers du dépôt
 
@@ -22,7 +22,7 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 | 008 Paradis et présence | 30/11/2026 (58 s) | animé |
 | 009 Ce qui comptera encore | 26/11/2026 (45 s) | à confirmer par John |
 | 010 Choisir sa propre folie | 01/12/2026 (65 s) | animé |
-| 011 Intelligence au-delà du bavardage | **pas encore publié** | animé, prêt |
+| 011 Intelligence au-delà du bavardage | publiée entre le 03/12 et le 06/12/2026 (date exacte à préciser par John) | animé |
 | 012 Ce qui n'est pas mécanique (IA et conscience) | vidéo faite le 05/12, **mise de côté par John** (« ne me parle pas trop ») | animé |
 | 013 L'eau vive (stagnation) | vidéo prête le 05/12, pas encore publiée | animé, prêt |
 | 014 Le frein intérieur (friction, comparaison) | **mis de côté par John le 06/12** (voix off v1 seulement) ; très proche du 31/08 | |
