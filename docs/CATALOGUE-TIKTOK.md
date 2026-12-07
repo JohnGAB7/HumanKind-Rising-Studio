@@ -28,6 +28,7 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 | 015 Ce que tu as, ce que tu es (format court) | en préparation (voix off v1) | |
 | 016 Détendu et pleinement vivant (l'aise, le verre, la méditation ; format court) | en préparation (voix off v1) | |
 | 017 Qui répond à ta place ? (réagir ou répondre ; format court) | en préparation (voix off v1) ; proche du 13/01 et du 02/07, à espacer de la 007 | |
+| 018 Deviens-le vraiment (attentes, excellence, engagement ; format court) | en préparation (voix off v1) ; proche de la 003 (02/12), pas avant le 23/12 | |
 | 014 Le frein intérieur (friction, comparaison) | **mis de côté par John le 06/12** (voix off v1 seulement) ; très proche du 31/08 | |
 
 Backlog Notion « À valider », déjà publié selon toute probabilité : « Observer son esprit » (17/11), « Le corps et l'esprit : des instruments » (14/11, « tremplin, pas une prison »), « Adapter le passé en sagesse » (12/11), « La vie ne cesse jamais de s'ouvrir » / « Nature Of Life » (03/11). Non retrouvés : « Dépasser les divisions du mental », « Tu n'es pas ce que tu accumules ».
