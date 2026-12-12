@@ -1,0 +1,63 @@
+name: Images Pixabay (recherche automatique)
+
+# Lit animation/images-recherche.json d'une production :
+#   [{"id": "verre", "q": "glass whiskey window sunset", "colors": "orange"}, ...]
+# et télécharge 4 candidates verticales par visuel dans animation/candidats/,
+# avec leurs crédits (candidats/credits.json). Claude choisit ensuite et met au format 1080×1920.
+# Secret à créer par John : PIXABAY_API_KEY. Licence : Pixabay Content License (crédit indiqué dans la légende).
+
+on:
+  workflow_dispatch:
+    inputs:
+      production:
+        description: "Production (ex. 015-ce-que-tu-as-et-ce-que-tu-es)"
+        required: true
+  push:
+    paths:
+      - "*/*/animation/images-recherche.json"
+
+permissions:
+  contents: write
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Chercher et télécharger les images
+        env:
+          PX_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          [ -z "$PX_KEY" ] && { echo "Secret PIXABAY_API_KEY manquant"; exit 1; }
+          P="${{ github.event.inputs.production }}"
+          if [ -z "$P" ]; then
+            P=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null | grep -oP '^[^/]+/\K[^/]+(?=/animation/images-recherche.json)' | head -1)
+          fi
+          DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
+          F="$DIR/animation/images-recherche.json"
+          [ -f "$F" ] || { echo "Fichier introuvable : $F"; exit 1; }
+          OUT="$DIR/animation/candidats"; mkdir -p "$OUT"; echo '[]' > "$OUT/credits.json"
+          jq -c '.[]' "$F" | while read -r item; do
+            ID=$(jq -r .id <<<"$item"); Q=$(jq -r .q <<<"$item"); COL=$(jq -r '.colors // ""' <<<"$item")
+            RES=$(curl -sS -G "https://pixabay.com/api/" --data-urlencode "key=$PX_KEY" --data-urlencode "q=$Q" \
+              -d image_type=photo -d orientation=vertical -d safesearch=true -d per_page=12 -d min_height=1200 \
+              ${COL:+--data-urlencode "colors=$COL"})
+            # exclure les images avec des personnes
+            echo "$RES" | jq -c '[.hits[] | select((.tags|test("people|person|woman|man|girl|boy|face|portrait|child|hand"))|not)][:4] | to_entries[]' | while read -r h; do
+              N=$(( $(jq .key <<<"$h") + 1 ))
+              URL=$(jq -r .value.largeImageURL <<<"$h")
+              curl -sS -o "$OUT/$ID-$N.jpg" "$URL"
+              jq --arg f "$ID-$N.jpg" --argjson v "$(jq .value <<<"$h")" '. + [{fichier:$f, page:$v.pageURL, auteur:$v.user, tags:$v.tags, l:$v.imageWidth, h:$v.imageHeight}]' "$OUT/credits.json" > c.tmp && mv c.tmp "$OUT/credits.json"
+            done
+            sleep 1
+          done
+          ls -la "$OUT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$OUT"
+          git commit -m "Images candidates Pixabay $(basename $DIR) [skip ci]" || exit 0
+          git pull --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
