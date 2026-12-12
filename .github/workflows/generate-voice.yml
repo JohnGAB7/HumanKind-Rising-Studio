@@ -5,7 +5,7 @@ name: Voix off ElevenLabs (génération automatique)
 # Secrets à créer par John dans GitHub (Settings > Secrets and variables > Actions) :
 #   ELEVENLABS_API_KEY   : clé API ElevenLabs
 #   ELEVENLABS_VOICE_ID  : identifiant de la voix choisie
-# Variable facultative : ELEVENLABS_MODEL (défaut eleven_multilingual_v2, qui lit les balises <break>)
+# Variable facultative : ELEVENLABS_MODEL (défaut eleven_v3, le modèle utilisé par John ; les <break> sont convertis en [pause])
 
 on:
   workflow_dispatch:
@@ -44,9 +44,18 @@ jobs:
           DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
           F="$DIR/animation/voix-off-elevenlabs.txt"
           [ -f "$F" ] || { echo "Texte introuvable : $F"; exit 1; }
-          jq -n --rawfile t "$F" --arg m "${XI_MODEL:-eleven_multilingual_v2}" \
-            '{text: ($t|gsub("\\s+$";"")), model_id: $m, language_code: "fr",
-              voice_settings: {stability: 0.55, similarity_boost: 0.8, style: 0.15, use_speaker_boost: true, speed: 0.95}}' > body.json
+          M="${XI_MODEL:-eleven_v3}"
+          if [[ "$M" == eleven_v3* || "$M" == eleven_v4* ]]; then
+            # v3/v4 ne lisent pas les balises <break> : pause longue -> [pause], pause courte -> supprimée (la ponctuation suffit)
+            perl -pe 's{\s*<break time="([0-9.]+)s"\s*/>}{$1 >= 0.7 ? " [pause]" : ""}ge' "$F" > texte.txt
+            VS='{"stability": 0.5, "similarity_boost": 0.8}'
+          else
+            cp "$F" texte.txt
+            VS='{"stability": 0.55, "similarity_boost": 0.8, "style": 0.15, "use_speaker_boost": true, "speed": 0.95}'
+          fi
+          cat texte.txt
+          jq -n --rawfile t texte.txt --arg m "$M" --argjson vs "$VS" \
+            '{text: ($t|gsub("\\s+$";"")), model_id: $m, language_code: "fr", voice_settings: $vs}' > body.json
           HTTP=$(curl -sS -o "$DIR/animation/voix-off.mp3" -w '%{http_code}' \
             -X POST "https://api.elevenlabs.io/v1/text-to-speech/$XI_VOICE?output_format=mp3_44100_128" \
             -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" --data @body.json)
