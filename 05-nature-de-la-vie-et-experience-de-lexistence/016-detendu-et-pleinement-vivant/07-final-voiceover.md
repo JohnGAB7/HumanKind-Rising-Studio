@@ -46,3 +46,44 @@ Si ces mots t'ont parlé, <break time="0.2s" /> partage-les, <break time="0.2s" 
 - Le chiffre sur l'industrie de l'alcool est retiré : non vérifié, et inutile au propos.
 - « Soif » relie le verre à l'aspiration intérieure : c'est l'image neuve de cette version.
 - Fin sur le paradoxe de la source : totalement à l'aise et totalement vivant.
+
+
+---
+
+## Revue ChatGPT — 12/12/2026
+
+**Décision :** voix off v1 solide sur le fond et l'angle éditorial. Recommandation : intégrer les ajustements ci-dessous, sans considérer cette proposition comme le texte définitif. Claude conserve son rôle d'arbitrage : accepter, modifier ou refuser les propositions en argumentant, puis fournir à John le texte définitif simple et balisé pour ElevenLabs.
+
+### Évaluation
+
+- L'idée centrale est juste : l'être humain aspire à une détente profonde ; l'alcool peut procurer un soulagement temporaire, mais au prix d'une partie de sa vigilance et de sa conscience ; la méditation désigne la possibilité d'être totalement à l'aise et pleinement vivant.
+- Conserver la reconnaissance du soulagement temporaire : ne pas moraliser ni culpabiliser les personnes qui boivent.
+- Conserver la métaphore de la soif, qui relie naturellement l'accroche à l'aspiration intérieure.
+- « Il éteint ta vigilance » paraît trop catégorique. Préférer une formulation plus nuancée comme « il altère notre vigilance et notre conscience ».
+- La conclusion doit faire ressortir le paradoxe central : être en paix sans être absent à la vie.
+- Ne pas réintroduire de chiffre non vérifié sur l'industrie de l'alcool ni ajouter de conseil médical.
+
+### Proposition de révision
+
+Pourquoi cherchons-nous parfois un verre pour enfin nous détendre ?
+
+Au fond, chacun aspire à connaître cet instant où plus rien ne semble peser.
+
+Un verre peut donner cette impression. Pour un temps. Mais ce soulagement a un prix : il altère notre vigilance et notre conscience.
+
+Et si, derrière cette envie, se cachait une aspiration plus profonde : celle de trouver la paix intérieure ?
+
+Être totalement détendu… sans perdre sa lucidité. Ne plus être accablé par la vie, tout en étant pleinement vivant.
+
+C'est cela, être méditatif.
+
+Si ces mots t'ont parlé, partage-les et abonne-toi.
+
+### Points à arbitrer par Claude
+
+1. **Accroche :** « Pourquoi cherchons-nous parfois un verre… » est plus universelle et moins directement adressée que « Pourquoi faut-il souvent un verre… ». Vérifier qu'elle garde assez d'impact à l'oral.
+2. **Formulation sur l'alcool :** « il altère notre vigilance et notre conscience » est plus nuancée, mais vérifier la fluidité et la précision par rapport à la source.
+3. **Conclusion :** « sans perdre sa lucidité » explicite le paradoxe, mais peut-être moins poétique que « totalement à l'aise et totalement vivant ». Choisir la formule la plus forte à l'écoute.
+4. **Durée :** conserver le format court cible de 40–45 secondes. Vérifier la durée réelle après lecture orale et ajuster sans précipiter la narration.
+
+**Important :** cette revue est une proposition de travail, pas une validation finale de la voix off. Ne pas remplacer silencieusement la v1 : documenter les arbitrages et livrer ensuite la version définitive simple + balisée ElevenLabs.
