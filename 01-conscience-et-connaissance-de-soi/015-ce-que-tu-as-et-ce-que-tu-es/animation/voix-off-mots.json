@@ -2,561 +2,556 @@
 {
 "w": "Où",
 "start": 0.0,
-"end": 0.3
+"end": 0.28
 },
 {
 "w": "s",
-"start": 0.3,
-"end": 0.6
+"start": 0.28,
+"end": 0.52
 },
 {
 "w": "'arrête",
-"start": 0.6,
-"end": 0.8
+"start": 0.52,
+"end": 0.7
 },
 {
 "w": "ce",
-"start": 0.8,
-"end": 1.04
+"start": 0.7,
+"end": 0.94
 },
 {
 "w": "que",
-"start": 1.04,
-"end": 1.16
+"start": 0.94,
+"end": 1.06
 },
 {
 "w": "tu",
-"start": 1.16,
-"end": 1.46
+"start": 1.06,
+"end": 1.36
 },
 {
 "w": "as",
-"start": 1.46,
-"end": 2.06
+"start": 1.36,
+"end": 1.94
 },
 {
 "w": "et",
-"start": 2.06,
-"end": 2.8
+"start": 1.94,
+"end": 2.58
 },
 {
 "w": "où",
-"start": 2.8,
-"end": 3.16
+"start": 2.58,
+"end": 2.86
 },
 {
 "w": "commence",
-"start": 3.16,
-"end": 3.74
+"start": 2.86,
+"end": 3.46
 },
 {
 "w": "ce",
-"start": 3.74,
-"end": 4.04
+"start": 3.46,
+"end": 3.86
 },
 {
 "w": "que",
-"start": 4.04,
-"end": 4.2
+"start": 3.86,
+"end": 4.02
 },
 {
 "w": "tu",
-"start": 4.2,
-"end": 4.5
+"start": 4.02,
+"end": 4.32
 },
 {
 "w": "es",
-"start": 4.5,
-"end": 6.34
+"start": 4.32,
+"end": 4.9
 },
 {
 "w": "?",
-"start": 6.34,
-"end": 7.16
+"start": 4.9,
+"end": 6.26
 },
 {
 "w": "Ta",
-"start": 7.16,
-"end": 7.34
+"start": 6.26,
+"end": 6.42
 },
 {
 "w": "maison,",
-"start": 7.34,
-"end": 7.9
+"start": 6.42,
+"end": 6.9
 },
 {
 "w": "tes",
-"start": 8.3,
-"end": 8.54
+"start": 7.04,
+"end": 7.26
 },
 {
 "w": "objets,",
-"start": 8.54,
-"end": 9.22
+"start": 7.26,
+"end": 7.86
 },
 {
 "w": "ils",
-"start": 9.66,
-"end": 9.86
+"start": 8.38,
+"end": 8.54
 },
 {
 "w": "sont",
-"start": 9.86,
-"end": 10.08
+"start": 8.54,
+"end": 8.74
 },
 {
 "w": "à",
-"start": 10.08,
-"end": 10.36
+"start": 8.74,
+"end": 9.0
 },
 {
-"w": "toi,",
-"start": 10.36,
-"end": 10.74
+"w": "toi.",
+"start": 9.0,
+"end": 9.5
 },
 {
-"w": "ils",
-"start": 11.72,
-"end": 11.88
+"w": "Ils",
+"start": 10.28,
+"end": 10.46
 },
 {
 "w": "ne",
-"start": 11.88,
-"end": 12.12
+"start": 10.46,
+"end": 10.72
 },
 {
 "w": "sont",
-"start": 12.12,
-"end": 12.26
+"start": 10.72,
+"end": 11.02
 },
 {
 "w": "pas",
-"start": 12.26,
-"end": 12.78
+"start": 11.02,
+"end": 11.78
 },
 {
-"w": "toi,",
-"start": 12.78,
-"end": 13.32
+"w": "toi.",
+"start": 11.78,
+"end": 12.18
 },
 {
-"w": "ça,",
-"start": 13.78,
-"end": 14.22
+"w": "Ça,",
+"start": 13.14,
+"end": 13.62
 },
 {
 "w": "c",
-"start": 14.4,
-"end": 14.56
+"start": 13.78,
+"end": 13.98
 },
 {
 "w": "'est",
-"start": 14.56,
-"end": 14.64
+"start": 13.98,
+"end": 14.08
 },
 {
 "w": "évident.",
-"start": 14.64,
-"end": 15.42
+"start": 14.08,
+"end": 14.72
 },
 {
 "w": "Mais",
-"start": 17.0,
-"end": 17.22
+"start": 15.92,
+"end": 16.08
 },
 {
 "w": "ton",
-"start": 17.22,
-"end": 17.42
+"start": 16.08,
+"end": 16.28
 },
 {
 "w": "corps,",
-"start": 17.42,
-"end": 17.92
+"start": 16.28,
+"end": 16.7
 },
 {
 "w": "il",
-"start": 18.56,
-"end": 18.76
+"start": 17.42,
+"end": 17.6
 },
 {
 "w": "s",
-"start": 18.76,
-"end": 18.9
+"start": 17.6,
+"end": 17.72
 },
 {
 "w": "'est",
-"start": 18.9,
-"end": 19.08
+"start": 17.72,
+"end": 17.86
 },
 {
 "w": "construit",
-"start": 19.08,
-"end": 20.0
+"start": 17.86,
+"end": 18.7
 },
 {
 "w": "repas",
-"start": 20.0,
-"end": 20.52
+"start": 18.7,
+"end": 19.14
 },
 {
 "w": "après",
-"start": 20.52,
-"end": 20.86
+"start": 19.14,
+"end": 19.34
 },
 {
 "w": "repas",
-"start": 20.86,
-"end": 21.66
+"start": 19.34,
+"end": 19.94
 },
 {
 "w": "avec",
-"start": 21.66,
-"end": 22.1
+"start": 19.94,
+"end": 20.34
 },
 {
 "w": "ce",
-"start": 22.1,
-"end": 22.34
+"start": 20.34,
+"end": 20.54
 },
 {
 "w": "que",
-"start": 22.34,
-"end": 22.44
+"start": 20.54,
+"end": 20.64
 },
 {
 "w": "tu",
-"start": 22.44,
-"end": 22.68
+"start": 20.64,
+"end": 20.78
 },
 {
 "w": "as",
-"start": 22.68,
-"end": 22.9
+"start": 20.78,
+"end": 20.92
 },
 {
-"w": "à",
-"start": 22.9,
-"end": 22.94
-},
-{
-"w": "manger.",
-"start": 22.94,
-"end": 23.58
+"w": "mangé.",
+"start": 20.92,
+"end": 21.8
 },
 {
 "w": "Tes",
-"start": 24.7,
-"end": 25.38
+"start": 22.54,
+"end": 22.72
 },
 {
 "w": "opinions,",
-"start": 25.38,
-"end": 25.96
+"start": 22.72,
+"end": 23.14
 },
 {
 "w": "tes",
-"start": 26.32,
-"end": 26.46
+"start": 23.4,
+"end": 23.52
 },
 {
 "w": "souvenirs,",
-"start": 26.46,
-"end": 27.02
+"start": 23.52,
+"end": 23.96
 },
 {
 "w": "tes",
-"start": 27.14,
-"end": 27.32
+"start": 24.06,
+"end": 24.22
 },
 {
-"w": "certitudes",
-"start": 27.32,
-"end": 28.26
+"w": "certitudes,",
+"start": 24.22,
+"end": 25.06
 },
 {
 "w": "ramassées",
-"start": 28.26,
-"end": 29.3
+"start": 25.88,
+"end": 26.22
 },
 {
 "w": "en",
-"start": 29.3,
-"end": 29.62
+"start": 26.22,
+"end": 26.46
 },
 {
 "w": "chemin.",
-"start": 29.62,
-"end": 30.18
+"start": 26.46,
+"end": 26.74
 },
 {
 "w": "Tout",
-"start": 31.98,
-"end": 32.2
+"start": 27.72,
+"end": 28.24
 },
 {
 "w": "cela",
-"start": 32.2,
-"end": 32.54
+"start": 28.24,
+"end": 28.52
 },
 {
 "w": "peut",
-"start": 32.54,
-"end": 32.84
+"start": 28.52,
+"end": 28.76
 },
 {
 "w": "appartenir,",
-"start": 32.84,
-"end": 33.96
+"start": 28.76,
+"end": 30.12
 },
 {
 "w": "mais",
-"start": 34.54,
-"end": 34.72
+"start": 30.34,
+"end": 30.54
 },
 {
 "w": "ce",
-"start": 34.72,
-"end": 34.96
+"start": 30.54,
+"end": 30.72
 },
 {
 "w": "n",
-"start": 34.96,
-"end": 35.22
+"start": 30.72,
+"end": 30.96
 },
 {
 "w": "'est",
-"start": 35.22,
-"end": 35.22
+"start": 30.96,
+"end": 30.96
 },
 {
 "w": "pas",
-"start": 35.22,
-"end": 35.54
+"start": 30.96,
+"end": 31.4
 },
 {
 "w": "toi.",
-"start": 35.54,
-"end": 36.02
+"start": 31.4,
+"end": 31.84
 },
 {
 "w": "Tant",
-"start": 37.62,
-"end": 37.84
+"start": 32.92,
+"end": 33.1
 },
 {
 "w": "que",
-"start": 37.84,
-"end": 37.96
+"start": 33.1,
+"end": 33.24
 },
 {
 "w": "tu",
-"start": 37.96,
-"end": 38.28
+"start": 33.24,
+"end": 33.46
 },
 {
 "w": "confonds",
-"start": 38.28,
-"end": 38.64
+"start": 33.46,
+"end": 33.72
 },
 {
 "w": "les",
-"start": 38.64,
-"end": 38.88
+"start": 33.72,
+"end": 33.94
 },
 {
 "w": "deux,",
-"start": 38.88,
-"end": 39.34
+"start": 33.94,
+"end": 34.28
 },
 {
 "w": "chaque",
-"start": 39.86,
-"end": 40.02
+"start": 34.76,
+"end": 35.0
 },
 {
 "w": "difficulté",
-"start": 40.02,
-"end": 40.76
+"start": 35.0,
+"end": 35.6
 },
 {
 "w": "devient",
-"start": 40.76,
-"end": 41.02
+"start": 35.6,
+"end": 35.88
 },
 {
 "w": "une",
-"start": 41.02,
-"end": 41.36
+"start": 35.88,
+"end": 36.12
 },
 {
 "w": "attaque",
-"start": 41.36,
-"end": 41.74
+"start": 36.12,
+"end": 36.5
 },
 {
 "w": "contre",
-"start": 41.74,
-"end": 42.1
+"start": 36.5,
+"end": 36.94
 },
 {
 "w": "toi.",
-"start": 42.1,
-"end": 42.58
+"start": 36.94,
+"end": 37.46
 },
 {
 "w": "Fais",
-"start": 44.14,
-"end": 44.4
+"start": 38.58,
+"end": 38.68
 },
 {
 "w": "la",
-"start": 44.4,
-"end": 44.68
+"start": 38.68,
+"end": 38.92
 },
 {
-"w": "différence,",
-"start": 44.68,
-"end": 45.34
+"w": "différence",
+"start": 38.92,
+"end": 39.52
 },
 {
 "w": "et",
-"start": 46.16,
-"end": 46.34
+"start": 39.52,
+"end": 40.34
 },
 {
 "w": "il",
-"start": 46.34,
-"end": 46.54
+"start": 40.34,
+"end": 40.56
 },
 {
 "w": "ne",
-"start": 46.54,
-"end": 46.66
+"start": 40.56,
+"end": 40.68
 },
 {
 "w": "reste",
-"start": 46.66,
-"end": 47.0
+"start": 40.68,
+"end": 40.92
 },
 {
 "w": "que",
-"start": 47.0,
-"end": 47.24
+"start": 40.92,
+"end": 41.12
 },
 {
 "w": "des",
-"start": 47.24,
-"end": 47.58
+"start": 41.12,
+"end": 41.42
 },
 {
 "w": "situations.",
-"start": 47.58,
-"end": 48.3
+"start": 41.42,
+"end": 41.92
 },
 {
 "w": "Certaines",
-"start": 49.5,
-"end": 50.02
+"start": 43.4,
+"end": 43.74
 },
 {
 "w": "se",
-"start": 50.02,
-"end": 50.2
+"start": 43.74,
+"end": 43.96
 },
 {
 "w": "règlent,",
-"start": 50.2,
-"end": 51.0
+"start": 43.96,
+"end": 44.9
 },
 {
 "w": "d",
-"start": 51.08,
-"end": 51.3
+"start": 44.98,
+"end": 45.18
 },
 {
 "w": "'autres",
-"start": 51.3,
-"end": 51.5
+"start": 45.18,
+"end": 45.42
 },
 {
 "w": "non.",
-"start": 51.5,
-"end": 52.28
+"start": 45.42,
+"end": 45.72
 },
 {
 "w": "Aucune",
-"start": 53.14,
-"end": 53.66
+"start": 47.28,
+"end": 47.8
 },
 {
 "w": "n",
-"start": 53.66,
-"end": 53.82
+"start": 47.8,
+"end": 47.96
 },
 {
 "w": "'est",
-"start": 53.82,
-"end": 53.98
+"start": 47.96,
+"end": 48.14
 },
 {
 "w": "toi.",
-"start": 53.98,
-"end": 54.28
+"start": 48.14,
+"end": 48.4
 },
 {
 "w": "Si",
-"start": 56.7,
-"end": 56.88
+"start": 49.64,
+"end": 49.88
 },
 {
 "w": "ces",
-"start": 56.88,
-"end": 57.1
+"start": 49.88,
+"end": 50.08
 },
 {
 "w": "mots",
-"start": 57.1,
-"end": 57.3
+"start": 50.08,
+"end": 50.22
 },
 {
 "w": "t",
-"start": 57.3,
-"end": 57.38
+"start": 50.22,
+"end": 50.32
 },
 {
 "w": "'ont",
-"start": 57.38,
-"end": 57.58
+"start": 50.32,
+"end": 50.5
 },
 {
 "w": "parlé,",
-"start": 57.58,
-"end": 58.04
+"start": 50.5,
+"end": 50.96
 },
 {
 "w": "partage",
-"start": 58.58,
-"end": 58.84
+"start": 51.64,
+"end": 51.9
 },
 {
 "w": "-les",
-"start": 58.84,
-"end": 59.1
+"start": 51.9,
+"end": 52.22
 },
 {
 "w": "et",
-"start": 59.1,
-"end": 59.48
+"start": 52.22,
+"end": 52.82
 },
 {
 "w": "abonne",
-"start": 59.48,
-"end": 59.78
+"start": 52.82,
+"end": 53.1
 },
 {
 "w": "-toi.",
-"start": 59.78,
-"end": 59.98
+"start": 53.1,
+"end": 53.34
 }
 ]
