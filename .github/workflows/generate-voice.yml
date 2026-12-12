@@ -48,14 +48,17 @@ jobs:
           if [[ "$M" == eleven_v3* || "$M" == eleven_v4* ]]; then
             # v3/v4 ne lisent pas les balises <break> : pause longue -> [pause], pause courte -> supprimée (la ponctuation suffit)
             perl -pe 's{\s*<break time="([0-9.]+)s"\s*/>}{$1 >= 0.7 ? " [pause]" : ""}ge' "$F" > texte.txt
-            VS='{"stability": 0.5, "similarity_boost": 0.8}'
+            VS='{"stability": 0.5}'
+            LANG=""   # langue « Auto », comme dans l'application de John
           else
             cp "$F" texte.txt
             VS='{"stability": 0.55, "similarity_boost": 0.8, "style": 0.15, "use_speaker_boost": true, "speed": 0.95}'
+            LANG="fr"
           fi
           cat texte.txt
-          jq -n --rawfile t texte.txt --arg m "$M" --argjson vs "$VS" \
-            '{text: ($t|gsub("\\s+$";"")), model_id: $m, language_code: "fr", voice_settings: $vs}' > body.json
+          echo "Voix utilisée : $(curl -sS "https://api.elevenlabs.io/v1/voices/$XI_VOICE" -H "xi-api-key: $XI_KEY" | jq -r '.name // "introuvable"') — modèle $M"
+          jq -n --rawfile t texte.txt --arg m "$M" --arg lg "$LANG" --argjson vs "$VS" \
+            '{text: ($t|gsub("\\s+$";"")), model_id: $m, voice_settings: $vs} + (if $lg == "" then {} else {language_code: $lg} end)' > body.json
           HTTP=$(curl -sS -o "$DIR/animation/voix-off.mp3" -w '%{http_code}' \
             -X POST "https://api.elevenlabs.io/v1/text-to-speech/$XI_VOICE?output_format=mp3_44100_128" \
             -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" --data @body.json)
