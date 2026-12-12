@@ -1,0 +1,62 @@
+name: Voix off ElevenLabs (génération automatique)
+
+# Génère animation/voix-off.mp3 à partir de animation/voix-off-elevenlabs.txt
+# (texte définitif balisé, validé par John), puis lance la transcription des mots.
+# Secrets à créer par John dans GitHub (Settings > Secrets and variables > Actions) :
+#   ELEVENLABS_API_KEY   : clé API ElevenLabs
+#   ELEVENLABS_VOICE_ID  : identifiant de la voix choisie
+# Variable facultative : ELEVENLABS_MODEL (défaut eleven_multilingual_v2, qui lit les balises <break>)
+
+on:
+  workflow_dispatch:
+    inputs:
+      production:
+        description: "Production (ex. 016-detendu-et-pleinement-vivant)"
+        required: true
+  push:
+    paths:
+      - "*/*/animation/voix-off-elevenlabs.txt"
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Générer la voix off
+        env:
+          XI_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          XI_VOICE: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          XI_MODEL: ${{ vars.ELEVENLABS_MODEL }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -z "$XI_KEY" ] || [ -z "$XI_VOICE" ] && { echo "Secrets ELEVENLABS_API_KEY / ELEVENLABS_VOICE_ID manquants"; exit 1; }
+          P="${{ github.event.inputs.production }}"
+          if [ -z "$P" ]; then
+            P=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null | grep -oP '^[^/]+/\K[^/]+(?=/animation/voix-off-elevenlabs.txt)' | head -1)
+          fi
+          DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
+          F="$DIR/animation/voix-off-elevenlabs.txt"
+          [ -f "$F" ] || { echo "Texte introuvable : $F"; exit 1; }
+          jq -n --rawfile t "$F" --arg m "${XI_MODEL:-eleven_multilingual_v2}" \
+            '{text: ($t|gsub("\\s+$";"")), model_id: $m, language_code: "fr",
+              voice_settings: {stability: 0.55, similarity_boost: 0.8, style: 0.15, use_speaker_boost: true, speed: 0.95}}' > body.json
+          HTTP=$(curl -sS -o "$DIR/animation/voix-off.mp3" -w '%{http_code}' \
+            -X POST "https://api.elevenlabs.io/v1/text-to-speech/$XI_VOICE?output_format=mp3_44100_128" \
+            -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" --data @body.json)
+          [ "$HTTP" = 200 ] || { echo "Erreur ElevenLabs $HTTP"; cat "$DIR/animation/voix-off.mp3"; exit 1; }
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "$DIR/animation/voix-off.mp3" || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DIR/animation/voix-off.mp3"
+          git commit -m "Voix off ElevenLabs $(basename $DIR) [skip ci]"
+          git pull --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+          # un push fait par le bot ne déclenche pas d'autre workflow : on lance la transcription explicitement
+          gh workflow run transcribe-voice.yml --ref ${{ github.ref_name }} -f production=$(basename $DIR)

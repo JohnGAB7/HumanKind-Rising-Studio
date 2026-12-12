@@ -2,6 +2,8 @@
 
 Dépôt éditorial et de production vidéo de HumanKind Rising.
 
+**➡️ Commencer par [`ETAT-DU-PROJET.md`](./ETAT-DU-PROJET.md)** : où en est chaque vidéo et ce qui est attendu maintenant.
+
 ## Organisation éditoriale
 
 Les productions sont classées par grands axes thématiques. Chaque grand dossier contient les sous-dossiers individuels des enseignements et l'ensemble de leurs documents de production.

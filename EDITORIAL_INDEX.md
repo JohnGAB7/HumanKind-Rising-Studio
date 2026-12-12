@@ -1,5 +1,7 @@
 # HumanKind Rising — Index éditorial
 
+État à jour de chaque vidéo : voir [`ETAT-DU-PROJET.md`](./ETAT-DU-PROJET.md).
+
 Organisation par grands axes thématiques. Chaque dossier de production conserve ses fichiers source et de travail sans modification de contenu.
 
 ## 01-conscience-et-connaissance-de-soi
@@ -10,6 +12,8 @@ Mental, identité, mémoire, attention et observation intérieure.
 
 - [005-solitude-choisie-et-silence](./01-conscience-et-connaissance-de-soi/005-solitude-choisie-et-silence/)
 - [011-intelligence-et-abandon-du-bavardage](./01-conscience-et-connaissance-de-soi/011-intelligence-et-abandon-du-bavardage/)
+- [012-ia-et-conscience](./01-conscience-et-connaissance-de-soi/012-ia-et-conscience/) — mise de côté
+- [015-ce-que-tu-as-et-ce-que-tu-es](./01-conscience-et-connaissance-de-soi/015-ce-que-tu-as-et-ce-que-tu-es/) — voix off v1
 
 ## 02-liberte-interieure-et-maitrise-de-soi
 
@@ -21,6 +25,8 @@ Compulsivité, colère, humilité, liberté émotionnelle et responsabilité.
 - [006-humilite-et-paix-interieure](./02-liberte-interieure-et-maitrise-de-soi/006-humilite-et-paix-interieure/)
 - [007-colere-et-liberte-interieure](./02-liberte-interieure-et-maitrise-de-soi/007-colere-et-liberte-interieure/)
 - [010-choisir-sa-propre-madness](./02-liberte-interieure-et-maitrise-de-soi/010-choisir-sa-propre-madness/)
+- [014-friction-interieure](./02-liberte-interieure-et-maitrise-de-soi/014-friction-interieure/) — mise de côté
+- [017-reagir-ou-repondre](./02-liberte-interieure-et-maitrise-de-soi/017-reagir-ou-repondre/) — voix off v1
 
 ## 03-relations-humaines-et-qualite-du-lien
 
@@ -39,6 +45,8 @@ Action, aspirations, sens de la vie et transformation.
 
 - [001-anticiper-et-agir](./04-vivre-pleinement-et-se-transformer/001-anticiper-et-agir/)
 - [009-aspirations-et-sens-de-la-vie](./04-vivre-pleinement-et-se-transformer/009-aspirations-et-sens-de-la-vie/)
+- [013-eau-vive-et-stagnation](./04-vivre-pleinement-et-se-transformer/013-eau-vive-et-stagnation/) — publiée
+- [018-deviens-ce-que-tu-veux](./04-vivre-pleinement-et-se-transformer/018-deviens-ce-que-tu-veux/) — voix off v2 prête
 
 ## 05-nature-de-la-vie-et-experience-de-lexistence
 
@@ -47,6 +55,7 @@ Nature de la vie et expérience de l’existence
 Présence, unité, mouvement et perception globale de la vie.
 
 - [008-paradis-et-presence](./05-nature-de-la-vie-et-experience-de-lexistence/008-paradis-et-presence/)
+- [016-detendu-et-pleinement-vivant](./05-nature-de-la-vie-et-experience-de-lexistence/016-detendu-et-pleinement-vivant/) — voix off v1, prochaine à produire
 
 ## Enseignements en attente de production
 

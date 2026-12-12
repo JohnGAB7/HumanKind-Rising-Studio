@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>013 — L'eau vive</title>
+<style>
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Regular.woff2) format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Montserrat"; src: url(fonts/Montserrat-Light.woff2) format("woff2"); font-weight: 300; }
+  html, body { margin: 0; background: #050b16; }
+  canvas { display: block; width: 360px; height: 640px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// HumanKind Rising — 013 « L'eau vive »
+// Animation déterministe : renderFrame(t) dessine l'image à l'instant t (secondes).
+// Calée mot par mot sur la voix off v2 enregistrée par John (72,8 s), d'après voix-off-mots.json :
+// parfait 1,5 · n'existe pas 4,4 · merveilleux 7,6 · approfondir 16,5 · l'eau 18,9 · claire 21,4 ·
+// s'arrête 23,3 · se trouble 25,2 · se corrompt 26,7 · intérieur 29,4 · évolue 32,0 · stagnation 33,3 ·
+// sans bruit 35,6 · empoisonner 38,3 · comparer 42,1 · perfection 44,5 · grandir 50,1 · penser 52,8 ·
+// aimer 54,3 · agir 55,5 · être 58,4 · parfait 61,4 · eau vive 63,9 · partage 68,2 · abonne-toi 70,4 · fin 72,7.
+// Rupture sur fond noir (28,2–40,8 s) : des ondes qui ralentissent, s'arrêtent, et une eau qui s'éteint.
+// Après la voix : appel et signature sur la rivière au lever du soleil (≈ 8 s).
+const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 81;
+const C = {
+  deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0],
+  turq: [64, 200, 196], turqSoft: [120, 220, 214],
+  gold: [232, 200, 130], copper: [214, 138, 84], white: [248, 246, 240], olive: [92, 104, 58],
+};
+const cv = document.getElementById("c");
+const ctx = cv.getContext("2d");
+
+// ---------- outils ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const ss = (a, b, t) => { const k = clamp((t - a) / (b - a)); return k * k * (3 - 2 * k); };
+const easeIO = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const env = (t, a, b, fi = 0.8, fo = 0.8) => ss(a, a + fi, t) * (1 - ss(b - fo, b, t));
+const rgba = (c, a) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${clamp(a)})`;
+const mix = (c1, c2, k) => [lerp(c1[0], c2[0], k), lerp(c1[1], c2[1], k), lerp(c1[2], c2[2], k)];
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+
+
+// ---------- données fixes ----------
+const R = rng(13);
+const dust = Array.from({ length: 140 }, () => ({ x: R() * W, y: R() * H, s: 0.6 + R() * 2.2, v: 6 + R() * 18, ph: R() * 6.28, a: 0.08 + R() * 0.3 }));
+const glints = Array.from({ length: 90 }, () => ({ x: R() * W, y: 700 + R() * 1200, ph: R() * 6.28, f: 2 + R() * 4, s: 1 + R() * 2.5 }));
+const murk = Array.from({ length: 70 }, () => ({ r: R() * 300, th: R() * 6.283, s: 2 + R() * 6, ph: R() * 6.28 }));
+
+// ---------- texte ----------
+function text(str, x, y, { font = "Cormorant", size = 88, style = "normal", weight = 400, color = C.white, alpha = 1, spacing = 0, rise = 0, glow = 18, backing = true } = {}) {
+  if (alpha <= 0.001) return;
+  ctx.save();
+  ctx.font = `${style} ${weight} ${size}px "${font}"`;
+  ctx.letterSpacing = spacing + "px";
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  if (backing) {   // voile sombre derrière le texte pour la lisibilité sur image
+    const w = ctx.measureText(str).width * 0.75 + size;
+    ctx.save(); ctx.translate(x, y); ctx.scale(w / size, 1.1);
+    const vg = ctx.createRadialGradient(0, 0, 0, 0, 0, size);
+    vg.addColorStop(0, `rgba(4,10,22,${0.5 * alpha})`); vg.addColorStop(1, "rgba(4,10,22,0)");
+    ctx.fillStyle = vg; ctx.fillRect(-size, -size, size * 2, size * 2); ctx.restore();
+  }
+  ctx.shadowColor = "rgba(0,0,0,0.6)"; ctx.shadowBlur = glow;
+  ctx.fillStyle = rgba(color, alpha);
+  ctx.fillText(str, x + spacing / 2, y + (1 - alpha) * rise);
+  ctx.restore();
+}
+// Texte qui apparaît mot par mot (t0 = début du premier mot dans la voix)
+function words(str, x, y, t, t0, t1, opts = {}) {
+  const parts = str.split(" ");
+  const size = opts.size || 88;
+  ctx.save();
+  ctx.font = `${opts.style || "normal"} 400 ${size}px "${opts.font || "Cormorant"}"`;
+  ctx.letterSpacing = (opts.spacing || 0) + "px";
+  const widths = parts.map(p => ctx.measureText(p).width);
+  const sp = ctx.measureText(" ").width;
+  ctx.restore();
+  const total = widths.reduce((a, b) => a + b, 0) + sp * (parts.length - 1);
+  let xx = x - total / 2;
+  const out = 1 - ss(t1 - 0.6, t1, t);
+  const step = opts.step ?? 0.16;
+  parts.forEach((p, i) => {
+    const a = ss(t0 + i * step, t0 + i * step + 0.5, t) * out;
+    text(p, xx + widths[i] / 2, y, { ...opts, alpha: a * (opts.alpha ?? 1), rise: 18 });
+    xx += widths[i] + sp;
+  });
+}
+
+
+
+// ---------- images fixes animées (zoom, dérive, rotation) ----------
+const STILLS = [
+  { id: "aurore",   a: 0.0,  b: 18.6, fi: 0.6, fo: 0.8, z: [1.06, 1.26], dx: [0, 0],    dy: [40, -40], rot: [0, 0] },
+  { id: "source",   a: 18.0, b: 23.4, fi: 0.8, fo: 0.7, z: [1.20, 1.08], dx: [0, 0],    dy: [-30, 30], rot: [0, 0] },
+  { id: "mare",     a: 22.6, b: 28.8, fi: 0.7, fo: 0.8, z: [1.06, 1.14], dx: [0, 0],    dy: [0, 0],    rot: [0, 0] },
+  { id: "delta",    a: 40.2, b: 60.4, fi: 1.0, fo: 0.9, z: [1.32, 1.06], dx: [0, 0],    dy: [-60, 40], rot: [0.02, -0.02] },
+  // l'eau vive porte la chute, puis l'appel (j'aime, partage, abonnement) et la signature
+  { id: "eau-vive", a: 59.6, b: 99,   fi: 1.0, fo: 0.01, z: [1.24, 1.06], dx: [20, -20], dy: [0, 0],   rot: [0, 0] },
+];
+
+// ---------- éléments ----------
+function background() {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, rgba(C.deep, 1)); g.addColorStop(1, rgba(C.night, 1));
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+}
+function drawDust(t, amount, gold = 0) {
+  if (amount <= 0) return;
+  dust.forEach(d => {
+    const y = ((d.y - t * d.v) % H + H) % H;
+    const x = d.x + Math.sin(t * 0.4 + d.ph) * 14;
+    const a = d.a * (0.6 + 0.4 * Math.sin(t * 1.3 + d.ph)) * amount;
+    ctx.fillStyle = rgba(mix(C.white, C.gold, gold), a);
+    ctx.beginPath(); ctx.arc(x, y, d.s, 0, 6.283); ctx.fill();
+  });
+}
+
+// Plan 1 — l'aurore : un voile de lumière qui ondule, de plus en plus ample (« approfondir »)
+function sceneAurora(t) {
+  const a = env(t, 0.4, 18.4, 1.0, 0.8);
+  if (a <= 0) return;
+  const deep = 1 + ss(14.4, 17.2, t) * 0.8;
+  ctx.save(); ctx.globalCompositeOperation = "lighter";
+  for (let i = 0; i < 3; i++) {
+    ctx.beginPath();
+    for (let x = 0; x <= W; x += 20) {
+      const y = 380 + i * 160 + Math.sin(x * 0.006 + t * 0.6 + i) * 80 * deep;
+      x ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+    }
+    ctx.strokeStyle = rgba(i === 1 ? C.gold : C.turqSoft, 0.04 * a * deep); ctx.lineWidth = 110; ctx.shadowColor = rgba(C.turq, 0.5); ctx.shadowBlur = 80;
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+// Plan 2 — l'eau qui coule : reflets qui scintillent
+function sceneGlints(t) {
+  const a = env(t, 18.4, 23.2, 0.6, 0.6) + env(t, 59.8, 99, 1.0, 0.01) * 0.7;
+  if (a <= 0) return;
+  ctx.save(); ctx.globalCompositeOperation = "lighter";
+  glints.forEach(g => {
+    const k = Math.max(0, Math.sin(t * g.f + g.ph));
+    ctx.fillStyle = rgba(C.white, 0.7 * a * k * k * k);
+    ctx.beginPath(); ctx.arc(g.x + Math.sin(t + g.ph) * 10, g.y, g.s, 0, 6.283); ctx.fill();
+  });
+  ctx.restore();
+}
+
+// Plan 3 — l'eau qui s'arrête : un voile terne qui gagne l'image
+function sceneDull(t) {
+  const a = env(t, 22.8, 28.8, 0.7, 0.8);
+  if (a <= 0) return;
+  const k = ss(24.0, 27.6, t);
+  ctx.fillStyle = rgba(C.olive, 0.22 * k * a); ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = rgba(C.night, 0.3 * k * a); ctx.fillRect(0, 0, W, H);
+}
+
+// Rupture — fond noir : l'eau intérieure. Les ondes ralentissent, s'arrêtent, puis la couleur s'éteint.
+const speedAt = t => 1 - 0.97 * ss(31.4, 33.2, t);
+function phaseAt(t) {                              // intégrale de la vitesse des ondes depuis 28,2 s
+  let p = 0; const t0 = 28.2, n = 40, dt = Math.max(0, t - t0) / n;
+  for (let i = 0; i < n; i++) p += speedAt(t0 + (i + 0.5) * dt) * dt;
+  return p;
+}
+function sceneStill(t) {
+  const a = env(t, 28.2, 40.8, 0.6, 1.0);
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.fillStyle = rgba(C.black, 1); ctx.fillRect(0, 0, W, H);
+  const dead = ss(33.2, 36.0, t), poison = ss(37.4, 39.4, t);
+  const col = mix(C.turq, C.olive, dead);
+  const R0 = 330, y = CY - 40;
+  // le disque d'eau
+  const g = ctx.createRadialGradient(CX, y, 0, CX, y, R0);
+  g.addColorStop(0, rgba(col, lerp(0.35, 0.22, dead))); g.addColorStop(1, rgba(col, 0.04));
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(CX, y, R0, 0, 6.283); ctx.fill();
+  ctx.strokeStyle = rgba(col, 0.6); ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(CX, y, R0, 0, 6.283); ctx.stroke();
+  // les ondes : elles partent du centre tant que la vie circule
+  const ph = phaseAt(t), sp = speedAt(t);
+  for (let i = 0; i < 6; i++) {
+    const k = ((ph * 0.35 + i / 6) % 1);
+    const r = k * R0;
+    ctx.strokeStyle = rgba(mix(C.turqSoft, C.olive, dead), 0.55 * Math.sin(k * Math.PI) * lerp(0.25, 1, sp));
+    ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(CX, y, r, 0, 6.283); ctx.stroke();
+  }
+  // la vase qui se dépose (sur « stagnation », puis « empoisonner »)
+  murk.forEach(m => {
+    const al = dead * (0.25 + 0.5 * poison) * (0.6 + 0.4 * Math.sin(t * 0.5 + m.ph));
+    if (al <= 0) return;
+    ctx.fillStyle = rgba(mix(C.olive, [50, 56, 30], poison), al);
+    ctx.beginPath(); ctx.arc(CX + Math.cos(m.th) * m.r, y + Math.sin(m.th) * m.r, m.s * (1 + poison), 0, 6.283); ctx.fill();
+  });
+  // voile qui assombrit tout sur « empoisonner ta vie »
+  ctx.fillStyle = rgba(C.black, 0.45 * poison); ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+}
+
+// Plan 5 — rester en mouvement : la lumière court le long du delta
+function sceneFlow(t) {
+  const a = env(t, 40.6, 60.2, 1.0, 0.9);
+  if (a <= 0) return;
+  ctx.save(); ctx.globalCompositeOperation = "lighter";
+  [52.78, 54.32, 55.54, 58.44].forEach((t0, i) => {
+    if (t < t0) return;
+    const k = Math.exp(-(t - t0) * 1.6) * (i === 3 ? 1.6 : 1);
+    const g = ctx.createRadialGradient(CX, 1150 - i * 120, 0, CX, 1150 - i * 120, 700);
+    g.addColorStop(0, rgba(C.gold, 0.18 * k * a)); g.addColorStop(1, rgba(C.gold, 0));
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  });
+  ctx.restore();
+}
+const IMG = {};
+function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
+const kOf = (s, t) => easeIO(clamp((t - s.a) / (Math.min(s.b, DURATION) - s.a)));
+function drawStills(t) {
+  let cover = 0;
+  STILLS.forEach(s => {
+    const al = env(t, s.a, s.b, s.fi, s.fo), im = IMG[s.id];
+    if (al <= 0 || !im) return;
+    const k = kOf(s, t);
+    ctx.save(); ctx.globalAlpha = al;
+    ctx.translate(CX + lerp(s.dx[0], s.dx[1], k), CY + lerp(s.dy[0], s.dy[1], k));
+    ctx.rotate(lerp(s.rot[0], s.rot[1], k));
+    const z = lerp(s.z[0], s.z[1], k); ctx.scale(z, z);
+    ctx.drawImage(im, -W / 2, -H / 2, W, H);
+    ctx.restore();
+    cover = Math.max(cover, al);
+  });
+  ctx.fillStyle = rgba(C.night, 0.34 * cover); ctx.fillRect(0, 0, W, H);
+  return cover;
+}
+
+
+// Pictogrammes de l'appel (cœur, partage, abonnement), comme dans la 003
+const CTA = [66.32, 68.24, 70.42], CTA_OUT = [76.4, 77.2];
+function ctaIcons(t, y) {
+  const items = [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]];
+  items.forEach(([kind, label], i) => {
+    const t0 = CTA[i];
+    const al = ss(t0, t0 + 0.7, t) * (1 - ss(CTA_OUT[0], CTA_OUT[1], t));
+    if (al <= 0) return;
+    const x = CX + (i - 1) * 270, yy = y + (1 - al) * 16;
+    ctx.save(); ctx.translate(x, yy); ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.shadowColor = rgba(C.gold, al); ctx.shadowBlur = 16; ctx.strokeStyle = rgba(C.white, al);
+    ctx.beginPath();
+    if (kind === "heart") { ctx.moveTo(0, 26); ctx.bezierCurveTo(-46, -6, -26, -40, 0, -16); ctx.bezierCurveTo(26, -40, 46, -6, 0, 26); }
+    else if (kind === "share") { ctx.moveTo(-24, 24); ctx.quadraticCurveTo(-20, -12, 20, -12); ctx.moveTo(8, -26); ctx.lineTo(24, -12); ctx.lineTo(8, 2); }
+    else { ctx.arc(0, 0, 30, 0, 6.283); ctx.moveTo(-14, 0); ctx.lineTo(14, 0); ctx.moveTo(0, -14); ctx.lineTo(0, 14); }
+    ctx.stroke(); ctx.restore();
+    text(label, x, yy + 72, { font: "Montserrat", weight: 300, size: 26, spacing: 6, color: C.gold, alpha: al });
+  });
+}
+
+// Signature finale : colombe 🕊️ (image de l'émoji, comme dans la 003) + HUMANKIND RISING + POUR LA BEAUTÉ DE LA VIE
+const DOVE = new Image();
+const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
+const SIG = 77.2;
+function signature(t) {
+  const da = ss(SIG, SIG + 1.2, t);
+  if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
+    const s = 128 * lerp(0.9, 1, easeIO(da)), y = 1330 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
+    ctx.save(); ctx.globalAlpha = da; ctx.shadowColor = rgba(C.gold, 0.55 * da); ctx.shadowBlur = 30;
+    ctx.drawImage(DOVE, CX - s / 2, y - s / 2, s, s); ctx.restore();
+  }
+  text("HUMANKIND RISING", CX, 1450, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(SIG + 0.4, SIG + 1.3, t), rise: 14, glow: 20 });
+  text("POUR LA BEAUTÉ DE LA VIE", CX, 1515, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(SIG + 0.8, SIG + 1.7, t), rise: 10 });
+}
+
+
+
+// ---------- textes à l'écran (une idée par texte, jamais la voix off entière) ----------
+function lessons(t) {
+  words("Être parfait ?", CX, 430, t, 0.6, 4.2, { size: 100, style: "italic" });
+  words("Cet état n'existe pas.", CX, 1480, t, 4.42, 6.8, { size: 84, style: "italic", step: 0.12 });
+  words("Des états merveilleux…", CX, 430, t, 7.12, 14.0, { size: 88, style: "italic", step: 0.12 });
+  words("toujours à approfondir.", CX, 1480, t, 14.96, 18.2, { size: 84, style: "italic", color: C.gold, step: 0.12 });
+  words("Regarde l'eau.", CX, 430, t, 18.66, 22.6, { size: 96, style: "italic" });
+  words("Celle qui coule reste claire.", CX, 1480, t, 20.46, 22.6, { size: 78, style: "italic", color: C.gold, step: 0.1 });
+  words("Celle qui s'arrête…", CX, 430, t, 22.9, 28.0, { size: 88, style: "italic" });
+  words("se trouble.", CX, 1400, t, 25.16, 28.0, { size: 88, style: "italic" });
+  words("se corrompt.", CX, 1510, t, 26.52, 28.0, { size: 88, style: "italic", color: C.copper });
+  words("À l'intérieur de toi…", CX, 400, t, 28.72, 33.0, { size: 84, style: "italic", step: 0.12 });
+  words("quand plus rien n'évolue,", CX, 1440, t, 31.24, 33.0, { size: 76, style: "italic", step: 0.1 });
+  text("STAGNATION", CX, 1440, { font: "Montserrat", weight: 300, size: 58, spacing: lerp(36, 20, ss(33.26, 34.8, t)), color: [170, 180, 130], alpha: env(t, 33.26, 37.2, 0.5, 0.6), glow: 20, backing: false });
+  words("Sans bruit.", CX, 400, t, 35.62, 37.2, { size: 84, style: "italic" });
+  words("elle empoisonne ta vie.", CX, 1440, t, 37.48, 40.4, { size: 80, style: "italic", step: 0.1 });
+  words("Pas de comparaison.", CX, 430, t, 41.64, 44.0, { size: 84, style: "italic", step: 0.1 });
+  words("Pas de perfection.", CX, 430, t, 44.28, 46.9, { size: 84, style: "italic", step: 0.1 });
+  words("Ne jamais cesser de grandir.", CX, 1480, t, 47.42, 51.4, { size: 80, style: "italic", color: C.gold, step: 0.1 });
+  [["Penser.", 52.78], ["Aimer.", 54.32], ["Agir.", 55.54]].forEach(([w, t0], i) =>
+    words(w, CX, 1300 + i * 110, t, t0, 57.9, { size: 84, style: "italic" }));
+  words("Être.", CX, 1480, t, 58.44, 60.2, { size: 130, style: "italic", color: C.gold });
+  words("Pas parfait…", CX, 430, t, 60.26, 62.9, { size: 92, style: "italic" });
+  words("Reste une eau vive.", CX, 520, t, 63.12, 75.8, { size: 100, style: "italic", color: C.gold, step: 0.16 });
+}
+
+// ---------- rendu ----------
+function renderFrame(t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 1;
+  background();
+  ctx.save();
+  const s = 1 + 0.012 * Math.sin(t * 0.4);           // respiration de caméra permanente
+  ctx.translate(CX, CY); ctx.scale(s, s); ctx.translate(-CX, -CY);
+  drawStills(t);
+  sceneAurora(t);
+  sceneGlints(t);
+  sceneDull(t);
+  sceneFlow(t);
+  ctx.restore();
+  sceneStill(t);
+  drawDust(t, 0.6 * (1 - env(t, 28.2, 40.8, 0.6, 1.0)) * (1 - env(t, 22.8, 28.8, 0.7, 0.8)), 0.6);
+  lessons(t);
+  // bandeau sombre en bas pour lire l'appel et la signature
+  const band = ctx.createLinearGradient(0, 1150, 0, H), bk = ss(65.6, 66.6, t);
+  band.addColorStop(0, "rgba(4,10,22,0)"); band.addColorStop(0.35, rgba(C.night, 0.6 * bk)); band.addColorStop(1, rgba(C.night, 0.75 * bk));
+  ctx.fillStyle = band; ctx.fillRect(0, 1150, W, H - 1150);
+  ctaIcons(t, 1380);
+  signature(t);
+  ctx.fillStyle = rgba(C.black, 1 - ss(0, 0.4, t)); ctx.fillRect(0, 0, W, H);
+  const vg = ctx.createRadialGradient(CX, CY, 500, CX, CY, 1250);
+  vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.45)");
+  ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+}
+
+window.DURATION = DURATION;
+window.renderFrame = renderFrame;
+window.prepare = async () => {};
+window.ready = doveReady.then(() => Promise.all([...new Set(STILLS.map(s => s.id))].map(async id => { IMG[id] = await loadImg(`visuels/${id}.jpg`); }))).then(() => Promise.all([
+  document.fonts.load('400 80px "Cormorant"'),
+  document.fonts.load('italic 400 80px "Cormorant"'),
+  document.fonts.load('300 40px "Montserrat"'),
+])).then(() => { renderFrame(0); return true; });
+
+if (!location.search.includes("render")) {
+  const t0 = performance.now();
+  window.ready.then(() => { const loop = () => { renderFrame(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); }; loop(); });
+}
+</script>
+</body>
+</html>
