@@ -25,10 +25,10 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 | 011 Intelligence au-delà du bavardage | publiée entre le 03/12 et le 06/12/2026 | animé |
 | 012 Ce qui n'est pas mécanique (IA et conscience) | vidéo faite le 05/12, **mise de côté par John** (« ne me parle pas trop ») | animé |
 | 013 L'eau vive (stagnation) | publiée entre le 05/12 et le 06/12/2026 | animé |
-| 015 Ce que tu as, ce que tu es (format court) | vidéo produite le 12/12 (57 s), à publier | |
+| 015 Ce que tu as, ce que tu es (format court) | vidéo produite le 12/12 (62 s, voix Eleven v3), à publier | |
 | 016 Détendu et pleinement vivant (l'aise, le verre, la méditation ; format court) | 13/12/2026 (58 s) | animé, voix ElevenLabs v3 |
 | 019 À pleine foulée (peur de souffrir ; format court) | 14/12/2026 (53 s) | animé, voix ElevenLabs v3 |
-| 020 Jamais seul (solitude, la vie en soi ; format court) | vidéo produite le 14/12 (62 s), à publier, pas avant le 20/12 (proche de la 005) | animé |
+| 020 Jamais seul (solitude, la vie en soi ; format court) | v2 produite le 15/12 (34 s, test d'ouverture accrocheuse), à publier, pas avant le 20/12 (proche de la 005) | animé |
 | 017 Qui répond à ta place ? (réagir ou répondre ; format court) | en préparation (voix off v1) ; proche du 13/01 et du 02/07, à espacer de la 007 | |
 | 018 Deviens-le vraiment (attentes, excellence, engagement ; format court) | en préparation (voix off v1) ; proche de la 003 (02/12), pas avant le 23/12 | |
 | 014 Le frein intérieur (friction, comparaison) | **mis de côté par John le 06/12** (voix off v1 seulement) ; très proche du 31/08 | |

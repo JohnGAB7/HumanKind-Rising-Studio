@@ -2,7 +2,7 @@
 
 Dépôt éditorial et de production vidéo de HumanKind Rising.
 
-**➡️ Commencer par [`ETAT-DU-PROJET.md`](./ETAT-DU-PROJET.md)** : où en est chaque vidéo et ce qui est attendu maintenant.
+**➡️ Commencer par [`ETAT-DU-PROJET.md`](./ETAT-DU-PROJET.md)** (où en est chaque vidéo), puis [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md) (comment produire une vidéo de bout en bout, en automatique).
 
 ## Organisation éditoriale
 
