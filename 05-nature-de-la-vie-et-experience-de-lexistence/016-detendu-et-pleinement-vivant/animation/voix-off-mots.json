@@ -2,316 +2,316 @@
 {
 "w": "Pourquoi",
 "start": 0.0,
-"end": 0.38
+"end": 0.4
 },
 {
 "w": "faut",
-"start": 0.38,
-"end": 0.62
+"start": 0.4,
+"end": 0.68
 },
 {
 "w": "-il",
-"start": 0.62,
-"end": 0.76
+"start": 0.68,
+"end": 0.82
 },
 {
 "w": "souvent",
-"start": 0.76,
-"end": 1.08
+"start": 0.82,
+"end": 1.16
 },
 {
 "w": "un",
-"start": 1.08,
-"end": 1.4
+"start": 1.16,
+"end": 1.46
 },
 {
 "w": "verre",
-"start": 1.4,
-"end": 1.66
+"start": 1.46,
+"end": 1.72
 },
 {
 "w": "pour",
-"start": 1.66,
-"end": 2.12
+"start": 1.72,
+"end": 2.0
 },
 {
 "w": "enfin",
-"start": 2.12,
-"end": 2.6
+"start": 2.0,
+"end": 2.28
 },
 {
 "w": "se",
-"start": 2.6,
-"end": 2.84
+"start": 2.28,
+"end": 2.46
 },
 {
 "w": "détendre",
-"start": 2.84,
-"end": 3.58
+"start": 2.46,
+"end": 3.52
 },
 {
 "w": "?",
-"start": 3.58,
-"end": 5.66
+"start": 3.52,
+"end": 5.62
 },
 {
 "w": "Parce",
-"start": 5.66,
-"end": 5.84
+"start": 5.62,
+"end": 5.82
 },
 {
 "w": "qu",
-"start": 5.84,
-"end": 5.94
+"start": 5.82,
+"end": 5.9
 },
 {
 "w": "'au",
-"start": 5.94,
+"start": 5.9,
 "end": 6.0
 },
 {
 "w": "fond,",
 "start": 6.0,
-"end": 6.52
+"end": 6.46
 },
 {
 "w": "chacun",
-"start": 6.86,
-"end": 7.02
+"start": 6.76,
+"end": 6.9
 },
 {
 "w": "cherche",
-"start": 7.02,
-"end": 7.34
+"start": 6.9,
+"end": 7.2
 },
 {
 "w": "la",
-"start": 7.34,
-"end": 7.5
+"start": 7.2,
+"end": 7.36
 },
 {
 "w": "même",
-"start": 7.5,
-"end": 7.66
+"start": 7.36,
+"end": 7.5
 },
 {
 "w": "chose,",
-"start": 7.66,
-"end": 8.18
+"start": 7.5,
+"end": 7.9
 },
 {
 "w": "un",
-"start": 8.8,
-"end": 8.98
+"start": 8.58,
+"end": 8.76
 },
 {
 "w": "moment",
-"start": 8.98,
-"end": 9.38
+"start": 8.76,
+"end": 9.08
 },
 {
 "w": "où",
-"start": 9.38,
-"end": 9.84
+"start": 9.08,
+"end": 9.36
 },
 {
 "w": "plus",
-"start": 9.84,
-"end": 10.06
+"start": 9.36,
+"end": 9.52
 },
 {
 "w": "rien",
-"start": 10.06,
-"end": 10.2
+"start": 9.52,
+"end": 9.66
 },
 {
 "w": "ne",
-"start": 10.2,
-"end": 10.42
+"start": 9.66,
+"end": 9.88
 },
 {
 "w": "pèse.",
-"start": 10.42,
-"end": 11.06
+"start": 9.88,
+"end": 10.92
 },
 {
 "w": "Un",
+"start": 13.12,
+"end": 13.28
+},
+{
+"w": "verre",
+"start": 13.28,
+"end": 13.46
+},
+{
+"w": "l",
 "start": 13.46,
 "end": 13.62
 },
 {
-"w": "verre",
-"start": 13.62,
-"end": 13.86
-},
-{
-"w": "l",
-"start": 13.86,
-"end": 14.08
-},
-{
 "w": "'offre",
-"start": 14.08,
-"end": 14.34
+"start": 13.62,
+"end": 13.76
 },
 {
 "w": "un",
-"start": 14.34,
-"end": 14.62
+"start": 13.76,
+"end": 13.96
 },
 {
 "w": "peu,",
-"start": 14.62,
-"end": 14.98
+"start": 13.96,
+"end": 14.46
 },
 {
 "w": "pour",
-"start": 15.4,
-"end": 15.62
+"start": 14.84,
+"end": 15.06
 },
 {
 "w": "un",
-"start": 15.62,
-"end": 15.82
+"start": 15.06,
+"end": 15.24
 },
 {
 "w": "temps,",
-"start": 15.82,
-"end": 16.12
+"start": 15.24,
+"end": 15.54
 },
 {
 "w": "mais",
-"start": 16.84,
-"end": 16.96
+"start": 16.34,
+"end": 16.48
 },
 {
 "w": "il",
-"start": 16.96,
-"end": 17.1
+"start": 16.48,
+"end": 16.64
 },
 {
 "w": "se",
-"start": 17.1,
-"end": 17.26
+"start": 16.64,
+"end": 16.8
 },
 {
-"w": "paie",
-"start": 17.26,
-"end": 17.42
+"w": "pêche",
+"start": 16.8,
+"end": 17.04
 },
 {
 "w": "cher,",
-"start": 17.42,
-"end": 17.74
+"start": 17.04,
+"end": 17.36
 },
 {
 "w": "il",
-"start": 18.42,
-"end": 18.58
+"start": 18.0,
+"end": 18.16
 },
 {
 "w": "émousse",
-"start": 18.58,
-"end": 18.8
+"start": 18.16,
+"end": 18.36
 },
 {
 "w": "ta",
-"start": 18.8,
-"end": 19.02
+"start": 18.36,
+"end": 18.54
 },
 {
 "w": "vigilance,",
-"start": 19.02,
-"end": 19.7
+"start": 18.54,
+"end": 19.22
 },
 {
 "w": "il",
-"start": 20.18,
-"end": 20.44
+"start": 19.62,
+"end": 19.72
 },
 {
-"w": "brouille",
-"start": 20.44,
-"end": 20.66
+"w": "ébrouille",
+"start": 19.72,
+"end": 20.02
 },
 {
 "w": "ta",
-"start": 20.66,
-"end": 20.8
+"start": 20.02,
+"end": 20.14
 },
 {
 "w": "conscience.",
-"start": 20.8,
-"end": 21.38
+"start": 20.14,
+"end": 20.68
 },
 {
 "w": "Et",
-"start": 23.24,
-"end": 23.44
+"start": 23.16,
+"end": 23.36
 },
 {
 "w": "si",
-"start": 23.44,
-"end": 23.64
+"start": 23.36,
+"end": 23.58
 },
 {
 "w": "cette",
-"start": 23.64,
-"end": 23.84
+"start": 23.58,
+"end": 23.78
 },
 {
 "w": "soif",
-"start": 23.84,
-"end": 24.18
+"start": 23.78,
+"end": 24.1
 },
 {
 "w": "-là",
-"start": 24.18,
-"end": 24.66
+"start": 24.1,
+"end": 24.58
 },
 {
 "w": "était",
-"start": 24.66,
-"end": 24.92
+"start": 24.58,
+"end": 24.82
 },
 {
 "w": "en",
-"start": 24.92,
-"end": 25.18
+"start": 24.82,
+"end": 25.12
 },
 {
 "w": "réalité",
-"start": 25.18,
-"end": 25.52
+"start": 25.12,
+"end": 25.62
 },
 {
 "w": "une",
-"start": 25.52,
-"end": 25.76
+"start": 25.62,
+"end": 25.98
 },
 {
 "w": "soif",
-"start": 25.76,
-"end": 26.06
+"start": 25.98,
+"end": 26.26
 },
 {
 "w": "de",
-"start": 26.06,
-"end": 26.3
+"start": 26.26,
+"end": 26.44
 },
 {
 "w": "paix",
-"start": 26.3,
-"end": 26.78
+"start": 26.44,
+"end": 26.66
 },
 {
 "w": "intérieure",
-"start": 26.78,
-"end": 27.94
+"start": 26.66,
+"end": 27.38
 },
 {
 "w": "?",
-"start": 27.94,
+"start": 27.38,
 "end": 29.16
 },
 {
@@ -322,201 +322,196 @@
 {
 "w": "totalement",
 "start": 29.98,
-"end": 30.52
+"end": 30.56
 },
 {
 "w": "détendu",
-"start": 30.52,
-"end": 31.7
+"start": 30.56,
+"end": 31.54
 },
 {
 "w": "et",
-"start": 31.7,
-"end": 32.24
+"start": 31.54,
+"end": 32.0
 },
 {
 "w": "totalement",
-"start": 32.24,
-"end": 32.96
+"start": 32.0,
+"end": 32.72
 },
 {
 "w": "éveillé.",
-"start": 32.96,
-"end": 34.5
+"start": 32.72,
+"end": 34.26
 },
 {
 "w": "Rien",
-"start": 34.88,
-"end": 35.1
+"start": 34.66,
+"end": 34.86
 },
 {
 "w": "ne",
-"start": 35.1,
-"end": 35.26
+"start": 34.86,
+"end": 35.02
 },
 {
 "w": "te",
-"start": 35.26,
-"end": 35.44
+"start": 35.02,
+"end": 35.2
 },
 {
 "w": "pèse",
-"start": 35.44,
-"end": 36.04
+"start": 35.2,
+"end": 35.78
 },
 {
 "w": "et",
-"start": 36.04,
-"end": 36.58
+"start": 35.78,
+"end": 36.16
 },
 {
 "w": "pourtant",
-"start": 36.58,
-"end": 37.1
+"start": 36.16,
+"end": 36.64
 },
 {
 "w": "tu",
-"start": 37.1,
-"end": 37.46
+"start": 36.64,
+"end": 36.92
 },
 {
 "w": "es",
-"start": 37.46,
-"end": 37.82
+"start": 36.92,
+"end": 37.14
 },
 {
 "w": "pleinement",
-"start": 37.82,
-"end": 38.44
+"start": 37.14,
+"end": 37.54
 },
 {
 "w": "vivant.",
-"start": 38.44,
-"end": 39.56
+"start": 37.54,
+"end": 38.94
 },
 {
 "w": "C",
-"start": 41.1,
-"end": 41.16
+"start": 39.54,
+"end": 39.58
 },
 {
 "w": "'est",
-"start": 41.16,
-"end": 41.34
+"start": 39.58,
+"end": 39.76
 },
 {
 "w": "cela,",
-"start": 41.34,
-"end": 41.78
+"start": 39.76,
+"end": 40.14
 },
 {
 "w": "être",
-"start": 41.88,
-"end": 42.28
+"start": 40.24,
+"end": 40.54
 },
 {
 "w": "méditatif.",
-"start": 42.28,
-"end": 43.24
+"start": 40.54,
+"end": 41.5
 },
 {
 "w": "Et",
-"start": 44.12,
-"end": 44.26
+"start": 42.3,
+"end": 42.36
 },
 {
 "w": "c",
-"start": 44.26,
-"end": 44.4
+"start": 42.36,
+"end": 42.48
 },
 {
 "w": "'est",
-"start": 44.4,
-"end": 44.4
+"start": 42.48,
+"end": 42.48
 },
 {
 "w": "ce",
-"start": 44.4,
-"end": 44.6
+"start": 42.48,
+"end": 42.68
 },
 {
 "w": "que",
-"start": 44.6,
-"end": 44.84
+"start": 42.68,
+"end": 42.88
 },
 {
 "w": "chaque",
-"start": 44.84,
-"end": 45.16
+"start": 42.88,
+"end": 43.06
 },
 {
 "w": "vie",
-"start": 45.16,
-"end": 45.6
+"start": 43.06,
+"end": 43.44
 },
 {
 "w": "cherche.",
-"start": 45.6,
-"end": 46.18
+"start": 43.44,
+"end": 43.96
 },
 {
 "w": "Si",
-"start": 48.16,
-"end": 48.34
+"start": 47.0,
+"end": 47.26
 },
 {
 "w": "ces",
-"start": 48.34,
-"end": 48.52
+"start": 47.26,
+"end": 47.44
 },
 {
 "w": "mots",
-"start": 48.52,
-"end": 48.68
+"start": 47.44,
+"end": 47.6
 },
 {
 "w": "t",
-"start": 48.68,
-"end": 48.74
+"start": 47.6,
+"end": 47.66
 },
 {
 "w": "'ont",
-"start": 48.74,
-"end": 48.9
+"start": 47.66,
+"end": 47.84
 },
 {
 "w": "parlé,",
-"start": 48.9,
-"end": 49.3
+"start": 47.84,
+"end": 48.32
 },
 {
 "w": "partage",
-"start": 49.78,
-"end": 50.02
+"start": 48.78,
+"end": 49.04
 },
 {
 "w": "-les",
-"start": 50.02,
-"end": 50.16
+"start": 49.04,
+"end": 49.26
 },
 {
 "w": "et",
-"start": 50.16,
-"end": 50.62
+"start": 49.26,
+"end": 49.7
 },
 {
 "w": "abonne",
-"start": 50.62,
-"end": 50.9
+"start": 49.7,
+"end": 49.96
 },
 {
-"w": "-toi",
-"start": 50.9,
-"end": 51.02
-},
-{
-"w": "!",
-"start": 51.02,
-"end": 51.02
+"w": "-toi.",
+"start": 49.96,
+"end": 50.18
 }
 ]
