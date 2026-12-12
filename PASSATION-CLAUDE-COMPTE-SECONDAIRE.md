@@ -1,0 +1,112 @@
+# Passation — HumanKind Rising sur un second compte Claude
+
+**Date de préparation : 12 décembre 2026**  
+**Projet :** HumanKind Rising Studio  
+**Dépôt de référence :** https://github.com/JohnGAB7/HumanKind-Rising-Studio  
+**Branche principale :** `master`
+
+Ce document sert à reprendre le projet sur un autre compte Claude sans perdre les décisions ni repartir de zéro. Il complète les documents du dépôt ; il ne les remplace pas. En cas de divergence, lire les fichiers sources les plus récents et signaler la contradiction à John au lieu de choisir silencieusement.
+
+## 1. Démarrage obligatoire
+
+1. Connecter le compte Claude secondaire au dépôt GitHub `JohnGAB7/HumanKind-Rising-Studio` et lui donner accès aux fichiers du projet.
+2. Ouvrir ce dépôt comme source de vérité technique et éditoriale. Ne pas se fier uniquement à l'historique du chat.
+3. Lire dans cet ordre :
+   - `ETAT-DU-PROJET.md` — état courant et priorité immédiate ;
+   - `VIDEO_PRODUCTION_SPEC.md` — règles de production vidéo ;
+   - `docs/CATALOGUE-TIKTOK.md` — sujets déjà traités et prévention des doublons ;
+   - le dossier complet de la vidéo en cours, notamment `00-source-reference.md` et `07-final-voiceover.md`.
+4. Lire l'Agent Operating Guide partagé dans Notion : https://app.notion.com/p/4156cc8c4f97813c8c91ee847e729a2a. Utiliser Notion comme contexte partagé, rechercher les décisions pertinentes avant de poser une question à John et respecter la version 0.0.6.
+5. Commencer par résumer à John ce qui a été compris et l'étape exacte de reprise. Ne pas lui demander de répéter les informations déjà documentées.
+
+## 2. Identité et ligne éditoriale
+
+HumanKind Rising est un projet de transmission et d'élévation de la conscience humaine par la présence, la beauté et la simplicité. La tonalité recherchée est calme, poétique, universelle et accessible. Les valeurs centrales sont la clarté, la paix et l'unité.
+
+- Adapter fidèlement le sens des enseignements fournis par John ; ne pas les traduire mécaniquement.
+- Les enseignements originaux sont fournis par John. Ne pas rechercher ou substituer de nouveaux enseignements de sa propre initiative.
+- Une adaptation HumanKind Rising n'est pas une citation : ne jamais présenter une reformulation comme des paroles exactes de l'orateur.
+- Préserver les nuances et l'incertitude. Ne pas ajouter de statistiques, faits, conseils médicaux ou affirmations non vérifiés.
+- Ne pas moraliser ni culpabiliser le public.
+- Ne jamais utiliser l'image, le portrait, la photo, la voix clonée ou une représentation reconnaissable de Sadhguru dans les visuels.
+- Les visuels doivent être originaux, symboliques, atmosphériques, naturels, abstraits ou typographiques, et servir le sens.
+- La colombe de marque officielle est l'asset `colombe.png` ; ne pas en dessiner une nouvelle.
+
+## 3. Rôles et méthode de collaboration
+
+- **John** fournit les enseignements et les orientations, arbitre les décisions éditoriales et valide les livrables.
+- **Claude** analyse la source fournie, propose la voix off et les éléments de production, examine les retours de ChatGPT, puis décide explicitement de les garder, modifier ou refuser en expliquant pourquoi.
+- **ChatGPT** intervient comme relecteur critique indépendant lorsque John le demande. Ses suggestions sont des propositions, pas des validations automatiques.
+- Ne jamais remplacer silencieusement une version déjà validée ou une proposition antérieure : conserver l'historique et documenter les arbitrages dans le fichier de production.
+- Ne pas publier sur TikTok à la place de John. John publie manuellement et le signale ; le catalogue est alors mis à jour.
+- Avant toute modification GitHub, relire la version actuelle. Éviter les modifications simultanées du même fichier ou de la même branche depuis les deux comptes. Pour du travail parallèle, isoler les changements sur une branche distincte et présenter un diff/PR ; ne pas fusionner sans validation de John.
+
+## 4. État précis au 12/12/2026
+
+La priorité immédiate est la **vidéo 016 — « Détendu et pleinement vivant »**.
+
+Fichier principal :
+`05-nature-de-la-vie-et-experience-de-lexistence/016-detendu-et-pleinement-vivant/07-final-voiceover.md`
+
+- La voix off v1 de Claude est conservée.
+- La revue ChatGPT datée du 12/12/2026 a été ajoutée à la suite de la v1 dans ce même fichier.
+- Cette revue propose une formulation plus nuancée sur les effets de l'alcool et conserve la métaphore de la soif et le paradoxe « totalement détendu et pleinement vivant ».
+- La proposition de révision n'est **pas** le texte définitif. Claude doit l'arbitrer, documenter ses choix, puis remettre à John la version définitive en texte simple et balisée pour ElevenLabs, si ce mode de voix est confirmé.
+- Cible de durée indiquée dans le fichier : environ 40–45 secondes.
+- Source : enseignement transmis par John le 07/12/2026, sur la recherche humaine de détente, le soulagement temporaire associé à l'alcool et la possibilité d'être totalement à l'aise tout en étant pleinement vivant. Le fichier `00-source-reference.md` fait foi pour le contenu source.
+
+### Prochaine action demandée à Claude
+
+1. Relire intégralement `07-final-voiceover.md` et `00-source-reference.md`.
+2. Examiner chaque point de la revue ChatGPT : accroche, formulation sur l'alcool, conclusion, durée.
+3. Décider explicitement pour chaque suggestion : garder, modifier ou refuser, avec une justification concise.
+4. Mettre à jour le fichier en préservant la v1 et en ajoutant une section de décisions.
+5. Fournir à John la voix off définitive en texte simple et la version balisée correspondante. Ne pas lancer la génération des visuels ou du montage avant les étapes prévues et les éléments fournis par John.
+
+Autres statuts à respecter (voir toujours `ETAT-DU-PROJET.md` pour la version la plus récente) :
+- 015 et 017 : voix off v1 en attente de revue.
+- 018 : voix off v2 prête ; pas de publication avant le 23/12/2026.
+- 012 et 014 : mises de côté par John.
+- Les vidéos 001 à 013 ont des statuts de publication consignés dans le tableau de bord, certains marqués « à confirmer ».
+
+## 5. Règles de production vidéo
+
+Lire `VIDEO_PRODUCTION_SPEC.md` avant toute production. Repères principaux :
+- Vertical 9:16, 1080 × 1920, MP4.
+- Montage vivant et lisible ; faire évoluer le mouvement ou l'information visuelle environ toutes les 2 à 4 secondes lorsque cela sert le rythme.
+- Les textes à l'écran sont des leçons courtes, pas la transcription intégrale de la voix off.
+- Garder les éléments importants dans les zones de sécurité TikTok.
+- Caler les visuels et textes sur la voix fournie, idéalement mot par mot avec le workflow de transcription du dépôt.
+- Laisser environ 3 secondes de visuel après la fin de la voix.
+- Utiliser la colombe officielle et les pictogrammes de fin comme indiqué dans la spécification.
+- Ne produire ni brouillons ni aperçus séparés : John a demandé une seule livraison finale, afin d'économiser les crédits.
+- John génère/fournit les visuels avec ChatGPT et envoie l'enregistrement vocal lorsque requis ; Claude assure l'intégration et le rendu selon le workflow documenté.
+
+## 6. Contradiction à ne pas masquer — voix
+
+Deux documents du dépôt semblent actuellement diverger :
+- `ETAT-DU-PROJET.md` (mis à jour le 12/12/2026) décrit un workflow GitHub `generate-voice.yml` avec ElevenLabs à partir d'un texte balisé.
+- `VIDEO_PRODUCTION_SPEC.md` (mis à jour le 05/12/2026) indique que John fournit sa propre voix, qu'aucune voix générée par Claude ni musique n'est utilisée, et que la livraison finale doit contenir cette voix (AAC).
+
+Ne pas supposer que l'un annule l'autre. Pour la tâche immédiate de revue éditoriale 016, continuer sans bloquer. Avant de déclencher une génération vocale ou un workflow audio, demander à John quelle règle est actuellement applicable et mettre les deux documents en cohérence.
+
+## 7. GitHub et gestion du travail
+
+- Dépôt : https://github.com/JohnGAB7/HumanKind-Rising-Studio
+- Branche principale : `master`.
+- `ETAT-DU-PROJET.md` est le tableau de bord à consulter en premier.
+- `docs/CATALOGUE-TIKTOK.md` est la référence anti-doublon.
+- `VIDEO_PRODUCTION_SPEC.md` contient les règles de livraison.
+- Ne pas créer un deuxième dépôt ni dupliquer les dossiers de production.
+- Ne pas écraser les fichiers existants sans les lire et sans préserver les décisions précédentes.
+- Après chaque modification, vérifier le contenu sur GitHub et donner à John le lien exact et le commit.
+
+## 8. Message de reprise à envoyer dans le nouveau chat Claude
+
+Tu reprends HumanKind Rising Studio sur ce compte Claude. Le compte Claude principal a temporairement atteint sa limite de crédits ; ce changement de compte ne signifie pas un changement de méthode ni de direction éditoriale.
+
+Commence par lire `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`, puis `ETAT-DU-PROJET.md`, `VIDEO_PRODUCTION_SPEC.md`, le catalogue et les fichiers sources de la vidéo 016. Utilise le dépôt GitHub comme source de vérité et consulte l'Agent Operating Guide dans Notion.
+
+Ne recommence pas le projet et ne réécris pas les éléments déjà produits. La tâche immédiate est de finaliser l'arbitrage de la revue ChatGPT déjà ajoutée dans le fichier de voix off de la vidéo 016. Préserve la v1, documente tes décisions, puis remets à John la version définitive simple et balisée. Signale la contradiction documentée sur la génération vocale, mais ne la laisse pas bloquer la revue éditoriale.
+
+Avant d'agir, confirme brièvement les documents lus, l'état compris et la prochaine action. John reste l'arbitre final. Ne publie rien et ne fusionne aucun changement important sans son accord.
