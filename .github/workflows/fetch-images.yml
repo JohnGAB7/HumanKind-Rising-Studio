@@ -46,7 +46,7 @@ jobs:
               -d image_type=photo -d orientation=vertical -d safesearch=true -d per_page=12 -d min_height=1200 \
               ${COL:+--data-urlencode "colors=$COL"})
             # exclure les images avec des personnes
-            echo "$RES" | jq -c '[.hits[] | select((.tags|test("people|person|woman|man|girl|boy|face|portrait|child|hand"))|not)][:4] | to_entries[]' | while read -r h; do
+            echo "$RES" | jq -c '[.hits[] | select((.tags|test("\\b(people|person|woman|man|girl|boy|face|portrait|child|hand|hands)\\b"))|not)][:4] | to_entries[]' | while read -r h; do
               N=$(( $(jq .key <<<"$h") + 1 ))
               URL=$(jq -r .value.largeImageURL <<<"$h")
               curl -sS -o "$OUT/$ID-$N.jpg" "$URL"
