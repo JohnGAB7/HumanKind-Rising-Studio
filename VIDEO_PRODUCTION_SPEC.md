@@ -35,3 +35,10 @@
 - La génération est lancée **uniquement quand John la demande** pour une vidéo dont il a validé le texte. Attention : déposer `animation/voix-off-elevenlabs.txt` déclenche automatiquement le workflow, donc ce fichier n'est déposé qu'avec l'accord de John.
 - Si John envoie lui-même un MP3 (`animation/voix-off.mp3`), on l'utilise à la place.
 - Ensuite : `transcribe-voice.yml` (calage mot à mot), puis rendu final H.264 + AAC. Toujours pas de musique.
+
+
+## Règle de John du 12/12/2026 — chaîne automatique
+
+- La revue ChatGPT est supprimée : Claude analyse la source, écrit la voix off, fait une relecture critique documentée dans `07-final-voiceover.md` et produit la vidéo de façon autonome. John reste responsable final et publie lui-même.
+- Voix : ElevenLabs (`generate-voice.yml`, secrets `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`).
+- Images : Pixabay (`fetch-images.yml`, secret `PIXABAY_API_KEY`) : 4 candidates par visuel dans `animation/candidats/`, Claude choisit, crédits dans `credits.json` et dans la légende. Pexels est en pause ; l'API images d'ElevenLabs demande le plan Pro.

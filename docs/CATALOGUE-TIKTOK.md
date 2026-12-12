@@ -25,7 +25,7 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 | 011 Intelligence au-delà du bavardage | publiée entre le 03/12 et le 06/12/2026 | animé |
 | 012 Ce qui n'est pas mécanique (IA et conscience) | vidéo faite le 05/12, **mise de côté par John** (« ne me parle pas trop ») | animé |
 | 013 L'eau vive (stagnation) | publiée entre le 05/12 et le 06/12/2026 | animé |
-| 015 Ce que tu as, ce que tu es (format court) | en préparation (voix off v1) | |
+| 015 Ce que tu as, ce que tu es (format court) | vidéo produite le 12/12 (57 s), à publier | |
 | 016 Détendu et pleinement vivant (l'aise, le verre, la méditation ; format court) | vidéo produite le 12/12 (52,5 s), à publier | |
 | 017 Qui répond à ta place ? (réagir ou répondre ; format court) | en préparation (voix off v1) ; proche du 13/01 et du 02/07, à espacer de la 007 | |
 | 018 Deviens-le vraiment (attentes, excellence, engagement ; format court) | en préparation (voix off v1) ; proche de la 003 (02/12), pas avant le 23/12 | |
