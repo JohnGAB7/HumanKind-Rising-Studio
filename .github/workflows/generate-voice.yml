@@ -13,6 +13,10 @@ on:
       production:
         description: "Production (ex. 016-detendu-et-pleinement-vivant)"
         required: true
+      pauses:
+        description: "Pauses pour Eleven v3 : balises ([pause]) ou ponctuation (… et retours à la ligne, fichier de test voix-off-test-ponctuation.mp3)"
+        required: false
+        default: "balises"
   push:
     paths:
       - "*/*/animation/voix-off-elevenlabs.txt"
@@ -47,7 +51,11 @@ jobs:
           M="${XI_MODEL:-eleven_v3}"
           if [[ "$M" == eleven_v3* || "$M" == eleven_v4* ]]; then
             # v3/v4 ne lisent pas les balises <break> : pause longue -> [pause], pause courte -> supprimée (la ponctuation suffit)
-            perl -pe 's{\s*<break time="([0-9.]+)s"\s*/>}{$1 >= 0.7 ? " [pause]" : ""}ge' "$F" > texte.txt
+            if [ "${{ github.event.inputs.pauses }}" = "ponctuation" ]; then
+              perl -pe 's{\s*<break time="([0-9.]+)s"\s*/>}{$1 >= 0.7 ? "\n\n" : ""}ge' "$F" > texte.txt
+            else
+              perl -pe 's{\s*<break time="([0-9.]+)s"\s*/>}{$1 >= 0.7 ? " [pause]" : ""}ge' "$F" > texte.txt
+            fi
             VS='{"stability": 0.5}'
             LANG=""   # langue « Auto », comme dans l'application de John
           else
@@ -59,15 +67,16 @@ jobs:
           echo "Voix utilisée : $(curl -sS "https://api.elevenlabs.io/v1/voices/$XI_VOICE" -H "xi-api-key: $XI_KEY" | jq -r '.name // "introuvable"') — modèle $M"
           jq -n --rawfile t texte.txt --arg m "$M" --arg lg "$LANG" --argjson vs "$VS" \
             '{text: ($t|gsub("\\s+$";"")), model_id: $m, voice_settings: $vs} + (if $lg == "" then {} else {language_code: $lg} end)' > body.json
-          HTTP=$(curl -sS -o "$DIR/animation/voix-off.mp3" -w '%{http_code}' \
+          OUTF="$DIR/animation/voix-off.mp3"; [ "${{ github.event.inputs.pauses }}" = "ponctuation" ] && OUTF="$DIR/animation/voix-off-test-ponctuation.mp3"
+          HTTP=$(curl -sS -o "$OUTF" -w '%{http_code}' \
             -X POST "https://api.elevenlabs.io/v1/text-to-speech/$XI_VOICE?output_format=mp3_44100_128" \
             -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" --data @body.json)
-          [ "$HTTP" = 200 ] || { echo "Erreur ElevenLabs $HTTP"; cat "$DIR/animation/voix-off.mp3"; exit 1; }
-          ffprobe -v error -show_entries format=duration -of csv=p=0 "$DIR/animation/voix-off.mp3" || true
+          [ "$HTTP" = 200 ] || { echo "Erreur ElevenLabs $HTTP"; cat "$OUTF"; exit 1; }
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUTF" || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$DIR/animation/voix-off.mp3"
+          git add "$OUTF"
           git commit -m "Voix off ElevenLabs $(basename $DIR) [skip ci]"
           for i in 1 2 3 4 5; do git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i * 5)); done
           # un push fait par le bot ne déclenche pas d'autre workflow : on lance la transcription explicitement
-          gh workflow run transcribe-voice.yml --ref ${{ github.ref_name }} -f production=$(basename $DIR)
+          if [ "$OUTF" = "$DIR/animation/voix-off.mp3" ]; then gh workflow run transcribe-voice.yml --ref ${{ github.ref_name }} -f production=$(basename $DIR); fi
