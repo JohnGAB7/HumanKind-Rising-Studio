@@ -29,7 +29,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 012 | Ce qui n'est pas mécanique (IA) | Vidéo faite, **mise de côté par John** |
 | 013 | L'eau vive (stagnation) | Publiée entre le 05 et le 06/12 |
 | 014 | Le frein intérieur | **Mise de côté par John** (voix off v1 seulement) |
-| 015 | Ce que tu as, ce que tu es | Voix off v1, attend la revue ChatGPT |
+| 015 | Ce que tu as, ce que tu es | **Vidéo produite le 12/12 (57 s), entièrement automatique**, à publier par John |
 | 016 | Détendu et pleinement vivant | **Vidéo produite le 12/12 (52,5 s, voix ElevenLabs)**, à publier par John |
 | 017 | Qui répond à ta place ? | Voix off v1, attend la revue ChatGPT ; à espacer de la 007 |
 | 018 | Deviens-le vraiment | Voix off v2 prête ; pas avant le 23/12 |
