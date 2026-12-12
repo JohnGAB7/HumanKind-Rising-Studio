@@ -50,3 +50,9 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 - Quand et comment publier : [`docs/GUIDE-PUBLICATION.md`](./docs/GUIDE-PUBLICATION.md).
 - Règles de production : [`VIDEO_PRODUCTION_SPEC.md`](./VIDEO_PRODUCTION_SPEC.md).
 - Branche principale : `master`. Tout le travail validé y est fusionné ; une branche `claude/...` ouverte contient le travail en cours.
+
+## 5. Images automatiques : ce qui a été vérifié
+
+- **Pexels** : l'API est en pause, aucune nouvelle clé n'est délivrée (constaté par John, 12/12/2026). Ne plus la proposer.
+- **ElevenLabs** : la génération d'images par API demande le plan Pro ; le plan Starter de John ne le permet pas (documentation ElevenLabs, 12/12/2026).
+- Pistes restantes : Pixabay (clé gratuite visible sur pixabay.com/api/docs une fois connecté), Unsplash (clé gratuite après création d'une « application » sur unsplash.com/developers).
