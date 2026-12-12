@@ -6,7 +6,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 
 | Ordre | Vidéo | Fichier à relire | Ce qui est attendu |
 |---|---|---|---|
-| 1 | **016 Détendu et pleinement vivant** | [`05-nature-de-la-vie-et-experience-de-lexistence/016-detendu-et-pleinement-vivant/07-final-voiceover.md`](./05-nature-de-la-vie-et-experience-de-lexistence/016-detendu-et-pleinement-vivant/07-final-voiceover.md) | Revue de la voix off v1 (format court, 40–45 s) |
+| 1 | **016 Détendu et pleinement vivant** | [`05-nature-de-la-vie-et-experience-de-lexistence/016-detendu-et-pleinement-vivant/07-final-voiceover.md`](./05-nature-de-la-vie-et-experience-de-lexistence/016-detendu-et-pleinement-vivant/07-final-voiceover.md) | Revue faite le 12/12 ; voix off définitive livrée, **attend la validation de John** |
 | 2 | 015 Ce que tu as, ce que tu es | [`01-conscience-et-connaissance-de-soi/015-ce-que-tu-as-et-ce-que-tu-es/07-final-voiceover.md`](./01-conscience-et-connaissance-de-soi/015-ce-que-tu-as-et-ce-que-tu-es/07-final-voiceover.md) | Revue de la voix off v1 |
 | 3 | 017 Qui répond à ta place ? | [`02-liberte-interieure-et-maitrise-de-soi/017-reagir-ou-repondre/07-final-voiceover.md`](./02-liberte-interieure-et-maitrise-de-soi/017-reagir-ou-repondre/07-final-voiceover.md) | Revue de la voix off v1 |
 | — | 018 Deviens-le vraiment | [`04-vivre-pleinement-et-se-transformer/018-deviens-ce-que-tu-veux/07-final-voiceover.md`](./04-vivre-pleinement-et-se-transformer/018-deviens-ce-que-tu-veux/07-final-voiceover.md) | v2 déjà revue à partir de l'analyse ChatGPT du 12/12 ; prête. Publication pas avant le 23/12 |
@@ -30,7 +30,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 013 | L'eau vive (stagnation) | Publiée entre le 05 et le 06/12 |
 | 014 | Le frein intérieur | **Mise de côté par John** (voix off v1 seulement) |
 | 015 | Ce que tu as, ce que tu es | Voix off v1, attend la revue ChatGPT |
-| 016 | Détendu et pleinement vivant | Voix off v1, attend la revue ChatGPT — **prochaine à produire** |
+| 016 | Détendu et pleinement vivant | Voix off définitive (après revue ChatGPT du 12/12), attend la validation de John — **prochaine à produire** |
 | 017 | Qui répond à ta place ? | Voix off v1, attend la revue ChatGPT ; à espacer de la 007 |
 | 018 | Deviens-le vraiment | Voix off v2 prête ; pas avant le 23/12 |
 
