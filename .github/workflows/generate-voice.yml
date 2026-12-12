@@ -14,9 +14,9 @@ on:
         description: "Production (ex. 016-detendu-et-pleinement-vivant)"
         required: true
       pauses:
-        description: "Pauses pour Eleven v3 : balises ([pause]) ou ponctuation (… et retours à la ligne, fichier de test voix-off-test-ponctuation.mp3)"
+        description: "Pauses pour Eleven v3 : ponctuation (retours à la ligne, choix de John) ou balises ([pause], fichier de test voix-off-test-balises.mp3)"
         required: false
-        default: "balises"
+        default: "ponctuation"
   push:
     paths:
       - "*/*/animation/voix-off-elevenlabs.txt"
@@ -50,8 +50,8 @@ jobs:
           [ -f "$F" ] || { echo "Texte introuvable : $F"; exit 1; }
           M="${XI_MODEL:-eleven_v3}"
           if [[ "$M" == eleven_v3* || "$M" == eleven_v4* ]]; then
-            # v3/v4 ne lisent pas les balises <break> : pause longue -> [pause], pause courte -> supprimée (la ponctuation suffit)
-            if [ "${{ github.event.inputs.pauses }}" = "ponctuation" ]; then
+            # v3/v4 ne lisent pas les balises <break> : pause longue -> paragraphe (choix de John du 13/12/2026), pause courte -> supprimée
+            if [ "${{ github.event.inputs.pauses }}" != "balises" ]; then
               perl -pe 's{\s*<break time="([0-9.]+)s"\s*/>}{$1 >= 0.7 ? "\n\n" : ""}ge' "$F" > texte.txt
             else
               perl -pe 's{\s*<break time="([0-9.]+)s"\s*/>}{$1 >= 0.7 ? " [pause]" : ""}ge' "$F" > texte.txt
@@ -67,7 +67,7 @@ jobs:
           echo "Voix utilisée : $(curl -sS "https://api.elevenlabs.io/v1/voices/$XI_VOICE" -H "xi-api-key: $XI_KEY" | jq -r '.name // "introuvable"') — modèle $M"
           jq -n --rawfile t texte.txt --arg m "$M" --arg lg "$LANG" --argjson vs "$VS" \
             '{text: ($t|gsub("\\s+$";"")), model_id: $m, voice_settings: $vs} + (if $lg == "" then {} else {language_code: $lg} end)' > body.json
-          OUTF="$DIR/animation/voix-off.mp3"; [ "${{ github.event.inputs.pauses }}" = "ponctuation" ] && OUTF="$DIR/animation/voix-off-test-ponctuation.mp3"
+          OUTF="$DIR/animation/voix-off.mp3"; if [ "${{ github.event.inputs.pauses }}" = "balises" ]; then OUTF="$DIR/animation/voix-off-test-balises.mp3"; fi
           HTTP=$(curl -sS -o "$OUTF" -w '%{http_code}' \
             -X POST "https://api.elevenlabs.io/v1/text-to-speech/$XI_VOICE?output_format=mp3_44100_128" \
             -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" --data @body.json)
