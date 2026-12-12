@@ -1,0 +1,7 @@
+[
+  {"id": "maison", "q": "cozy room window morning light"},
+  {"id": "repas", "q": "wheat field golden sunset"},
+  {"id": "chemin", "q": "forest path autumn light"},
+  {"id": "nuages", "q": "clouds mountain peak sky"},
+  {"id": "horizon", "q": "sunrise sky horizon calm", "colors": "turquoise"}
+]

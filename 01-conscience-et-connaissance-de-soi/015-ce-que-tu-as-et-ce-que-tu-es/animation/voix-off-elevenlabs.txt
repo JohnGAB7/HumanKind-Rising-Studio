@@ -1,0 +1,15 @@
+Où s'arrête ce que tu as… <break time="0.3s" /> et où commence ce que tu es ? <break time="0.8s" />
+
+Ta maison, <break time="0.2s" /> tes objets : <break time="0.2s" /> ils sont à toi. <break time="0.3s" /> Ils ne sont pas toi. <break time="0.3s" /> Ça, c'est évident. <break time="0.7s" />
+
+Mais ton corps ? <break time="0.4s" /> Il s'est construit, <break time="0.2s" /> repas après repas, <break time="0.2s" /> avec ce que tu as mangé. <break time="0.7s" />
+
+Tes opinions, <break time="0.2s" /> tes souvenirs, <break time="0.2s" /> tes certitudes ? <break time="0.4s" /> Ramassés en chemin. <break time="0.8s" />
+
+Tout cela peut t'appartenir. <break time="0.4s" /> Mais ce n'est pas toi. <break time="0.9s" />
+
+Tant que tu confonds les deux, <break time="0.2s" /> chaque difficulté devient une attaque contre toi. <break time="0.8s" />
+
+Fais la différence… <break time="0.4s" /> et il ne reste que des situations. <break time="0.4s" /> Certaines se règlent, <break time="0.2s" /> d'autres non. <break time="0.4s" /> Aucune n'est toi. <break time="1.3s" />
+
+Si ces mots t'ont parlé, <break time="0.2s" /> partage-les, <break time="0.2s" /> et abonne-toi.
