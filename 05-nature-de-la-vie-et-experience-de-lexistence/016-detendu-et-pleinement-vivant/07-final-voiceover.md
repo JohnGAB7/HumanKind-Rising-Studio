@@ -107,9 +107,11 @@ La v1 et la revue ChatGPT ci-dessus restent inchangées. Chaque proposition est 
 | 8 | Durée | Garder 40–45 s, vérifier après lecture | **Gardé** | Environ 93 mots. À un rythme calme, on compte environ 36 s de parole plus environ 9 s de pauses, donc autour de 45 s (estimation, non mesurée). Si l'enregistrement dépasse, on raccourcit d'abord les pauses, pas le texte. |
 | — | Garde-fous | Pas de chiffre sur l'industrie de l'alcool, pas de conseil médical, pas de morale | **Gardé** | Déjà le cas dans la v1 et dans la version définitive. |
 
-### Point ouvert : quelle voix ?
+### Voix : tranché le 12/12/2026 (ElevenLabs)
 
 `ETAT-DU-PROJET.md` (12/12) prévoit une voix ElevenLabs générée par `generate-voice.yml`. `VIDEO_PRODUCTION_SPEC.md` (02–05/12) dit que la voix est celle de John et qu'aucune voix n'est générée. La version balisée ci-dessous est fournie dans les deux cas. Aucune génération n'est lancée tant que John n'a pas indiqué la règle applicable ; les deux documents seront ensuite mis en cohérence.
+
+**Décision de John (12/12/2026) :** ElevenLabs. Les secrets sont configurés, et `VIDEO_PRODUCTION_SPEC.md` a été mis en cohérence. La génération ne sera lancée qu'à la demande de John.
 
 ## Version définitive — 12/12/2026 (à valider par John)
 
