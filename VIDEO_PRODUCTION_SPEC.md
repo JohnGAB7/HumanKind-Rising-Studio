@@ -41,4 +41,5 @@
 
 - La revue ChatGPT est supprimée : Claude analyse la source, écrit la voix off, fait une relecture critique documentée dans `07-final-voiceover.md` et produit la vidéo de façon autonome. John reste responsable final et publie lui-même.
 - Voix : ElevenLabs (`generate-voice.yml`, secrets `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`).
-- Images : Pixabay (`fetch-images.yml`, secret `PIXABAY_API_KEY`) : 4 candidates par visuel dans `animation/candidats/`, Claude choisit, crédits dans `credits.json` et dans la légende. Pexels est en pause ; l'API images d'ElevenLabs demande le plan Pro.
+- Images : Pixabay (`fetch-images.yml`, secret `PIXABAY_API_KEY`) : 4 candidates par visuel dans `animation/candidats/`, Claude choisit, crédits dans `credits.json` uniquement. Pexels est en pause ; l'API images d'ElevenLabs demande le plan Pro.
+- Légende (`08-final-tiktok-caption.md`) : ne mentionner ni l'intervenant source (ex. Sadhguru) ni Pixabay (décision de John du 14/12/2026). La provenance reste dans `00-source-reference.md` et `credits.json`.
