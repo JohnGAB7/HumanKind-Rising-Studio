@@ -1,9 +1,9 @@
-# Légende TikTok — 020 « Jamais seul »
+# Légende TikTok — 020 « Jamais seul » (v2)
 
-Te sens-tu seul, parfois ?
+Ce vide, quand tu te retrouves seul… tu le connais ?
 Ton cœur bat. Ton souffle va et vient. Quelque chose vit en toi, à chaque instant.
 
-Qu'est-ce qui t'aide à te sentir moins seul ? 👇
+Envoie-la à quelqu'un qui se sent seul. 🤍
 
 🕊️ HumanKind Rising
 
