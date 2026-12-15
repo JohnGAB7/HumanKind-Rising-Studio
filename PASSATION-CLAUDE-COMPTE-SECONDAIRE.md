@@ -24,6 +24,7 @@
 | 017 Qui répond à ta place ? | voix off v1 | **Prochaine à produire**, au format accrocheur (guide 2.3–2.7) ; montrer la voix off à John avant de lancer la voix si un doute subsiste |
 | 018 Deviens-le vraiment | voix off v2 | À raccourcir au format accrocheur ; pas avant le 23/12 |
 | 015 Ce que tu as, ce que tu es | MP4 62 s (ancien format) | Proposer à John une recoupe au format accrocheur |
+| 021 Un seul but (mukti) | source + voix off v1 sur la branche `claude/021-un-seul-but` (PR #9, ouverte par l'autre fil le 15/12) | Raccourcir à 30–45 s si besoin, puis produire sur demande de John ; publication pas avant le 21/12 |
 | 016, 019 | publiées les 13 et 14/12 | Rien |
 | 012, 014 | mises de côté par John | Ne pas reprendre sans lui |
 
