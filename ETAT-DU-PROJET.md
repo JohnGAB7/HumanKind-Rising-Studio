@@ -2,7 +2,7 @@
 
 Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle est la référence pour John et pour toute IA qui reprend le travail. **Pour produire une vidéo : [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md).** Relais du 16/12 au samedi 19/12, 12 h : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md).
 
-> **Branche de travail : `claude/020-production`.** Elle contient tout le travail récent (voix v3, 015, 016, 019, 020 v2, ce guide). Elle n'est **pas encore fusionnée** dans `master` : fusionner seulement quand John écrit « fusionne ». Travailler à partir de cette branche.
+> **Branche de référence : `master`** (tout le travail jusqu'au 16/12 y est fusionné, PR #10). Chaque nouvelle production se fait sur une branche `claude/<NNN>-production` avec une PR, fusionnée seulement quand John écrit « fusionne ». Astuce : fusionner avec « [skip ci] » dans le titre pour ne pas relancer la voix ElevenLabs sur `master`.
 
 ## 1. Prochaines actions
 
@@ -50,7 +50,7 @@ Entièrement automatique depuis le 12/12/2026 : source de John → voix off écr
 - Catalogue des vidéos publiées et thèmes déjà traités : [`docs/CATALOGUE-TIKTOK.md`](./docs/CATALOGUE-TIKTOK.md).
 - Quand et comment publier : [`docs/GUIDE-PUBLICATION.md`](./docs/GUIDE-PUBLICATION.md).
 - Règles de production : [`VIDEO_PRODUCTION_SPEC.md`](./VIDEO_PRODUCTION_SPEC.md).
-- Branche principale : `master`. Le travail en cours est sur `claude/020-production` (voir l'encadré en haut). **Ne fusionner qu'avec le « fusionne » de John.**
+- Branche principale : `master`. **Ne fusionner qu'avec le « fusionne » de John**, avec « [skip ci] » dans le titre de fusion.
 - Légendes : sans mention de Sadhguru ni de Pixabay (John, 14/12).
 
 ## 5. Images automatiques : ce qui a été vérifié

@@ -4,7 +4,7 @@
 
 ## A. Démarrer
 
-1. Dépôt : https://github.com/JohnGAB7/HumanKind-Rising-Studio, **branche `claude/020-production`** (pas `master`, qui est en retard). La PR vers `master` est ouverte ; ne la fusionner que si John écrit « fusionne ».
+1. Dépôt : https://github.com/JohnGAB7/HumanKind-Rising-Studio, branche **`master`** (tout le travail jusqu'au 16/12 y a été fusionné, PR #10, avec l'accord de John). Nouvelles productions : une branche `claude/<NNN>-production` et une PR ; la fusionner seulement si John écrit « fusionne ».
 2. Lire dans l'ordre : `ETAT-DU-PROJET.md` → `GUIDE-AUTOMATISATION-VIDEO.md` (tout, surtout 2.3, 2.6 et 4) → `VIDEO_PRODUCTION_SPEC.md` → `docs/CATALOGUE-TIKTOK.md`.
 3. Dire à John en quelques lignes ce que tu as compris et par quoi tu commences. Ne pas lui redemander ce qui est écrit ici.
 
