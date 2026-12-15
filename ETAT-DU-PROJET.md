@@ -1,4 +1,4 @@
-# État du projet — à lire en premier (mis à jour le 16/12/2026, 0 h 30)
+# État du projet — à lire en premier (mis à jour le 16/12/2026, 1 h)
 
 Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle est la référence pour John et pour toute IA qui reprend le travail. **Pour produire une vidéo : [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md).** Relais du 16/12 au samedi 19/12, 12 h : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md).
 
@@ -37,8 +37,20 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 017 | Qui répond à ta place ? | **Voix off v2 accrocheuse écrite le 16/12** (branche `claude/017-production`) ; attend l'accord de John pour la voix ; pas avant le 25/12 environ (espacement avec la 007) |
 | 018 | Deviens-le vraiment | Voix off v2 prête ; pas avant le 23/12 |
 | 019 | À pleine foulée (peur de souffrir) | Publiée le 14/12 (53 s) — 254 vues, visionnage moyen 5,2 s, 0,36 % en entier |
-| 021 | Un seul but (mukti) | Source + voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 |
 | 020 | Jamais seul | **v2 produite le 15/12 (34 s, test d'accroche)** — à valider et publier par John, pas avant le 20/12 ; v1 de 62 s conservée (commit 96408bf) |
+| 021 | Un seul but (mukti) | Source + voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 |
+
+## 2 bis. Branches et PR (16/12/2026)
+
+Avant de créer un dossier ou un numéro, vérifier ce tableau, le tableau de bord ci-dessus et le catalogue : **un enseignement = un seul numéro, un seul dossier, une seule branche**.
+
+| Branche | PR | Contenu | État |
+|---|---|---|---|
+| `claude/017-production` | à ouvrir | 017 v2 (voix off accrocheuse) + rangement du 16/12 | en cours, voix en attente de l'accord de John |
+| `claude/021-un-seul-but` | [#9](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/9) | 021 source + voix off v1 (103 mots) | ouverte, à raccourcir au format accrocheur avant la voix |
+| 12 autres branches `claude/...` | #1 à #8, #10 | anciennes productions | **déjà fusionnées dans `master`**, rien à reprendre (suppression proposée à John) |
+
+Numéro suivant libre : **022**.
 
 ## 3. Chaîne de production (une vidéo)
 

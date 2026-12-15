@@ -36,6 +36,12 @@ Les spectateurs partent en 5 à 7 s (019 : 5,2 s de visionnage moyen, 0,36 % vue
 
 Samedi 19/12 à 12 h : mettre à jour `ETAT-DU-PROJET.md` et cette section (ce qui a été fait, ce qui reste), pousser sur la branche de travail, et le dire à John.
 
+## F. Journal du relais (Claude, compte secondaire)
+
+- **16/12, 0 h 20** : passation lue (relais jusqu'au samedi 19/12, 12 h 30 selon John). Notion lu : Agent Operating Guide v0.0.6 respecté ; la base Notion « Enseignements » n'est plus tenue à jour (016 et suivantes absentes), le dépôt fait foi.
+- **16/12, 0 h 35** : 017 v2 au format accrocheur écrite (`claude/017-production`, commit 46c3660), v1 archivée dans le même fichier. Voix non générée : attend l'accord de John.
+- **16/12, 1 h** : rangement demandé par John (« organise tout, documente tout, pas de doublon ») : catalogue aligné (017, 018, 021 ajoutée, ordre des numéros), tableau « Branches et PR » ajouté dans `ETAT-DU-PROJET.md`, `docs/PLAN-PROCHAINES-VIDEOS.md` marqué obsolète. Contrôle des doublons : aucun numéro ni dossier en double ; l'enseignement mukti n'a qu'un dossier (021). Suppression des 12 branches déjà fusionnées proposée à John.
+
 ---
 
 # Archive — passation du 12/12/2026 (en partie dépassée)
