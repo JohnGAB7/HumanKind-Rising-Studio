@@ -46,7 +46,7 @@ Avant de créer un dossier ou un numéro, vérifier ce tableau, le tableau de bo
 
 | Branche | PR | Contenu | État |
 |---|---|---|---|
-| `claude/017-production` | à ouvrir | 017 v2 (voix off accrocheuse) + rangement du 16/12 | en cours, voix en attente de l'accord de John |
+| `claude/017-production` | [#11](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/11) | 017 v2 (voix off accrocheuse) + rangement du 16/12 | en cours, voix en attente de l'accord de John |
 | `claude/021-un-seul-but` | [#9](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/9) | 021 source + voix off v1 (103 mots) | ouverte, à raccourcir au format accrocheur avant la voix |
 | 12 autres branches `claude/...` | #1 à #8, #10 | anciennes productions | **déjà fusionnées dans `master`**, rien à reprendre (suppression proposée à John) |
 
