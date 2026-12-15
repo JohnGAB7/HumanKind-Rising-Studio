@@ -16,15 +16,16 @@
 <script>
 // HumanKind Rising — 020 « Jamais seul »
 // Animation déterministe : renderFrame(t) dessine l'image à l'instant t (secondes).
-// Calée mot par mot sur la voix ElevenLabs (Louis, Eleven v3, 53,3 s), d'après voix-off-mots.json :
-// seul 0,76 · Arrête-toi 4,56 · cœur bat 7,0 · souffle 9,08 · rien décidé 12,18 · Quelque chose 15,24 ·
-// arbre 21,0 · palpite 22,62 · visage 27,3 · en toi 30,0 · Quand tu es seul 33,66 · manque 37,88 ·
-// présent 41,6 · jamais été seul 45,5 · Pas un seul instant 47,56 · Si ces mots 49,64 · partage 51,72 ·
-// abonne-toi 52,78 · fin 53,3.
+// v2 du 15/12/2026 (test d'ouverture accrocheuse validé par John) : voix ElevenLabs (Louis, Eleven v3, 30,3 s).
+// Repères (voix-off-mots.json) : vide 0,28 · seul 1,70 · connais 3,22 · Écoute 4,78 · cœur 5,96 · souffle 7,34 ·
+// rien décidé 9,78 · Quelque chose 11,60 · arbre 15,56 · manque 17,64 · présent 20,74 · jamais été seul 24,24 ·
+// Pas un seul instant 26,06 · Envoie-la 28,30 · seul 29,94 · fin 30,22.
+// Ouverture : la question est lisible dès la 1re image (miniature), en grand au centre, et s'allume mot à mot ;
+// l'image du banc arrive en travelling rapide. Fin courte (≈4 s) : pictos puis signature.
 // Images : Pixabay (licence Pixabay), voir candidats/credits.json.
-// Rupture sur fond noir (14,8–25,8 s) : un point de lumière qui bat comme un cœur, d'où pousse un arbre
-// de lumière, puis le même battement dans d'innombrables points (« tout ce qui vit »).
-const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 62;
+// Rupture sur fond noir (11,2–16,9 s) : un point de lumière qui bat comme un cœur, d'où pousse un arbre de lumière,
+// puis le même battement dans d'innombrables points.
+const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 34.4;
 const C = {
   deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0],
   turq: [64, 200, 196], turqSoft: [120, 220, 214],
@@ -94,13 +95,13 @@ function words(str, x, y, t, t0, t1, opts = {}) {
 
 // ---------- images fixes animées (zoom, dérive) ----------
 const STILLS = [
-  { id: "banc",  a: 0.0,  b: 7.2,  fi: 0.01, fo: 0.8, z: [1.04, 1.14], dx: [0, 0],  dy: [20, -10], rot: [0, 0] },
-  // la forêt : le cœur et le souffle (respiration de l'image sur « souffle »)
-  { id: "foret", a: 6.6,  b: 15.2, fi: 0.8, fo: 0.6, z: [1.10, 1.22], dx: [0, 0],  dy: [-20, 20], rot: [0, 0] },
-  { id: "arbre", a: 25.4, b: 33.6, fi: 0.8, fo: 0.8, z: [1.22, 1.06], dx: [0, 0],  dy: [30, -20], rot: [0, 0] },
-  { id: "ciel",  a: 33.0, b: 45.2, fi: 0.9, fo: 0.9, z: [1.05, 1.20], dx: [0, 0],  dy: [-30, 30], rot: [0, 0.03] },
+  // le banc : travelling avant rapide dès la 1re image (accroche)
+  { id: "banc",  a: -0.6, b: 5.2,  fi: 0.01, fo: 0.6, z: [1.42, 1.10], dx: [-30, 0], dy: [60, 0], rot: [0.02, 0], ease: "out" },
+  // la forêt : le cœur et le souffle
+  { id: "foret", a: 4.6,  b: 11.6, fi: 0.5, fo: 0.6, z: [1.10, 1.22], dx: [0, 0],  dy: [-20, 20], rot: [0, 0] },
+  { id: "ciel",  a: 16.5, b: 23.8, fi: 0.7, fo: 0.8, z: [1.05, 1.20], dx: [0, 0],  dy: [-30, 30], rot: [0, 0.03] },
   // le lac porte la fin, l'appel (j'aime, partage, abonnement) et la signature
-  { id: "lac",   a: 44.6, b: 99,   fi: 1.0, fo: 0.01, z: [1.14, 1.03], dx: [0, 0], dy: [20, -20], rot: [0, 0] },
+  { id: "lac",   a: 23.2, b: 99,   fi: 0.8, fo: 0.01, z: [1.14, 1.03], dx: [0, 0], dy: [20, -20], rot: [0, 0] },
 ];
 
 // ---------- éléments ----------
@@ -122,9 +123,9 @@ function drawDust(t, amount, gold = 0) {
 
 // Le cœur qui bat sur la forêt (« Ton cœur bat »), puis le souffle (« Ton souffle va et vient »)
 function sceneHeart(t) {
-  const a = env(t, 7.0, 11.8, 0.4, 0.8);
+  const a = env(t, 5.9, 10.9, 0.3, 0.6);
   if (a <= 0) return;
-  const b = beat(t - 7.0);
+  const b = beat(t - 5.96);
   ctx.save(); ctx.globalCompositeOperation = "lighter";
   const g = ctx.createRadialGradient(CX, CY, 0, CX, CY, 700);
   g.addColorStop(0, rgba(C.gold, 0.16 * a * b)); g.addColorStop(1, rgba(C.gold, 0));
@@ -132,7 +133,7 @@ function sceneHeart(t) {
   ctx.restore();
 }
 // Rupture — fond noir : la vie qui bat.
-const RUP = [14.8, 25.8];
+const RUP = [11.2, 16.9];
 function branch(x, y, ang, len, depth, g) {
   if (depth > 7) return;
   const k = clamp(g * 8 - depth);                    // chaque niveau pousse après le précédent
@@ -150,16 +151,16 @@ function sceneRupture(t) {
   ctx.save(); ctx.globalAlpha = a;
   ctx.fillStyle = rgba(C.black, 1); ctx.fillRect(0, 0, W, H);
   ctx.globalCompositeOperation = "lighter";
-  const b = beat(t - 15.24);
+  const b = beat(t - 11.6);
   const root = [CX, 1320];
   // « Quelque chose fait vivre ce corps » : un point qui bat
-  const p = ss(15.24, 16.0, t);
+  const p = ss(11.6, 12.3, t);
   const r = (24 + 30 * b) * p;
   const g0 = ctx.createRadialGradient(root[0], root[1], 0, root[0], root[1], r * 4);
   g0.addColorStop(0, rgba(C.white, 0.95 * p)); g0.addColorStop(0.25, rgba(C.gold, 0.6 * p)); g0.addColorStop(1, rgba(C.gold, 0));
   ctx.fillStyle = g0; ctx.beginPath(); ctx.arc(root[0], root[1], r * 4, 0, 6.283); ctx.fill();
   // « La même chose fait pousser l'arbre » : un arbre de lumière pousse du point
-  const g = ss(19.02, 21.6, t);
+  const g = ss(14.28, 15.9, t);
   if (g > 0) {
     ctx.strokeStyle = rgba(C.gold, (0.55 + 0.35 * b) * a); ctx.shadowColor = rgba(C.gold, 0.8); ctx.shadowBlur = 14; ctx.lineCap = "round";
     branch(root[0], root[1], -Math.PI / 2, 230, 0, g);
@@ -167,7 +168,7 @@ function sceneRupture(t) {
   }
   // « Elle palpite dans tout ce qui vit » : le même battement partout
   lives.forEach(l => {
-    const k = ss(22.36 + l.d, 22.86 + l.d, t);
+    const k = ss(15.4 + l.d * 0.5, 15.8 + l.d * 0.5, t);
     if (k <= 0) return;
     const rr = l.s * (1 + 1.2 * b);
     ctx.fillStyle = rgba(C.turqSoft, (0.35 + 0.5 * b) * k);
@@ -178,7 +179,7 @@ function sceneRupture(t) {
 
 const IMG = {};
 function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
-const kOf = (s, t) => easeIO(clamp((t - s.a) / (Math.min(s.b, DURATION) - s.a)));
+const kOf = (s, t) => { const k = clamp((t - s.a) / (Math.min(s.b, DURATION) - s.a)); return s.ease === "out" ? 1 - Math.pow(1 - clamp(k * 2.2), 3) : easeIO(k); };
 function drawStills(t) {
   let cover = 0;
   STILLS.forEach(s => {
@@ -202,7 +203,7 @@ function drawStills(t) {
 
 
 // Pictogrammes de l'appel (cœur, partage, abonnement), comme dans la 003
-const CTA = [49.64, 51.72, 52.78], CTA_OUT = [55.4, 56.2];
+const CTA = [28.3, 28.8, 29.3], CTA_OUT = [30.6, 31.1];
 function ctaIcons(t, y) {
   const items = [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]];
   items.forEach(([kind, label], i) => {
@@ -224,7 +225,7 @@ function ctaIcons(t, y) {
 // Signature finale : colombe 🕊️ (image de l'émoji, comme dans la 003) + HUMANKIND RISING + POUR LA BEAUTÉ DE LA VIE
 const DOVE = new Image();
 const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
-const SIG = 56.2;
+const SIG = 30.9;
 function signature(t) {
   const da = ss(SIG, SIG + 1.2, t);
   if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
@@ -239,25 +240,52 @@ function signature(t) {
 
 
 // ---------- textes à l'écran (une idée par texte, calés sur la voix) ----------
+// Accroche : toute la question est lisible dès t = 0 (miniature, défilement), chaque mot s'allume quand il est dit.
+function hookLine(parts, y, t, opts) {
+  const size = opts.size;
+  ctx.save();
+  ctx.font = `${opts.style || "normal"} 400 ${size}px "Cormorant"`;
+  const widths = parts.map(p => ctx.measureText(p[0]).width), sp = ctx.measureText(" ").width;
+  ctx.restore();
+  let xx = CX - (widths.reduce((a, b) => a + b, 0) + sp * (parts.length - 1)) / 2;
+  const out = 1 - ss(4.3, 4.85, t);
+  parts.forEach(([w, t0], i) => {
+    const on = ss(t0 - 0.05, t0 + 0.25, t);
+    const col = mix(C.white, opts.color || C.white, on);
+    text(w, xx + widths[i] / 2, y, { ...opts, color: col, alpha: (0.72 + 0.28 * on) * out, backing: false, glow: 24 });
+    xx += widths[i] + sp;
+  });
+}
+function hook(t) {
+  const a = 1 - ss(4.3, 4.85, t);
+  if (a <= 0) return;
+  const g = ctx.createLinearGradient(0, 560, 0, 1360);   // voile sombre central pour la lisibilité
+  g.addColorStop(0, "rgba(4,10,22,0)"); g.addColorStop(0.3, `rgba(4,10,22,${0.62 * a})`);
+  g.addColorStop(0.7, `rgba(4,10,22,${0.62 * a})`); g.addColorStop(1, "rgba(4,10,22,0)");
+  ctx.fillStyle = g; ctx.fillRect(0, 560, W, 800);
+  hookLine([["Ce", 0.0], ["vide,", 0.28]], 760, t, { size: 170, color: C.white });
+  hookLine([["quand", 0.94], ["tu", 1.08], ["te", 1.2], ["retrouves", 1.4], ["seul…", 1.7]], 930, t, { size: 88, style: "italic" });
+  hookLine([["tu", 2.88], ["le", 3.0], ["connais", 3.22], ["?", 3.4]], 1110, t, { size: 120, style: "italic", color: C.gold });
+}
+
+// ---------- textes à l'écran (une idée par texte, calés sur la voix) ----------
 function lessons(t) {
-  words("Te sens-tu seul, parfois ?", CX, 430, t, 0.0, 4.3, { size: 90, style: "italic", step: 0.22 });
-  words("Arrête-toi un instant.", CX, 430, t, 4.56, 6.7, { size: 88, style: "italic", step: 0.2 });
-  words("Ton cœur bat.", CX, 1400, t, 6.88, 11.6, { size: 88, style: "italic", color: C.gold, step: 0.2 });
-  words("Ton souffle va et vient.", CX, 1510, t, 8.88, 11.6, { size: 80, style: "italic", step: 0.3 });
-  words("Tu n'as rien décidé de tout cela.", CX, 430, t, 11.86, 14.6, { size: 72, style: "italic", step: 0.18 });
-  words("Quelque chose fait vivre ce corps.", CX, 330, t, 15.24, 18.8, { size: 70, style: "italic", step: 0.24 });
-  words("La même chose fait pousser l'arbre.", CX, 330, t, 19.02, 22.2, { size: 70, style: "italic", step: 0.2 });
-  words("Elle palpite dans tout ce qui vit.", CX, 1560, t, 22.36, 25.4, { size: 72, style: "italic", color: C.gold, step: 0.22 });
-  words("Pas besoin de lui donner un visage.", CX, 430, t, 25.9, 28.5, { size: 70, style: "italic", step: 0.18 });
-  words("Elle est là, en toi,", CX, 1430, t, 28.68, 33.3, { size: 88, style: "italic", color: C.gold, step: 0.3 });
-  words("à chaque instant.", CX, 1540, t, 31.44, 33.3, { size: 80, style: "italic", step: 0.2 });
-  words("Quand tu es seul…", CX, 430, t, 33.66, 37.0, { size: 90, style: "italic", step: 0.2 });
-  words("et que tu te sens seul,", CX, 1480, t, 34.7, 37.0, { size: 80, style: "italic", step: 0.22 });
-  words("ce qui te manque n'est pas quelqu'un d'autre.", CX, 430, t, 37.28, 44.6, { size: 58, style: "italic", step: 0.16 });
-  words("C'est d'être présent à ce qui vit en toi.", CX, 1480, t, 40.88, 44.6, { size: 62, style: "italic", color: C.gold, step: 0.2 });
-  words("Tu n'as jamais été seul.", CX, 430, t, 45.1, 49.3, { size: 88, style: "italic", step: 0.22 });
-  words("Pas un seul instant.", CX, 560, t, 47.56, 49.3, { size: 80, style: "italic", color: C.gold, step: 0.22 });
-  words("Jamais seul.", CX, 520, t, 54.0, 61.2, { size: 110, style: "italic", color: C.gold, step: 0.4 });
+  hook(t);
+  words("Écoute.", CX, 430, t, 4.78, 9.1, { size: 96, style: "italic", step: 0.2 });
+  words("Ton cœur bat.", CX, 1400, t, 5.84, 10.9, { size: 88, style: "italic", color: C.gold, step: 0.16 });
+  words("Ton souffle va et vient.", CX, 1510, t, 7.24, 10.9, { size: 80, style: "italic", step: 0.22 });
+  words("Et tu n'as rien décidé.", CX, 430, t, 9.36, 11.2, { size: 80, style: "italic", step: 0.12 });
+  words("Quelque chose fait vivre ce corps.", CX, 330, t, 11.6, 14.1, { size: 70, style: "italic", step: 0.2 });
+  words("La même chose fait pousser l'arbre.", CX, 330, t, 14.28, 16.8, { size: 70, style: "italic", step: 0.16 });
+  words("Ce qui te manque", CX, 430, t, 17.12, 23.3, { size: 84, style: "italic", step: 0.18 });
+  words("n'est pas quelqu'un d'autre.", CX, 540, t, 17.94, 23.3, { size: 72, style: "italic", step: 0.18 });
+  words("C'est d'être présent", CX, 1400, t, 20.14, 23.3, { size: 80, style: "italic", color: C.gold, step: 0.2 });
+  words("à ce qui vit en toi.", CX, 1510, t, 21.26, 23.3, { size: 80, style: "italic", color: C.gold, step: 0.18 });
+  words("Tu n'as jamais été seul.", CX, 430, t, 23.86, 27.8, { size: 88, style: "italic", step: 0.18 });
+  words("Pas un seul instant.", CX, 560, t, 26.06, 27.8, { size: 80, style: "italic", color: C.gold, step: 0.16 });
+  words("Envoie-la à quelqu'un", CX, 430, t, 28.3, 31.0, { size: 80, style: "italic", step: 0.18 });
+  words("qui se sent seul.", CX, 540, t, 29.48, 31.0, { size: 80, style: "italic", color: C.gold, step: 0.16 });
+  words("Jamais seul.", CX, 560, t, 31.2, 34.4, { size: 110, style: "italic", color: C.gold, step: 0.3 });
 }
 
 // ---------- rendu ----------
@@ -267,7 +295,7 @@ function renderFrame(t) {
   background();
   ctx.save();
   // respiration de caméra permanente, plus ample sur « Ton souffle va et vient »
-  const s = 1 + 0.012 * Math.sin(t * 0.4) + 0.025 * env(t, 8.9, 11.6, 0.6, 0.8) * Math.sin((t - 8.9) * 2.4);
+  const s = 1 + 0.012 * Math.sin(t * 0.4) + 0.025 * env(t, 7.3, 10.6, 0.5, 0.6) * Math.sin((t - 7.3) * 2.4);
   ctx.translate(CX, CY); ctx.scale(s, s); ctx.translate(-CX, -CY);
   drawStills(t);
   ctx.restore();
@@ -276,7 +304,7 @@ function renderFrame(t) {
   drawDust(t, 0.6 * (1 - env(t, RUP[0], RUP[1], 0.5, 0.9)), 0.6);
   lessons(t);
   // bandeau sombre en bas pour lire l'appel et la signature
-  const band = ctx.createLinearGradient(0, 1150, 0, H), bk = ss(49.0, 50.0, t);
+  const band = ctx.createLinearGradient(0, 1150, 0, H), bk = ss(27.8, 28.6, t);
   band.addColorStop(0, "rgba(4,10,22,0)"); band.addColorStop(0.35, rgba(C.night, 0.6 * bk)); band.addColorStop(1, rgba(C.night, 0.75 * bk));
   ctx.fillStyle = band; ctx.fillRect(0, 1150, W, H - 1150);
   ctaIcons(t, 1380);
