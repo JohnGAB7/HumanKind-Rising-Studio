@@ -34,7 +34,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 014 | Le frein intérieur | **Mise de côté par John** (voix off v1 seulement) |
 | 015 | Ce que tu as, ce que tu es | Vidéo produite le 12/12 (62 s, voix Eleven v3, images Pixabay) — à publier par John |
 | 016 | Détendu et pleinement vivant | Publiée le 13/12 (58 s) — 299 vues au 15/12 |
-| 017 | Qui répond à ta place ? | Voix off v1 — **prochaine à produire** (format accrocheur) ; à espacer de la 007 |
+| 017 | Qui répond à ta place ? | **Voix off v2 accrocheuse écrite le 16/12** (branche `claude/017-production`) ; attend l'accord de John pour la voix ; pas avant le 25/12 environ (espacement avec la 007) |
 | 018 | Deviens-le vraiment | Voix off v2 prête ; pas avant le 23/12 |
 | 019 | À pleine foulée (peur de souffrir) | Publiée le 14/12 (53 s) — 254 vues, visionnage moyen 5,2 s, 0,36 % en entier |
 | 021 | Un seul but (mukti) | Source + voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 |
