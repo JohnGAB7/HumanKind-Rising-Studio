@@ -1,4 +1,48 @@
+# Passation — relais du mercredi 16/12 au samedi 19/12/2026, 12 h
+
+**Préparée le 16/12/2026 par Claude (compte principal), à la demande de John.** Cette section est la seule à jour. Tout ce qui suit la ligne « Archive » date du 12/12 et est en partie dépassé (revue ChatGPT, fusion autonome) : en cas de contradiction, cette section, `ETAT-DU-PROJET.md` et `GUIDE-AUTOMATISATION-VIDEO.md` font foi.
+
+## A. Démarrer
+
+1. Dépôt : https://github.com/JohnGAB7/HumanKind-Rising-Studio, **branche `claude/020-production`** (pas `master`, qui est en retard). La PR vers `master` est ouverte ; ne la fusionner que si John écrit « fusionne ».
+2. Lire dans l'ordre : `ETAT-DU-PROJET.md` → `GUIDE-AUTOMATISATION-VIDEO.md` (tout, surtout 2.3, 2.6 et 4) → `VIDEO_PRODUCTION_SPEC.md` → `docs/CATALOGUE-TIKTOK.md`.
+3. Dire à John en quelques lignes ce que tu as compris et par quoi tu commences. Ne pas lui redemander ce qui est écrit ici.
+
+## B. Règles de John en vigueur (les plus récentes d'abord)
+
+- **15/12** : format court accrocheur en test (020 v2) : 30–45 s, accroche vécue lisible en grand dès la 1re image, mouvement immédiat, fin ≈ 4 s.
+- **14/12** : les légendes ne mentionnent **ni Sadhguru ni Pixabay**.
+- **12/12** : plus de revue ChatGPT, l'IA écrit et relit seule (relecture documentée dans `07-final-voiceover.md`). Voix ElevenLabs « Louis - Pro French Voice », **Eleven v3**, stabilité moyenne, **pauses par ponctuation**. Images Pixabay par workflow (Pexels en pause, images ElevenLabs = plan Pro, non disponible). Vidéos rendues sur **GitHub Actions**.
+- **12/12, « arrête tout »** : demander à John avant toute fusion dans `master` et avant toute génération de voix non demandée (chaque voix consomme des crédits ElevenLabs).
+- Toujours : aucune publication automatique (John publie et le signale, l'IA met à jour le catalogue) ; aucune personne, visage, main, texte ou logo dans les images ; jamais l'image de Sadhguru ; colombe = `colombe.png` ; pictos J'AIME / PARTAGER / S'ABONNER ; textes courts calés mot à mot ; ne jamais écrire de clé API ; ne jamais dire qu'un fichier est vérifié sans l'avoir vérifié ; vérifier le catalogue avant tout sujet ; n'annuler que ses propres runs.
+
+## C. Où en est chaque chose (16/12, 0 h 30)
+
+| Vidéo | État | Ce qu'il reste |
+|---|---|---|
+| 020 Jamais seul v2 (34 s) | MP4 rendu et vérifié (h264 1080×1920 + aac, décodage OK) : `01-conscience-et-connaissance-de-soi/020-jamais-seul/export/020-jamais-seul-avec-voix.mp4` ; légende v2 prête | John écoute (la transcription a entendu « En voilà » pour « Envoie-la » : à vérifier à l'oreille) et publie au plus tôt le 20/12 à 8 h |
+| 017 Qui répond à ta place ? | voix off v1 | **Prochaine à produire**, au format accrocheur (guide 2.3–2.7) ; montrer la voix off à John avant de lancer la voix si un doute subsiste |
+| 018 Deviens-le vraiment | voix off v2 | À raccourcir au format accrocheur ; pas avant le 23/12 |
+| 015 Ce que tu as, ce que tu es | MP4 62 s (ancien format) | Proposer à John une recoupe au format accrocheur |
+| 021 Un seul but (mukti) | source + voix off v1 sur la branche `claude/021-un-seul-but` (PR #9, ouverte par l'autre fil le 15/12) | Raccourcir à 30–45 s si besoin, puis produire sur demande de John ; publication pas avant le 21/12 |
+| 016, 019 | publiées les 13 et 14/12 | Rien |
+| 012, 014 | mises de côté par John | Ne pas reprendre sans lui |
+
+## D. Diagnostic TikTok (15/12) en une phrase
+
+Les spectateurs partent en 5 à 7 s (019 : 5,2 s de visionnage moyen, 0,36 % vue en entier) : l'ouverture est à revoir, pas la fin. Détail : guide, section 4. Quand John envoie les statistiques de la 020, comparer visionnage moyen, % vu en entier et partages avec la 019.
+
+## E. Fin du relais
+
+Samedi 19/12 à 12 h : mettre à jour `ETAT-DU-PROJET.md` et cette section (ce qui a été fait, ce qui reste), pousser sur la branche de travail, et le dire à John.
+
+---
+
+# Archive — passation du 12/12/2026 (en partie dépassée)
+
 # Passation — HumanKind Rising sur un second compte Claude
+
+> ⚠️ **Obsolète depuis le 12/12/2026** pour la méthode : la revue ChatGPT est supprimée, la voix est générée par ElevenLabs (Eleven v3) et les images viennent de Pixabay. Suivre [`GUIDE-AUTOMATISATION-VIDEO.md`](/GUIDE-AUTOMATISATION-VIDEO.md). Ce document est gardé pour l'historique.
 
 **Date de préparation : 12 décembre 2026**  
 **Projet :** HumanKind Rising Studio  

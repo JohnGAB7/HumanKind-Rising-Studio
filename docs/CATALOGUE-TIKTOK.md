@@ -6,7 +6,7 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 
 **Mise à jour** : à chaque publication, John indique la date (ou la vidéo publiée) et Claude met à jour le tableau ci-dessous et la liste complète, dans le même fil. Un nouveau relevé complet du site ne se fait que sur demande de John.
 
-**Dernière mise à jour : 06/12/2026.** Un thème déjà publié peut être refait dans le nouveau format animé, mais seulement avec un angle, une accroche, des images et une conclusion nouveaux, et pas dans les semaines qui suivent sa première publication.
+**Dernière mise à jour : 15/12/2026.** Un thème déjà publié peut être refait dans le nouveau format animé, mais seulement avec un angle, une accroche, des images et une conclusion nouveaux, et pas dans les semaines qui suivent sa première publication.
 
 ## Correspondance avec les dossiers du dépôt
 
@@ -25,8 +25,10 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 | 011 Intelligence au-delà du bavardage | publiée entre le 03/12 et le 06/12/2026 | animé |
 | 012 Ce qui n'est pas mécanique (IA et conscience) | vidéo faite le 05/12, **mise de côté par John** (« ne me parle pas trop ») | animé |
 | 013 L'eau vive (stagnation) | publiée entre le 05/12 et le 06/12/2026 | animé |
-| 015 Ce que tu as, ce que tu es (format court) | vidéo produite le 12/12 (57 s), à publier | |
-| 016 Détendu et pleinement vivant (l'aise, le verre, la méditation ; format court) | vidéo produite le 12/12 (52,5 s), à publier | |
+| 015 Ce que tu as, ce que tu es (format court) | vidéo produite le 12/12 (62 s, voix Eleven v3), à publier | |
+| 016 Détendu et pleinement vivant (l'aise, le verre, la méditation ; format court) | 13/12/2026 (58 s) | animé, voix ElevenLabs v3 |
+| 019 À pleine foulée (peur de souffrir ; format court) | 14/12/2026 (53 s) | animé, voix ElevenLabs v3 |
+| 020 Jamais seul (solitude, la vie en soi ; format court) | v2 produite le 15/12 (34 s, test d'ouverture accrocheuse), à publier, pas avant le 20/12 (proche de la 005) | animé |
 | 017 Qui répond à ta place ? (réagir ou répondre ; format court) | en préparation (voix off v1) ; proche du 13/01 et du 02/07, à espacer de la 007 | |
 | 018 Deviens-le vraiment (attentes, excellence, engagement ; format court) | en préparation (voix off v1) ; proche de la 003 (02/12), pas avant le 23/12 | |
 | 014 Le frein intérieur (friction, comparaison) | **mis de côté par John le 06/12** (voix off v1 seulement) ; très proche du 31/08 | |
@@ -49,6 +51,11 @@ Backlog Notion « À valider », déjà publié selon toute probabilité : « Ob
 ## Liste complète (date, durée, début de la légende)
 
 ```
+2026-12-14 53s | Pourquoi hésites-tu à chaque pas ? La douleur vient du corps. La souffrance, elle, se fabrique à l'intérieur.
+2026-12-13 58s | Pourquoi faut-il souvent un verre pour enfin se détendre ? Et si cette soif était, en réalité, une soif de paix ?
+2026-12-05 81s | Personne ne te demande d'être parfait. L'état parfait n'existe pas.
+2026-12-04 74s | Tu as reçu la machine la plus fine qui soit : toi. Mais sans mode d'emploi
+2026-12-03 70s | Nous accumulons des informations, des opinions et des histoires… mais
 2026-12-02 64s | On garde souvent une part de soi pour plus tard. Et si la vie demandait simplement d'être là, entièrement
 2026-12-01 65s | À qui as-tu donné le droit de te faire perdre la tête ? Stress, colère, perte de contrôle : ne confie ce pouvoir à personne
 2026-11-30 58s | Et si le paradis n'était pas ailleurs, mais ici ?

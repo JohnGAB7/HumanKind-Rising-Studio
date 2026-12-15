@@ -1,5 +1,7 @@
 # Workflow éditorial
 
+> ⚠️ **Obsolète depuis le 12/12/2026** pour la méthode : la revue ChatGPT est supprimée, la voix est générée par ElevenLabs (Eleven v3) et les images viennent de Pixabay. Suivre [`GUIDE-AUTOMATISATION-VIDEO.md`](/GUIDE-AUTOMATISATION-VIDEO.md). Ce document est gardé pour l'historique.
+
 ## John — brief
 Fournit le message reçu ou sa référence, le contexte utile et la durée souhaitée. La durée est connue avant la production.
 

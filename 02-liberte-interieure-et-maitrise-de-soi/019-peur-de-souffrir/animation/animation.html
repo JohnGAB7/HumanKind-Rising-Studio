@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>019 — À pleine foulée</title>
+<style>
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Regular.woff2) format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Montserrat"; src: url(fonts/Montserrat-Light.woff2) format("woff2"); font-weight: 300; }
+  html, body { margin: 0; background: #050b16; }
+  canvas { display: block; width: 360px; height: 640px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// HumanKind Rising — 019 « À pleine foulée » (la peur de souffrir)
+// Animation déterministe : renderFrame(t) dessine l'image à l'instant t (secondes).
+// Calée mot par mot sur la voix ElevenLabs (Louis, Eleven v3, 44,7 s), d'après voix-off-mots.json :
+// Pourquoi 0,0 · pas 1,92 · douleur 5,44 · souffrance 7,48 · corps 10,32 · fabrique 13,08 · pensées 14,9 ·
+// émotions 15,94 · imagines 17,68 · mental 19,76 · fabriques 22,04 · peur 24,68 · toi-même 26,02 ·
+// prudent 28,82 · obéit 31,66 · commander 33,32 · perd sa prise 35,9 · s'ouvre 38,32 · pleine foulée 39,34 ·
+// Si ces mots 41,52 · partage 43,26 · abonne-toi 44,26 · fin 44,7.
+// Images : Pixabay (licence Pixabay), voir candidats/credits.json.
+// Rupture sur fond noir (27,0–37,6 s) : des pas courts et hésitants, puis des pas dorés à pleine foulée.
+const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 53.4;
+const C = {
+  deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0],
+  turq: [64, 200, 196], turqSoft: [120, 220, 214], blue: [150, 180, 220],
+  gold: [232, 200, 130], copper: [214, 138, 84], white: [248, 246, 240],
+};
+const cv = document.getElementById("c");
+const ctx = cv.getContext("2d");
+
+// ---------- outils ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const ss = (a, b, t) => { const k = clamp((t - a) / (b - a)); return k * k * (3 - 2 * k); };
+const easeIO = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const env = (t, a, b, fi = 0.8, fo = 0.8) => ss(a, a + fi, t) * (1 - ss(b - fo, b, t));
+const rgba = (c, a) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${clamp(a)})`;
+const mix = (c1, c2, k) => [lerp(c1[0], c2[0], k), lerp(c1[1], c2[1], k), lerp(c1[2], c2[2], k)];
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+
+
+// ---------- données fixes ----------
+const R = rng(19);
+const dust = Array.from({ length: 140 }, () => ({ x: R() * W, y: R() * H, s: 0.6 + R() * 2.2, v: 6 + R() * 18, ph: R() * 6.28, a: 0.08 + R() * 0.3 }));
+
+// ---------- texte ----------
+function text(str, x, y, { font = "Cormorant", size = 88, style = "normal", weight = 400, color = C.white, alpha = 1, spacing = 0, rise = 0, glow = 18, backing = true } = {}) {
+  if (alpha <= 0.001) return;
+  ctx.save();
+  ctx.font = `${style} ${weight} ${size}px "${font}"`;
+  ctx.letterSpacing = spacing + "px";
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  if (backing) {   // voile sombre derrière le texte pour la lisibilité sur image
+    const w = ctx.measureText(str).width * 0.75 + size;
+    ctx.save(); ctx.translate(x, y); ctx.scale(w / size, 1.1);
+    const vg = ctx.createRadialGradient(0, 0, 0, 0, 0, size);
+    vg.addColorStop(0, `rgba(4,10,22,${0.5 * alpha})`); vg.addColorStop(1, "rgba(4,10,22,0)");
+    ctx.fillStyle = vg; ctx.fillRect(-size, -size, size * 2, size * 2); ctx.restore();
+  }
+  ctx.shadowColor = "rgba(0,0,0,0.6)"; ctx.shadowBlur = glow;
+  ctx.fillStyle = rgba(color, alpha);
+  ctx.fillText(str, x + spacing / 2, y + (1 - alpha) * rise);
+  ctx.restore();
+}
+// Texte qui apparaît mot par mot (t0 = début du premier mot dans la voix)
+function words(str, x, y, t, t0, t1, opts = {}) {
+  const parts = str.split(" ");
+  const size = opts.size || 88;
+  ctx.save();
+  ctx.font = `${opts.style || "normal"} 400 ${size}px "${opts.font || "Cormorant"}"`;
+  ctx.letterSpacing = (opts.spacing || 0) + "px";
+  const widths = parts.map(p => ctx.measureText(p).width);
+  const sp = ctx.measureText(" ").width;
+  ctx.restore();
+  const total = widths.reduce((a, b) => a + b, 0) + sp * (parts.length - 1);
+  let xx = x - total / 2;
+  const out = 1 - ss(t1 - 0.6, t1, t);
+  const step = opts.step ?? 0.16;
+  parts.forEach((p, i) => {
+    const a = ss(t0 + i * step, t0 + i * step + 0.5, t) * out;
+    text(p, xx + widths[i] / 2, y, { ...opts, alpha: a * (opts.alpha ?? 1), rise: 18 });
+    xx += widths[i] + sp;
+  });
+}
+
+
+
+// ---------- images fixes animées (zoom, dérive) ----------
+const STILLS = [
+  { id: "pas",        a: 0.0,  b: 9.4,  fi: 0.01, fo: 0.8, z: [1.04, 1.16], dx: [0, 0],  dy: [20, -20], rot: [0, 0] },
+  // l'orage : la souffrance qui se fabrique à l'intérieur
+  { id: "orage",      a: 8.8,  b: 19.3, fi: 0.8, fo: 0.8, z: [1.08, 1.26], dx: [0, 0],  dy: [-20, 30], rot: [0, 0.02] },
+  // le labyrinthe : le mental qui décide à ta place
+  { id: "labyrinthe", a: 18.8, b: 27.4, fi: 0.8, fo: 0.6, z: [1.26, 1.06], dx: [0, 0],  dy: [40, -20], rot: [0, 0] },
+  // la route au-dessus des nuages : la vie qui s'ouvre
+  { id: "route",      a: 37.0, b: 42.6, fi: 0.9, fo: 0.9, z: [1.05, 1.24], dx: [0, 0],  dy: [60, -60], rot: [0, 0] },
+  // la mer porte l'appel (j'aime, partage, abonnement) et la signature
+  { id: "mer",        a: 41.6, b: 99,   fi: 1.0, fo: 0.01, z: [1.14, 1.03], dx: [0, 0], dy: [20, -20], rot: [0, 0] },
+];
+
+// ---------- éléments ----------
+function background() {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, rgba(C.deep, 1)); g.addColorStop(1, rgba(C.night, 1));
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+}
+function drawDust(t, amount, gold = 0) {
+  if (amount <= 0) return;
+  dust.forEach(d => {
+    const y = ((d.y - t * d.v) % H + H) % H;
+    const x = d.x + Math.sin(t * 0.4 + d.ph) * 14;
+    const a = d.a * (0.6 + 0.4 * Math.sin(t * 1.3 + d.ph)) * amount;
+    ctx.fillStyle = rgba(mix(C.white, C.gold, gold), a);
+    ctx.beginPath(); ctx.arc(x, y, d.s, 0, 6.283); ctx.fill();
+  });
+}
+
+// Rupture — fond noir : les pas.
+const RUP = [27.0, 37.6];
+function print(x, y, left, al, col, sc = 1) {   // une empreinte de pied stylisée
+  if (al <= 0.01) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(left ? -0.12 : 0.12); ctx.scale(sc, sc);
+  ctx.fillStyle = rgba(col, al); ctx.shadowColor = rgba(col, al); ctx.shadowBlur = 18;
+  ctx.beginPath(); ctx.ellipse(0, 0, 15, 26, 0, 0, 6.283); ctx.fill();          // plante
+  ctx.beginPath(); ctx.ellipse(0, 34, 11, 13, 0, 0, 6.283); ctx.fill();         // talon
+  ctx.restore();
+}
+function sceneRupture(t) {
+  const a = env(t, RUP[0], RUP[1], 0.5, 0.9);
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.fillStyle = rgba(C.black, 1); ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+  // « Alors chaque pas devient prudent » : pas courts, lents, qui tremblent avant de se poser
+  const N1 = 8, y0 = 1660, s1 = 76;
+  for (let i = 0; i < N1; i++) {
+    const t0 = 27.4 + i * 0.85;
+    const k = ss(t0, t0 + 0.5, t);
+    const tremble = (1 - k) * 6 * Math.sin(t * 40 + i);
+    const fade = 1 - 0.55 * ss(34.68, 36.4, t);               // les pas prudents s'effacent quand la peur perd sa prise
+    print(CX + (i % 2 ? 34 : -34) + tremble, y0 - i * s1, i % 2 === 0, 0.8 * k * a * fade, C.blue, 1.15);
+  }
+  // « la peur de souffrir perd sa prise » : de grands pas dorés, réguliers, à pleine foulée
+  const yStart = y0 - (N1 - 1) * s1, s2 = 230;
+  for (let i = 1; i <= 7; i++) {
+    const t0 = 35.0 + i * 0.32;
+    const k = ss(t0, t0 + 0.25, t);
+    print(CX + (i % 2 ? 46 : -46), yStart - i * s2, i % 2 === 0, 0.95 * k * a, C.gold, 1.35);
+  }
+  // halo doré qui monte avec les grands pas
+  const g = ss(34.68, 37.0, t);
+  if (g > 0) {
+    ctx.save(); ctx.globalCompositeOperation = "lighter";
+    const yy = lerp(yStart, 200, g), gr = ctx.createRadialGradient(CX, yy, 0, CX, yy, 420);
+    gr.addColorStop(0, rgba(C.gold, 0.22 * a * g)); gr.addColorStop(1, rgba(C.gold, 0));
+    ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H); ctx.restore();
+  }
+}
+
+const IMG = {};
+function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
+const kOf = (s, t) => easeIO(clamp((t - s.a) / (Math.min(s.b, DURATION) - s.a)));
+function drawStills(t) {
+  let cover = 0;
+  STILLS.forEach(s => {
+    const al = env(t, s.a, s.b, s.fi, s.fo), im = IMG[s.id];
+    if (al <= 0 || !im) return;
+    const k = kOf(s, t);
+    ctx.save(); ctx.globalAlpha = al;
+    ctx.translate(CX + lerp(s.dx[0], s.dx[1], k), CY + lerp(s.dy[0], s.dy[1], k));
+    ctx.rotate(lerp(s.rot[0], s.rot[1], k));
+    const z = lerp(s.z[0], s.z[1], k); ctx.scale(z, z);
+    const bl = s.blur ? s.blur(t) : 0;
+    if (bl > 0.05) ctx.filter = `blur(${bl.toFixed(2)}px)`;
+    ctx.drawImage(im, -W / 2, -H / 2, W, H);
+    ctx.filter = "none";
+    ctx.restore();
+    cover = Math.max(cover, al);
+  });
+  ctx.fillStyle = rgba(C.night, 0.34 * cover); ctx.fillRect(0, 0, W, H);
+  return cover;
+}
+
+
+// Pictogrammes de l'appel (cœur, partage, abonnement), comme dans la 003
+const CTA = [41.52, 43.26, 44.26], CTA_OUT = [46.8, 47.6];
+function ctaIcons(t, y) {
+  const items = [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]];
+  items.forEach(([kind, label], i) => {
+    const t0 = CTA[i];
+    const al = ss(t0, t0 + 0.7, t) * (1 - ss(CTA_OUT[0], CTA_OUT[1], t));
+    if (al <= 0) return;
+    const x = CX + (i - 1) * 270, yy = y + (1 - al) * 16;
+    ctx.save(); ctx.translate(x, yy); ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.shadowColor = rgba(C.gold, al); ctx.shadowBlur = 16; ctx.strokeStyle = rgba(C.white, al);
+    ctx.beginPath();
+    if (kind === "heart") { ctx.moveTo(0, 26); ctx.bezierCurveTo(-46, -6, -26, -40, 0, -16); ctx.bezierCurveTo(26, -40, 46, -6, 0, 26); }
+    else if (kind === "share") { ctx.moveTo(-24, 24); ctx.quadraticCurveTo(-20, -12, 20, -12); ctx.moveTo(8, -26); ctx.lineTo(24, -12); ctx.lineTo(8, 2); }
+    else { ctx.arc(0, 0, 30, 0, 6.283); ctx.moveTo(-14, 0); ctx.lineTo(14, 0); ctx.moveTo(0, -14); ctx.lineTo(0, 14); }
+    ctx.stroke(); ctx.restore();
+    text(label, x, yy + 72, { font: "Montserrat", weight: 300, size: 26, spacing: 6, color: C.gold, alpha: al });
+  });
+}
+
+// Signature finale : colombe 🕊️ (image de l'émoji, comme dans la 003) + HUMANKIND RISING + POUR LA BEAUTÉ DE LA VIE
+const DOVE = new Image();
+const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
+const SIG = 47.6;
+function signature(t) {
+  const da = ss(SIG, SIG + 1.2, t);
+  if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
+    const s = 128 * lerp(0.9, 1, easeIO(da)), y = 1330 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
+    ctx.save(); ctx.globalAlpha = da; ctx.shadowColor = rgba(C.gold, 0.55 * da); ctx.shadowBlur = 30;
+    ctx.drawImage(DOVE, CX - s / 2, y - s / 2, s, s); ctx.restore();
+  }
+  text("HUMANKIND RISING", CX, 1450, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(SIG + 0.4, SIG + 1.3, t), rise: 14, glow: 20 });
+  text("POUR LA BEAUTÉ DE LA VIE", CX, 1515, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(SIG + 0.8, SIG + 1.7, t), rise: 10 });
+}
+
+
+
+// ---------- textes à l'écran (une idée par texte, calés sur la voix) ----------
+function lessons(t) {
+  words("Pourquoi hésites-tu…", CX, 430, t, 0.0, 4.0, { size: 96, style: "italic", step: 0.4 });
+  words("à chaque pas ?", CX, 1480, t, 1.3, 4.0, { size: 92, style: "italic", color: C.gold, step: 0.3 });
+  words("Ce n'est pas la douleur que tu crains…", CX, 430, t, 4.94, 9.0, { size: 66, style: "italic", step: 0.14 });
+  words("c'est la souffrance.", CX, 1480, t, 6.96, 9.0, { size: 92, style: "italic", color: C.copper, step: 0.25 });
+  words("La douleur vient du corps.", CX, 430, t, 9.34, 11.2, { size: 82, style: "italic", step: 0.2 });
+  words("La souffrance se fabrique à l'intérieur.", CX, 430, t, 11.32, 19.0, { size: 64, style: "italic", color: C.gold, step: 0.18 });
+  [["Pensées.", 14.74], ["Émotions.", 15.76], ["Imagination.", 17.02]].forEach(([w, t0], i) =>
+    words(w, CX, 1260 + i * 110, t, t0, 19.0, { size: 84, style: "italic" }));
+  words("Ton mental décide à ta place…", CX, 430, t, 19.58, 24.0, { size: 76, style: "italic", step: 0.18 });
+  words("tu la fabriques sans le vouloir.", CX, 1480, t, 21.72, 24.0, { size: 72, style: "italic", step: 0.18 });
+  words("Et tu as peur…", CX, 430, t, 24.12, 27.2, { size: 92, style: "italic", step: 0.2 });
+  words("de ce que tu fabriques toi-même.", CX, 1480, t, 25.14, 27.2, { size: 70, style: "italic", color: C.copper, step: 0.14 });
+  words("Chaque pas devient prudent.", CX, 330, t, 27.4, 30.4, { size: 76, style: "italic", step: 0.24 });
+  words("Quand ton mental t'obéit…", CX, 330, t, 30.58, 34.5, { size: 78, style: "italic", step: 0.2 });
+  words("au lieu de te commander,", CX, 540, t, 32.42, 34.5, { size: 66, style: "italic", step: 0.2 });
+  words("la peur perd sa prise.", CX, 330, t, 34.68, 37.3, { size: 84, style: "italic", color: C.gold, step: 0.22 });
+  words("Et la vie s'ouvre…", CX, 430, t, 37.64, 41.2, { size: 92, style: "italic", step: 0.22 });
+  words("à pleine foulée.", CX, 1480, t, 39.0, 41.2, { size: 100, style: "italic", color: C.gold, step: 0.3 });
+  words("Un pas entier, sans peur.", CX, 520, t, 45.0, 52.6, { size: 80, style: "italic", color: C.gold, step: 0.3 });
+}
+
+// ---------- rendu ----------
+function renderFrame(t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 1;
+  background();
+  ctx.save();
+  const s = 1 + 0.012 * Math.sin(t * 0.4);           // respiration de caméra permanente
+  ctx.translate(CX, CY); ctx.scale(s, s); ctx.translate(-CX, -CY);
+  drawStills(t);
+  ctx.restore();
+  sceneRupture(t);
+  drawDust(t, 0.6 * (1 - env(t, RUP[0], RUP[1], 0.5, 0.9)), 0.6);
+  lessons(t);
+  // bandeau sombre en bas pour lire l'appel et la signature
+  const band = ctx.createLinearGradient(0, 1150, 0, H), bk = ss(41.0, 42.0, t);
+  band.addColorStop(0, "rgba(4,10,22,0)"); band.addColorStop(0.35, rgba(C.night, 0.6 * bk)); band.addColorStop(1, rgba(C.night, 0.75 * bk));
+  ctx.fillStyle = band; ctx.fillRect(0, 1150, W, H - 1150);
+  ctaIcons(t, 1380);
+  signature(t);
+  const vg = ctx.createRadialGradient(CX, CY, 500, CX, CY, 1250);
+  vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.45)");
+  ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+}
+
+window.DURATION = DURATION;
+window.renderFrame = renderFrame;
+window.prepare = async () => {};
+window.ready = doveReady.then(() => Promise.all([...new Set(STILLS.map(s => s.id))].map(async id => { IMG[id] = await loadImg(`visuels/${id}.jpg`); }))).then(() => Promise.all([
+  document.fonts.load('400 80px "Cormorant"'),
+  document.fonts.load('italic 400 80px "Cormorant"'),
+  document.fonts.load('300 40px "Montserrat"'),
+])).then(() => { renderFrame(0); return true; });
+
+if (!location.search.includes("render")) {
+  const t0 = performance.now();
+  window.ready.then(() => { const loop = () => { renderFrame(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); }; loop(); });
+}
+</script>
+</body>
+</html>

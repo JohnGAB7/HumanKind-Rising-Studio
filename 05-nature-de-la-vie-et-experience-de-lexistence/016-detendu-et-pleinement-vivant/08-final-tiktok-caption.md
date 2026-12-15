@@ -6,6 +6,6 @@ Détendu. Éveillé. Vivant. 🌅
 
 Qu'est-ce qui te détend vraiment, sans t'éteindre ? 👇
 
-🕊️ HumanKind Rising — inspiré d'un enseignement de Sadhguru (adaptation libre)
+🕊️ HumanKind Rising
 
 #méditation #paixintérieure #conscience #lâcherprise #bienêtre #sagesse #développementpersonnel

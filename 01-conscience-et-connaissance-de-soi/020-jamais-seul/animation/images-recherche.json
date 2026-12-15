@@ -1,0 +1,7 @@
+[
+  {"id": "banc", "q": "empty bench fog morning"},
+  {"id": "foret", "q": "forest sunbeams morning mist"},
+  {"id": "arbre", "q": "lone tree field sunrise"},
+  {"id": "ciel", "q": "milky way night sky"},
+  {"id": "lac", "q": "calm lake sunrise reflection", "colors": "turquoise"}
+]
