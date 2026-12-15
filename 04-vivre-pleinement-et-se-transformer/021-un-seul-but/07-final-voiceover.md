@@ -2,7 +2,7 @@
 
 Adaptation originale HumanKind Rising d'un enseignement public de Sadhguru. Ce n'est pas une citation. Chaîne automatique (règle de John du 12/12/2026) : écrite et relue par Claude, sans revue ChatGPT.
 
-**Format court** (test validé par John le 15/12 sur la 020) : accroche vécue dès la 1re seconde, environ 95 mots, soit 40 à 45 s avec la voix Eleven v3, une seule action à la fin.
+**Format court** (test validé par John le 15/12 sur la 020) : accroche vécue dès la 1re seconde, environ 103 mots, soit 45 à 50 s avec la voix Eleven v3, une seule action à la fin.
 
 ## Texte v1
 
@@ -12,7 +12,7 @@ Ce choix, tu l'as. Mais seulement si tu sais où tu vas.
 
 Ton travail, ton couple, tes enfants comptent. Mais ils ne sont pas la destination. Ce sont des étapes.
 
-Une très ancienne sagesse le dit : le but, c'est d'être libre. Libre de l'intérieur. Pas seulement pour les moines. Pour chacun.
+Le vrai but, c'est d'être libre. Libre de l'intérieur. Pas seulement pour les moines. Pour chacun.
 
 Seul, tu iras plus vite. Entouré, tu prendras le temps de pique-niquer en route. C'est ton choix.
 
@@ -29,7 +29,7 @@ Ce choix, <break time="0.2s" /> tu l'as. <break time="0.3s" /> Mais seulement si
 
 Ton travail, <break time="0.2s" /> ton couple, <break time="0.2s" /> tes enfants comptent. <break time="0.3s" /> Mais ils ne sont pas la destination. <break time="0.3s" /> Ce sont des étapes. <break time="0.9s" />
 
-Une très ancienne sagesse le dit : <break time="0.3s" /> le but, <break time="0.2s" /> c'est d'être libre. <break time="0.3s" /> Libre de l'intérieur. <break time="0.4s" /> Pas seulement pour les moines. <break time="0.3s" /> Pour chacun. <break time="0.9s" />
+Le vrai but, <break time="0.2s" /> c'est d'être libre. <break time="0.3s" /> Libre de l'intérieur. <break time="0.4s" /> Pas seulement pour les moines. <break time="0.3s" /> Pour chacun. <break time="0.9s" />
 
 Seul, <break time="0.2s" /> tu iras plus vite. <break time="0.3s" /> Entouré, <break time="0.2s" /> tu prendras le temps de pique-niquer en route. <break time="0.3s" /> C'est ton choix. <break time="0.9s" />
 
@@ -47,7 +47,7 @@ Envoie-la à quelqu'un qui traverse une épreuve.
 | « small events… your children » | « comptent. Mais ils ne sont pas la destination. Ce sont des étapes. » | Garde le renversement de la source sans laisser entendre que les enfants ou le couple sont sans importance. |
 | « stepping stones » | « étapes », pas « tremplin » | « Tremplin » a déjà servi le 14/11. |
 | *mukti* | « être libre. Libre de l'intérieur. » | Le mot sanskrit ne parlerait pas au public ; « libération » sonnerait religieux. |
-| « in this culture… for millenniums » | « Une très ancienne sagesse le dit » | Garde l'ancienneté de l'idée, sans cibler une culture que le public ne partage pas forcément. |
+| « in this culture… for millenniums » | Non repris | Coupé pour tenir la durée ; la référence à une culture précise ne parlerait pas à tout le public. |
 | *sannyasi* / *samsara* | « Pas seulement pour les moines. Pour chacun. » | L'idée clé (ce but est pour tous) en mots simples. |
 | Seul ou accompagné | Gardé, avec le pique-nique | Image concrète, chaleureuse et propre à cette source ; elle évite le proverbe connu « seul on va plus vite, ensemble plus loin ». |
 | Fin | « tout ce qui t'arrive te fait avancer. Même le pire. » | Boucle avec l'accroche (« le pire ») ; « te fait avancer » plutôt que « est bénéfique », plus concret à l'oral. |
