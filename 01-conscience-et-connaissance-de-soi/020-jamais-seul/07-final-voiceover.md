@@ -1,6 +1,34 @@
-# Voix off — 020 « Jamais seul » (14/12/2026)
+# Voix off — 020 « Jamais seul » (v2 du 15/12/2026, test d'ouverture accrocheuse)
 
 Adaptation originale HumanKind Rising d'un enseignement public de Sadhguru. Ce n'est pas une citation. Chaîne automatique (règle de John du 12/12/2026) : écrite et relue par Claude, sans revue ChatGPT.
+
+**Pourquoi une v2** : statistiques TikTok du 15/12 (019 : visionnage moyen 5,2 s, 0,36 % jusqu'au bout ; 003 : 7,0 s, 2,14 %). Les spectateurs partent dans les premières secondes. John a validé le 15/12 un test sur la 020 : accroche vécue dès la 1re seconde, grand texte central, mouvement immédiat, ≈40 s, fin courte. La v1 (62 s) reste dans l'historique git (commit 96408bf) et dans les fichiers du projet.
+
+## Texte v2 (définitif)
+
+Ce vide, quand tu te retrouves seul… tu le connais ?
+
+Écoute. Ton cœur bat. Ton souffle va et vient. Et tu n'as rien décidé.
+
+Quelque chose fait vivre ce corps. La même chose fait pousser l'arbre.
+
+Ce qui te manque n'est pas quelqu'un d'autre. C'est d'être présent à ce qui vit en toi.
+
+Tu n'as jamais été seul. Pas un seul instant.
+
+Envoie-la à quelqu'un qui se sent seul.
+
+## Relecture critique v2 (Claude)
+
+| Point | Décision | Raison |
+|---|---|---|
+| Accroche | « Ce vide, quand tu te retrouves seul… tu le connais ? » | Situation vécue et ressentie plutôt qu'une question générale ; reste fidèle au « feel lonely » de la source. |
+| Coupes | « Arrête-toi », « Elle palpite… », « Pas besoin de lui donner un visage », « Elle est là… » | Gagner ≈20 s ; l'idée centrale (la vie en toi, ce qui manque est la présence) est intacte. |
+| Appel à l'action | « Envoie-la à quelqu'un qui se sent seul. » | Une seule action, le partage, qui est le signal le plus faible de la chaîne ; les pictos J'AIME / PARTAGER / S'ABONNER restent affichés. |
+
+---
+
+# Archive v1 (14/12/2026)
 
 ## Texte (définitif)
 

@@ -1,13 +1,11 @@
-Te sens-tu seul, parfois ? <break time="0.9s" />
+Ce vide, quand tu te retrouves seul… <break time="0.4s" /> tu le connais ? <break time="0.9s" />
 
-Arrête-toi un instant. <break time="0.4s" /> Ton cœur bat. <break time="0.3s" /> Ton souffle va et vient. <break time="0.4s" /> Tu n'as rien décidé de tout cela. <break time="0.9s" />
+Écoute. <break time="0.3s" /> Ton cœur bat. <break time="0.3s" /> Ton souffle va et vient. <break time="0.3s" /> Et tu n'as rien décidé. <break time="0.9s" />
 
-Quelque chose fait vivre ce corps. <break time="0.4s" /> La même chose fait pousser l'arbre. <break time="0.3s" /> Elle palpite dans tout ce qui vit. <break time="0.9s" />
+Quelque chose fait vivre ce corps. <break time="0.3s" /> La même chose fait pousser l'arbre. <break time="0.9s" />
 
-Pas besoin de lui donner un visage. <break time="0.3s" /> Elle est là, <break time="0.2s" /> en toi, <break time="0.2s" /> à chaque instant. <break time="0.9s" />
+Ce qui te manque n'est pas quelqu'un d'autre. <break time="0.4s" /> C'est d'être présent à ce qui vit en toi. <break time="0.9s" />
 
-Quand tu es seul et que tu te sens seul… <break time="0.4s" /> ce qui te manque n'est pas quelqu'un d'autre. <break time="0.4s" /> C'est d'être présent à ce qui vit en toi. <break time="0.9s" />
+Tu n'as jamais été seul. <break time="0.4s" /> Pas un seul instant. <break time="0.9s" />
 
-Tu n'as jamais été seul. <break time="0.4s" /> Pas un seul instant. <break time="1.3s" />
-
-Si ces mots t'ont parlé, <break time="0.2s" /> partage-les, <break time="0.2s" /> et abonne-toi.
+Envoie-la à quelqu'un qui se sent seul.
