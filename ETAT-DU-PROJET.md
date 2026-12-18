@@ -38,6 +38,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 018 | Deviens-le vraiment | Voix off v2 prête ; pas avant le 23/12 |
 | 019 | À pleine foulée (peur de souffrir) | Publiée le 14/12 (53 s) — 254 vues, visionnage moyen 5,2 s, 0,36 % en entier |
 | 021 | Un seul but (mukti) | Source + voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 |
+| 025 | Cent pour cent logique (logique et expérience) | Source + voix off v1 sur `claude/025-production` ; pas de vidéo proche récente |
 | 020 | Jamais seul | **v2 produite le 15/12 (34 s, test d'accroche)** — à valider et publier par John, pas avant le 20/12 ; v1 de 62 s conservée (commit 96408bf) |
 
 ## 3. Chaîne de production (une vidéo)
