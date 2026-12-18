@@ -1,8 +1,8 @@
-# Voix off — 022 « Les mains jointes » (v1 du 18/12/2026)
+# Voix off — 022 « Les mains jointes » (v1.1 du 18/12/2026)
 
 Adaptation originale HumanKind Rising d'un enseignement public de Sadhguru. Ce n'est pas une citation. Chaîne automatique (règle de John du 12/12/2026) : écrite et relue par Claude, sans revue ChatGPT.
 
-**Format court accrocheur** (guide 2.3) : 92 mots, environ 37 à 42 s avec Louis v3, une seule action à la fin.
+**Format court accrocheur** (guide 2.3) : 78 mots, environ 31 à 35 s avec Louis v3, une seule action à la fin.
 
 ## Texte v1
 
@@ -13,8 +13,6 @@ Une colère pareille, c'est une énergie dirigée vers toi. Elle peut te toucher
 Essaie un geste simple : joins les mains. Pas pour supplier. Pour te rassembler.
 
 Souvent, la colère de l'autre retombe. S'il lui reste un peu d'humanité, il le sentira. Pour certains, il faudra du temps.
-
-En Inde, on ne se serre pas la main : on salue les mains jointes.
 
 Mais surtout, quoi qu'il fasse… tu restes dans ton propre abri.
 
@@ -31,8 +29,6 @@ Essaie un geste simple : <break time="0.3s" /> joins les mains. <break time="0.4
 
 Souvent, <break time="0.2s" /> la colère de l'autre retombe. <break time="0.3s" /> S'il lui reste un peu d'humanité, <break time="0.2s" /> il le sentira. <break time="0.3s" /> Pour certains, <break time="0.2s" /> il faudra du temps. <break time="0.9s" />
 
-En Inde, <break time="0.2s" /> on ne se serre pas la main : <break time="0.3s" /> on salue les mains jointes. <break time="0.9s" />
-
 Mais surtout, <break time="0.2s" /> quoi qu'il fasse… <break time="0.4s" /> tu restes dans ton propre abri. <break time="0.9s" />
 
 Envoie-la à quelqu'un qui subit souvent la colère des autres.
@@ -47,7 +43,7 @@ Envoie-la à quelqu'un qui subit souvent la colère des autres.
 | « pointed » / « it could affect » | « une énergie dirigée vers toi. Elle peut te toucher. » | Fidèle, sans affirmation physique ou mystique. |
 | Le geste | « joins les mains. Pas pour supplier. Pour te rassembler. » | Rupture vers 40 % du texte ; la précision évite la lecture « se soumettre ». |
 | « Their anger also will go down » / « little humanity » | « Souvent… retombe. S'il lui reste un peu d'humanité, il le sentira. Pour certains, il faudra du temps. » | « Souvent » et « il faudra du temps » : on ne promet pas un effet garanti, comme la source. |
-| Salut indien | Gardé en une phrase | Ancre le geste dans une pratique réelle ; la plaisanterie sur l'américanisation et les droits de douane est coupée. |
+| Salut indien | Retiré le 18/12 (v1.1) | John a envoyé le même jour un enseignement entier sur le namasté (023) : le salut y est développé, on évite la répétition. La plaisanterie sur l'américanisation et les droits de douane reste coupée. |
 | « safety net of your own » | Fin : « tu restes dans ton propre abri » | Idée la plus importante de la source (« above all »), placée en fin forte. |
 | Appel | « Envoie-la à quelqu'un qui subit souvent la colère des autres. » | Une seule action, partage ciblé. |
 | Sécurité | Note dans la légende | Le geste ne remplace pas la mise en sécurité face à la violence. |
