@@ -20,7 +20,7 @@
 - **Idée centrale** : la crispation ferme la perception ; l'aise l'ouvre. Ce n'est pas un appel à la légèreté irresponsable, mais à la détente dans ce qu'on fait.
 - **Jeu de mots** : il passe bien en français avec « mortellement sérieux » (« c'est déjà à moitié mort »). La dernière phrase de la source (« other way around… ») est confuse à l'écrit et n'est pas reprise.
 - **Nuance ajoutée** : « Sois impliqué, oui. Mais détendu. » pour éviter la lecture « ne prends rien au sérieux ». La source ne le dit pas ici, mais c'est cohérent avec la 018 (l'engagement).
-- **Source très courte** : la voix off est courte (≈ 60 mots, ≈ 25-30 s), dans le bas de la fourchette du format court.
+- **Source très courte** : la voix off est courte (≈ 70 mots, ≈ 28-32 s), dans le bas de la fourchette du format court.
 
 ## Vérification anti-doublon (catalogue du dépôt, mis à jour le 16/12)
 
