@@ -12,7 +12,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 
 | Date (8 h) | Vidéo | État |
 |---|---|---|
-| 20/12 | 020 Jamais seul | v2.2 du 19/12 (zone sûre TikTok, musique et bruitages ElevenLabs, -14 LUFS), à valider par John |
+| 20/12 | 020 Jamais seul | v2.2 du 19/12 (zone sûre TikTok, musique et bruitages ElevenLabs, -14 LUFS), validée par John le 19/12 |
 | 22/12 | 015 Ce que tu as, ce que tu es | prête (62 s, ancien format) |
 | 24/12 | 021 Un seul but | à produire |
 | 26/12 | 018 Deviens-le vraiment | à raccourcir puis produire |
