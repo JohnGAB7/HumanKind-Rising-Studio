@@ -1,0 +1,4 @@
+Son « etincelle » créé par ElevenLabs (text to sound effects, modèle eleven_text_to_sound_v2) le 2026-12-19, via sons.yml.
+Description : A single spark crackling and fizzing as it travels, small bright sparkle sound moving upward, then stopping, delicate, cinematic
+Paramètres : {"model_id": "eleven_text_to_sound_v2", "prompt_influence": 0.5, "loop": false, "duration_seconds": 6.0}
+Licence : usage commercial couvert par la formule payante de John.

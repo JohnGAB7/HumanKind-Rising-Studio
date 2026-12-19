@@ -1,0 +1,12 @@
+{
+  "musique": {"fichier": "sons/musique.mp3", "db": -29, "fondu_fin": 3},
+  "effets": [
+    {"fichier": "sons/carte.mp3", "debut": 0.0, "duree": 5.8, "db": -32, "fondu": 1.0},
+    {"fichier": "sons/brume.mp3", "debut": 5.5, "duree": 6.6, "db": -36, "fondu": 1.0, "fondu_debut": 0.6},
+    {"fichier": "sons/etincelle.mp3", "debut": 12.1, "duree": 5.5, "db": -31, "fondu": 1.0},
+    {"fichier": "sons/allumette.mp3", "debut": 17.6, "duree": 4.0, "db": -29, "fondu": 1.2},
+    {"fichier": "sons/crete.mp3", "debut": 23.8, "duree": 9.4, "db": -35, "fondu": 1.2, "fondu_debut": 0.7},
+    {"fichier": "sons/aube.mp3", "debut": 32.8, "duree": 10.8, "db": -35, "fondu": 2.0, "fondu_debut": 1.0},
+    {"fichier": "sons/cloche.mp3", "debut": 40.2, "duree": 3.4, "db": -28, "fondu": 1.5}
+  ]
+}

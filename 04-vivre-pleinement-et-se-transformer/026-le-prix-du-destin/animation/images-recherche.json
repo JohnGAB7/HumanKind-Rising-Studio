@@ -1,7 +1,23 @@
 [
-  {"id": "carte", "q": "old map compass dark table"},
-  {"id": "brume", "q": "foggy road dawn empty"},
-  {"id": "forge", "q": "glowing hot metal anvil sparks"},
-  {"id": "montagne", "q": "mountain trail summit sunrise"},
-  {"id": "aube", "q": "golden sunrise over valley calm", "colors": "orange"}
+ {
+  "id": "carte",
+  "q": "old map compass dark table"
+ },
+ {
+  "id": "brume",
+  "q": "foggy road dawn empty"
+ },
+ {
+  "id": "forge",
+  "q": "glowing hot metal anvil sparks"
+ },
+ {
+  "id": "montagne",
+  "q": "mountain trail summit sunrise"
+ },
+ {
+  "id": "aube",
+  "q": "golden sunrise valley mountains mist",
+  "colors": "orange"
+ }
 ]

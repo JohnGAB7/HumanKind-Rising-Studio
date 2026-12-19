@@ -1,0 +1,4 @@
+Son « musique » créé par ElevenLabs (Eleven Music (/v1/music, instrumental)) le 2026-12-19, via sons.yml.
+Description : Cinematic ambient piece about building one's own destiny: begins mysterious and still with soft low piano and a hazy pad, then a determined pulse slowly appears with gentle low strings, rising steadily with quiet resolve, opening into warm hopeful strings and bright piano toward the end, joyful but calm, around 70 BPM, spacious reverb, no drums, no vocals
+Paramètres : {"music_length_ms": 45000, "force_instrumental": true}
+Licence : usage commercial couvert par la formule payante de John.

@@ -1,0 +1,4 @@
+Son « carte » créé par ElevenLabs (text to sound effects, modèle eleven_text_to_sound_v2) le 2026-12-19, via sons.yml.
+Description : Old paper map unfolding softly on a wooden table, a small brass compass lid clicking open, quiet room
+Paramètres : {"model_id": "eleven_text_to_sound_v2", "prompt_influence": 0.5, "loop": false, "duration_seconds": 6.0}
+Licence : usage commercial couvert par la formule payante de John.
