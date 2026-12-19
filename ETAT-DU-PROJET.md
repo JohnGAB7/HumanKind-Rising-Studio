@@ -1,6 +1,6 @@
 # État du projet — à lire en premier (mis à jour le 19/12/2026)
 
-> **19/12** : zone sûre TikTok, nappe + volume -14 LUFS et contrôle qualité automatique ajoutés au rendu (repris d'Actu-Basics, validé par John) ; partir de la 020 v2.1 pour toute nouvelle animation. Détail : `docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`.
+> **19/12** : zone sûre TikTok, musique et bruitages ElevenLabs (plus de nappe synthétique), volume -14 LUFS et contrôle qualité automatique ajoutés au rendu (repris d'Actu-Basics, validé par John) ; partir de la 020 v2.1 pour toute nouvelle animation. Détail : `docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`.
 
 Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle est la référence pour John et pour toute IA qui reprend le travail. **Pour produire une vidéo : [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md).** Relais du 16/12 au samedi 19/12, 12 h : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md).
 
@@ -12,7 +12,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 
 | Date (8 h) | Vidéo | État |
 |---|---|---|
-| 20/12 | 020 Jamais seul | prête, v2.1 du 19/12 (textes dans la zone sûre TikTok, nappe, -14 LUFS) |
+| 20/12 | 020 Jamais seul | v2.2 du 19/12 (zone sûre TikTok, musique et bruitages ElevenLabs, -14 LUFS), à valider par John |
 | 22/12 | 015 Ce que tu as, ce que tu es | prête (62 s, ancien format) |
 | 24/12 | 021 Un seul but | à produire |
 | 26/12 | 018 Deviens-le vraiment | à raccourcir puis produire |

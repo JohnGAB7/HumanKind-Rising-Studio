@@ -1,0 +1,13 @@
+{
+  "musique": {"nom": "musique", "duree": 36, "texte": "Intimate, contemplative cinematic ambient piece: soft felt piano playing sparse, tender notes over a warm, airy string pad, slow tempo around 60 BPM, gentle and hopeful, a quiet sense of loneliness slowly turning into warmth and presence, a subtle swell around the middle, resolving softly and peacefully at the end, spacious reverb, no drums, no vocals"},
+  "effets": [
+    {"nom": "vent-parc", "duree": 5, "texte": "Soft cold wind in an empty autumn park at dusk, faint rustling of bare branches, lonely and quiet, no birds, no voices"},
+    {"nom": "foret", "duree": 7, "texte": "Calm pine forest ambience at sunrise, light breeze through tall trees, a few very distant soft birds, peaceful"},
+    {"nom": "coeur", "duree": 5, "texte": "Slow, deep, soft human heartbeat, warm and intimate, muffled as if heard from inside the body, no other sounds"},
+    {"nom": "souffle", "duree": 4, "texte": "One slow, calm human breath in and out, soft and relaxed, close and intimate"},
+    {"nom": "lumiere", "duree": 3, "texte": "Gentle magical shimmer of light growing upward, soft crystalline sparkles rising, warm and delicate, cinematic"},
+    {"nom": "nuit", "duree": 7, "texte": "Quiet starry night ambience, very soft airy hum, distant gentle wind, vast and peaceful"},
+    {"nom": "lac", "duree": 11, "texte": "Calm mountain lake ambience, gentle water lapping on the shore, soft distant breeze, peaceful and serene"},
+    {"nom": "cloche", "duree": 5, "texte": "Single soft warm meditation singing bowl strike with a long, gentle shimmering decay"}
+  ]
+}

@@ -77,9 +77,9 @@ jobs:
         run: |
           V="${{ steps.prod.outputs.dir }}/animation/voix-off.mp3"
           if [ -f "$V" ]; then
-            # Nappe discrète sous la voix + volume normalisé à -14 LUFS (outils/mixer-son.sh, réglable par animation/son.json)
+            # Musique et bruitages ElevenLabs (animation/son.json, sons/) + volume normalisé à -14 LUFS
             D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "${{ steps.prod.outputs.name }}.mp4")
-            bash outils/mixer-son.sh "$V" "$D" "$RUNNER_TEMP/son.m4a" "${{ steps.prod.outputs.dir }}/animation/son.json" | tee -a controle.txt
+            python3 outils/mixer-son.py "$V" "$D" "$RUNNER_TEMP/son.m4a" "${{ steps.prod.outputs.dir }}/animation/son.json" | tee -a controle.txt
             ffmpeg -y -loglevel error -i "${{ steps.prod.outputs.name }}.mp4" -i "$RUNNER_TEMP/son.m4a" -map 0:v -map 1:a -c:v copy -c:a copy -shortest -movflags +faststart "${{ steps.prod.outputs.name }}-avec-voix.mp4"
             ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name -of default=nw=1 "${{ steps.prod.outputs.name }}-avec-voix.mp4" | sed 's/^/avec-voix: /' >> controle.txt
           fi
