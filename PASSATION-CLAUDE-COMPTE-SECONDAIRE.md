@@ -4,7 +4,9 @@
 
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
 
-John demande au compte principal de **publier les vidéos faites, dans l'ordre ci-dessous**. Rien n'a été publié ni généré automatiquement pendant le relais.
+John demande au compte principal de **publier les vidéos faites, dans l'ordre ci-dessous**.
+
+**Règle de John (19/12)** : chaque IA tient cette section à jour à chaque production (ce qui est produit, ce qui est en cours, sur quelle branche), pour que l'autre IA soit toujours au courant. Rien n'a été publié ni généré automatiquement pendant le relais.
 
 ### Vidéos prêtes à publier (MP4 rendu)
 
