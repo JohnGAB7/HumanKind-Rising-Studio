@@ -1,5 +1,7 @@
 # État du projet — à lire en premier (mis à jour le 19/12/2026)
 
+> **19/12, 10 h 40** : l'autre IA reprend seule tout le travail jusqu'au 24/12/2026 à 14 h 15 (demande de John). Point complet en tête de la section 0 de `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`.
+
 > **19/12** : zone sûre TikTok, musique et bruitages ElevenLabs (plus de nappe synthétique), volume -14 LUFS et contrôle qualité automatique ajoutés au rendu (repris d'Actu-Basics, validé par John) ; partir de la 020 v2.1 pour toute nouvelle animation. Détail : `docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`.
 
 Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle est la référence pour John et pour toute IA qui reprend le travail. **Pour produire une vidéo : [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md).** Relais du 16/12 au samedi 19/12, 12 h : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md).
@@ -51,7 +53,8 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 023 | Namasté | Voix off v1 (PR #13) ; 2 semaines après la 022 |
 | 024 | Mortellement sérieux | Voix off v1 (PR #14) ; pas avant le 03/01 (proche de la 016) |
 | 025 | Cent pour cent logique | Voix off v1 (PR #15) |
-| 027 | Dedans, le feu (la joie intérieure ne dépend que de soi) | Voix off v1 (19/12, `claude/027-production`) ; voix en attente de l'accord de John ; pas la semaine de la 024 |
+| 026 | Le prix du destin (destin et effort) | Voix off v1 et images faites le 19/12 ; arrêt (crédits épuisés jusqu'au 24/12, 14 h 15) ; voix en attente de l'accord de John |
+| 027 | Dedans, le feu (la joie intérieure ne dépend que de soi) | Voix off v1 (19/12, `claude/027-production`) ; arrêt (crédits épuisés jusqu'au 24/12, 14 h 15) ; voix en attente de l'accord de John ; pas la semaine de la 024 |
 
 ## 2 bis. Branches et PR (19/12/2026)
 

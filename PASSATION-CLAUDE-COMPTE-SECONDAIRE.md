@@ -4,9 +4,31 @@
 
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
 
+### ⏸ Passation du 19/12/2026, 10 h 40 : l'autre IA reprend tout jusqu'au jeudi 24/12/2026, 14 h 15 (Bruxelles)
+
+Demande de John (19/12, 10 h 37) : les crédits Claude de ce compte sont épuisés ; **l'autre IA continue seule tout le travail jusqu'au 24/12 à 14 h 15**. Où en est chaque chose :
+
+| Sujet | Où | État | Suite à faire |
+|---|---|---|---|
+| 020 Jamais seul v2.2 | `master` (`export/020-jamais-seul-avec-voix.mp4`) | **validée par John**, musique + bruitages ElevenLabs, zone sûre | John la publie le dim. 20/12 à 8 h ; mettre à jour le catalogue quand il le signale |
+| 015 Ce que tu as, ce que tu es | `master` | publiée le 19/12 (page Facebook programmée) | catalogue |
+| 026 Le prix du destin (texte de John du 19/12) | branche `claude/026-production` | source, voix off v1, légende, visuels Pixabay cadrés | demander à John l'accord pour la voix, puis sons, animation, rendu |
+| 027 Dedans, le feu (texte de John du 19/12) | branche `claude/027-production` | source, voix off v1, légende, recherche d'images | images, accord de John pour la voix, sons, animation, rendu |
+| 021, 018, 017, 025, 024, 022, 023 | voir le tableau « Vidéos à produire » ci-dessous | texte seulement | suivre l'ordre de publication ci-dessous (021 le 24/12) |
+| Améliorations 4 à 6 (robot de publication Actu-Basics, SRT, effets) | `docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md` | **non validées par John** | ne rien faire sans son accord |
+
+**Méthode à suivre pour chaque vidéo (validée par John le 19/12)** : partir de la 020 v2.2 (`01-conscience-et-connaissance-de-soi/020-jamais-seul/animation/`) : textes dans la zone sûre TikTok (`SAFE`, `TX = 490`, `MAXW = 790`) ; musique Eleven Music + bruitages par scène dans `animation/sons-demande.json` (son push lance `sons.yml`, crédits ElevenLabs **autorisés par John pour les sons**) et placés dans `animation/son.json` ; contrôle qualité `node outils/controle-qualite.js <production>` avant de pousser. **La voix ElevenLabs reste soumise à l'accord de John.** Fusions : autorisées par John, titre avec « [skip ci] ». Détail : `GUIDE-AUTOMATISATION-VIDEO.md`.
+
 John demande au compte principal de **publier les vidéos faites, dans l'ordre ci-dessous**.
 
 **Règle de John (19/12)** : chaque IA tient cette section à jour à chaque production (ce qui est produit, ce qui est en cours, sur quelle branche), pour que l'autre IA soit toujours au courant. Rien n'a été publié ni généré automatiquement pendant le relais.
+
+### Production en cours : 026 « Le prix du destin » (19/12, fil « Créer la vidéo 026 sur le destin »)
+
+- Nouvel enseignement de John (le destin qu'on crée par l'effort), dossier `04-vivre-pleinement-et-se-transformer/026-le-prix-du-destin/`, branche `claude/026-production`.
+- **19/12, 10 h 45** : source, voix off v1 (88 mots, ≈40 s, version balisée dans `07-final-voiceover.md`), légende et images faits et fusionnés dans `master`. Images Pixabay choisies et cadrées dans `animation/visuels/` : `carte` (carte et boussole, « c'était écrit »), `brume` (allée dans la brouillard, « sans qu'on le voie »), `flamme` (allumette qui s'enflamme, « il se fabrique »), `montagne` (route sur la crête, liberté / justice / peuple), `aube` (dunes au lever du soleil, joie, appel et signature). Crédits : `animation/candidats/credits.json`.
+- **Travail arrêté le 19/12 à la demande de John : crédits épuisés jusqu'au 24/12/2026 à 14 h 15.** Rien ne doit être généré avant.
+- **Reste à faire (à partir du 24/12, 14 h 15)** : 1) accord de John pour la voix (demandé dans le fil, sans réponse) ; 2) déposer `animation/voix-off-elevenlabs.txt` (bloc balisé de `07-final-voiceover.md`) → voix + transcription ; 3) `animation/sons-demande.json` (musique Eleven Music ≈44 s + bruitages : papier/boussole, vent dans la brume, allumette qui craque, vent de crête, cloche finale) puis `son.json` calé sur `voix-off-mots.json` ; 4) `animation/animation.html` copié de la 020 v2.2 (accroche « "C'était écrit." Tu te l'es déjà dit… pour ne pas avoir à essayer ? » lisible à t = 0 ; rupture sur fond noir à « Mais le destin n'attend nulle part » : une étincelle qui trace un chemin de lumière) ; 5) `node outils/controle-qualite.js`, rendu, vérification ffprobe ; 6) ETAT, catalogue, tableau « Vidéos prêtes à publier », date dans l'ordre de publication (aucune contrainte d'espacement : les vidéos proches sur le destin datent du 15/01 et du 11/04). Branche `claude/026-production` (recréer depuis `master`).
 
 ### Production en cours : 027 « Dedans, le feu » (19/12, fil « Créer la vidéo 027 sur la joie intérieure »)
 
