@@ -23,6 +23,13 @@ John demande au compte principal de **publier les vidéos faites, dans l'ordre c
 
 **Règle de John (19/12)** : chaque IA tient cette section à jour à chaque production (ce qui est produit, ce qui est en cours, sur quelle branche), pour que l'autre IA soit toujours au courant. Rien n'a été publié ni généré automatiquement pendant le relais.
 
+### Production en cours : 026 « Le prix du destin » (19/12, fil « Créer la vidéo 026 sur le destin »)
+
+- Nouvel enseignement de John (le destin qu'on crée par l'effort), dossier `04-vivre-pleinement-et-se-transformer/026-le-prix-du-destin/`, branche `claude/026-production`.
+- **19/12, 10 h 45** : source, voix off v1 (88 mots, ≈40 s, version balisée dans `07-final-voiceover.md`), légende et images faits et fusionnés dans `master`. Images Pixabay choisies et cadrées dans `animation/visuels/` : `carte` (carte et boussole, « c'était écrit »), `brume` (allée dans la brouillard, « sans qu'on le voie »), `flamme` (allumette qui s'enflamme, « il se fabrique »), `montagne` (route sur la crête, liberté / justice / peuple), `aube` (dunes au lever du soleil, joie, appel et signature). Crédits : `animation/candidats/credits.json`.
+- **Travail arrêté le 19/12 à la demande de John : crédits épuisés jusqu'au 24/12/2026 à 14 h 15.** Rien ne doit être généré avant.
+- **Reste à faire (à partir du 24/12, 14 h 15)** : 1) accord de John pour la voix (demandé dans le fil, sans réponse) ; 2) déposer `animation/voix-off-elevenlabs.txt` (bloc balisé de `07-final-voiceover.md`) → voix + transcription ; 3) `animation/sons-demande.json` (musique Eleven Music ≈44 s + bruitages : papier/boussole, vent dans la brume, allumette qui craque, vent de crête, cloche finale) puis `son.json` calé sur `voix-off-mots.json` ; 4) `animation/animation.html` copié de la 020 v2.2 (accroche « "C'était écrit." Tu te l'es déjà dit… pour ne pas avoir à essayer ? » lisible à t = 0 ; rupture sur fond noir à « Mais le destin n'attend nulle part » : une étincelle qui trace un chemin de lumière) ; 5) `node outils/controle-qualite.js`, rendu, vérification ffprobe ; 6) ETAT, catalogue, tableau « Vidéos prêtes à publier », date dans l'ordre de publication (aucune contrainte d'espacement : les vidéos proches sur le destin datent du 15/01 et du 11/04). Branche `claude/026-production` (recréer depuis `master`).
+
 ### Production en cours (19/12, fil « Améliorer les vidéos grâce à Actu-Basics »)
 
 Claude a étudié le dépôt Actu-Basics et proposé six améliorations classées : [`docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`](./docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md). **John a validé les points 1 à 3 le 19/12, appliqués et fusionnés dans `master`** (branche `claude/project-thread-lq9qni`) :
