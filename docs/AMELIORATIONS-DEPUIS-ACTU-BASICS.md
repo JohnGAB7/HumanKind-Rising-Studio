@@ -12,3 +12,5 @@
 | 6 | **Effets plus vivants** | Moteur manga : décor tracé trait par trait (`decor_trace`), parallaxe à plusieurs plans (`profondeur`), bruitages | Images fixes avec zoom/dérive ; une seule scène de rupture animée | moyen à fort, à tester sur une vidéo | gratuit (bruitages ElevenLabs seulement avec l'accord de John) |
 
 Recommandation : 1, 2 et 3 ensemble dans le gabarit d'animation et `render-video.yml` (une PR), puis 4.
+
+**Suite (19/12/2026)** : John a validé 1 à 3 et la refonte de la 020. Faits : `outils/controle-qualite.js`, `outils/mixer-son.sh`, `render-video.yml`, 020 v2.1 rendue (contrôle OK, -14 LUFS). 4 à 6 restent à valider.
