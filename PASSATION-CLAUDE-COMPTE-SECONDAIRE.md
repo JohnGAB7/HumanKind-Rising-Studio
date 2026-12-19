@@ -8,6 +8,10 @@ John demande au compte principal de **publier les vidéos faites, dans l'ordre c
 
 **Règle de John (19/12)** : chaque IA tient cette section à jour à chaque production (ce qui est produit, ce qui est en cours, sur quelle branche), pour que l'autre IA soit toujours au courant. Rien n'a été publié ni généré automatiquement pendant le relais.
 
+### Production en cours (19/12, fil « Améliorer les vidéos grâce à Actu-Basics »)
+
+Claude a étudié le dépôt Actu-Basics et proposé six améliorations classées : [`docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`](./docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md) (zones sûres TikTok, son normalisé avec nappe, contrôle qualité, robot de publication, SRT, effets). **Rien n'est appliqué** avant la validation de John. Branche : `claude/project-thread-lq9qni`.
+
 ### Vidéos prêtes à publier (MP4 rendu)
 
 Il n'y en a que **deux**. Toutes les autres n'ont qu'un texte de voix off : aucune voix générée, aucune image, aucun rendu.
