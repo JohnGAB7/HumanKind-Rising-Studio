@@ -1,5 +1,7 @@
 # État du projet — à lire en premier (mis à jour le 19/12/2026)
 
+> **19/12, 10 h 40** : l'autre IA reprend seule tout le travail jusqu'au 24/12/2026 à 14 h 15 (demande de John). Point complet en tête de la section 0 de `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`.
+
 > **19/12** : zone sûre TikTok, musique et bruitages ElevenLabs (plus de nappe synthétique), volume -14 LUFS et contrôle qualité automatique ajoutés au rendu (repris d'Actu-Basics, validé par John) ; partir de la 020 v2.1 pour toute nouvelle animation. Détail : `docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`.
 
 Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle est la référence pour John et pour toute IA qui reprend le travail. **Pour produire une vidéo : [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md).** Relais du 16/12 au samedi 19/12, 12 h : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md).
