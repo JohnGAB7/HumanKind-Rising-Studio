@@ -1,0 +1,7 @@
+[
+  {"id": "tempete", "q": "stormy sea waves wind dark sky"},
+  {"id": "ciel", "q": "soft clouds blue sky calm light", "colors": "turquoise"},
+  {"id": "arbre", "q": "single tree meadow golden light"},
+  {"id": "soleil", "q": "sun rays through clouds calm sky"},
+  {"id": "lac", "q": "calm lake mirror reflection dawn", "colors": "turquoise"}
+]
