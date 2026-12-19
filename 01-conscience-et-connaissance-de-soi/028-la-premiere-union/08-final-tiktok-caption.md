@@ -8,4 +8,4 @@ Envoie-la à quelqu'un qui porte trop de soucis. 🤍
 
 🕊️ HumanKind Rising
 
-#anxiété #paixintérieure #présence #yoga #conscience #respiration #développementpersonnel
+#anxiété #paixintérieure #présence #yoga #conscience #méditation #développementpersonnel
