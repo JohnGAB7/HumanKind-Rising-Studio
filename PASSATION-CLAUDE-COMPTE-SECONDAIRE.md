@@ -10,7 +10,12 @@ John demande au compte principal de **publier les vidéos faites, dans l'ordre c
 
 ### Production en cours (19/12, fil « Améliorer les vidéos grâce à Actu-Basics »)
 
-Claude a étudié le dépôt Actu-Basics et proposé six améliorations classées : [`docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`](./docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md) (zones sûres TikTok, son normalisé avec nappe, contrôle qualité, robot de publication, SRT, effets). **Rien n'est appliqué** avant la validation de John. Branche : `claude/project-thread-lq9qni`.
+Claude a étudié le dépôt Actu-Basics et proposé six améliorations classées : [`docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`](./docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md). **John a validé les points 1 à 3 le 19/12, appliqués et fusionnés dans `master`** (branche `claude/project-thread-lq9qni`) :
+- **Zone sûre TikTok** : textes dans x 90–890, y 250–1440 (constantes `SAFE`, `TX`, `MAXW` dans l'animation de la 020, à copier) ;
+- **Son** : nappe douce sous la voix + volume normalisé à -14 LUFS au rendu (`outils/mixer-son.sh`, sans ElevenLabs ; `animation/son.json` pour régler) ;
+- **Contrôle qualité** : `outils/controle-qualite.js`, lancé par le rendu, bloque un texte hors zone sûre.
+- **020 Jamais seul refaite (v2.1, même voix, 34,4 s, -14 LUFS, contrôle OK)** : c'est le MP4 sur `master` à publier le 20/12.
+Points 4 à 6 (robot de publication, SRT, effets) : non validés, ne pas les faire sans John. Les vidéos à produire partent de la 020 v2.1.
 
 ### Diffusion TikTok par le robot Actu-Basics (19/12, 2 h 40, Claude fil « Diffusion », à la demande de John)
 
