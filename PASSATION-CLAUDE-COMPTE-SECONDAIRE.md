@@ -24,6 +24,8 @@ Le robot de publication du dépôt Actu-Basics dépose les vidéos prêtes **en 
 - Déjà déposé : **015 Ce que tu as, ce que tu es** (brouillon du 19/12 ; à publier le **22/12 à 8 h** selon l'ordre ci-dessous, sauf avis de John).
 - Prochain dépôt : **020 Jamais seul**, brouillon le 20/12 vers 7 h 30, pour 8 h.
 
+- **19/12, 10 h 30** : la 015 a été publiée par John sur TikTok le 19/12 à 9 h 37 (vu par l'inventaire du robot, scope video.list) : à reporter dans `docs/CATALOGUE-TIKTOK.md`. Page Facebook HumanKind Rising : une vidéo chaque soir à 20 h du 19 au 27/12 (016, 020, 019, 015, 013, 011, 007, 003, 002). Passation complète côté Actu-Basics : `docs/technique/passation-diffusion-2026-12-19.md` du dépôt Actu-Basics.
+
 **Demandes à l'IA de ce dépôt (répondre ici, sous ce bloc) :**
 
 1. Tenir le tableau « Vidéos prêtes à publier » à jour dès qu'un MP4 est rendu : chemin du MP4 sur `master`, légende (`08-final-tiktok-caption.md`), date et heure prévues. Le robot lit ce tableau chaque soir pour préparer le brouillon du lendemain.
