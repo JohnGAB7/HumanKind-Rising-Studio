@@ -1,0 +1,14 @@
+{
+  "musique": {"nom": "musique", "duree": 56, "texte": "Contemplative cinematic ambient piece that moves from tension to quiet resolve: low warm cello drone and sparse felt piano at the start, slightly dark and heavy, then gradually opening with soft airy strings and gentle rising piano motifs, hopeful and steady, a calm sense of direction and inner freedom, around 60 BPM, a soft swell near the middle, resolving warmly and peacefully at the end, spacious reverb, no drums, no vocals"},
+  "effets": [
+    {"nom": "orage", "duree": 7, "texte": "Distant rolling thunder under heavy grey clouds, low wind over an empty country road, ominous but not frightening, no rain hitting close"},
+    {"nom": "nuit", "duree": 6, "texte": "Quiet clear night under the stars in the mountains, very soft airy hum, faint distant crickets, vast and calm"},
+    {"nom": "riviere", "duree": 9, "texte": "Clear mountain river flowing gently over stones, soft babbling water, light breeze, peaceful daytime"},
+    {"nom": "liberation", "duree": 4, "texte": "Soft glassy shimmer as a ring of light breaks open and expands, warm rising chime and gentle whoosh, magical and delicate, cinematic"},
+    {"nom": "lumieres", "duree": 3, "texte": "Many tiny soft crystalline sparkles lighting up one after another, warm and delicate, gentle twinkling"},
+    {"nom": "sommet", "duree": 5, "texte": "High mountain summit above a sea of clouds at sunrise, steady soft wind, vast open air, serene"},
+    {"nom": "prairie", "duree": 7, "texte": "Peaceful sunny meadow in spring, soft breeze in the grass, a few gentle songbirds, calm and warm, no voices"},
+    {"nom": "foret", "duree": 15, "texte": "Calm forest at morning after rain, soft dripping leaves, light breeze, a few distant gentle birds, sunlight and peace"},
+    {"nom": "cloche", "duree": 5, "texte": "Single soft warm meditation singing bowl strike with a long, gentle shimmering decay"}
+  ]
+}

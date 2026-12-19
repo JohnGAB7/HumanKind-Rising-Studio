@@ -1,0 +1,4 @@
+Son « musique » créé par ElevenLabs (Eleven Music (/v1/music, instrumental)) le 2026-12-19, via sons.yml.
+Description : Contemplative cinematic ambient piece that moves from tension to quiet resolve: low warm cello drone and sparse felt piano at the start, slightly dark and heavy, then gradually opening with soft airy strings and gentle rising piano motifs, hopeful and steady, a calm sense of direction and inner freedom, around 60 BPM, a soft swell near the middle, resolving warmly and peacefully at the end, spacious reverb, no drums, no vocals
+Paramètres : {"music_length_ms": 56000, "force_instrumental": true}
+Licence : usage commercial couvert par la formule payante de John.

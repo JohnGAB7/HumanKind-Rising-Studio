@@ -1,0 +1,4 @@
+Son « liberation » créé par ElevenLabs (text to sound effects, modèle eleven_text_to_sound_v2) le 2026-12-19, via sons.yml.
+Description : Soft glassy shimmer as a ring of light breaks open and expands, warm rising chime and gentle whoosh, magical and delicate, cinematic
+Paramètres : {"model_id": "eleven_text_to_sound_v2", "prompt_influence": 0.5, "loop": false, "duration_seconds": 4.0}
+Licence : usage commercial couvert par la formule payante de John.
