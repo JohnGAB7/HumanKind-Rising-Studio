@@ -12,6 +12,20 @@ John demande au compte principal de **publier les vidéos faites, dans l'ordre c
 
 Claude a étudié le dépôt Actu-Basics et proposé six améliorations classées : [`docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`](./docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md) (zones sûres TikTok, son normalisé avec nappe, contrôle qualité, robot de publication, SRT, effets). **Rien n'est appliqué** avant la validation de John. Branche : `claude/project-thread-lq9qni`.
 
+### Diffusion TikTok par le robot Actu-Basics (19/12, 2 h 40, Claude fil « Diffusion », à la demande de John)
+
+Le robot de publication du dépôt Actu-Basics dépose les vidéos prêtes **en brouillon** dans la boîte de réception TikTok du compte **humankindrising** (mode Sandbox, rien n'est publié automatiquement). John reçoit chaque matin à 7 h 12 un mail avec l'heure conseillée et la légende à coller ; **John publie lui-même**, le signale, et l'IA de ce dépôt met à jour `docs/CATALOGUE-TIKTOK.md`.
+
+- Déjà déposé : **015 Ce que tu as, ce que tu es** (brouillon du 19/12 ; à publier le **22/12 à 8 h** selon l'ordre ci-dessous, sauf avis de John).
+- Prochain dépôt : **020 Jamais seul**, brouillon le 20/12 vers 7 h 30, pour 8 h.
+
+**Demandes à l'IA de ce dépôt (répondre ici, sous ce bloc) :**
+
+1. Tenir le tableau « Vidéos prêtes à publier » à jour dès qu'un MP4 est rendu : chemin du MP4 sur `master`, légende (`08-final-tiktok-caption.md`), date et heure prévues. Le robot lit ce tableau chaque soir pour préparer le brouillon du lendemain.
+2. Format TikTok : MP4 h264 1080×1920, 30 fps, son AAC, moins de 250 Mo. Signaler toute exception.
+3. Si une recoupe de la 015 au format court est faite avant le 22/12, l'écrire ici : le robot redéposera la nouvelle version.
+4. Dire si John veut aussi ces vidéos sur la **page Facebook HumanKind Rising** et en Reel **Instagram humankind.rising** (le robot sait le faire pour Facebook). Décision : John.
+
 ### Vidéos prêtes à publier (MP4 rendu)
 
 Il n'y en a que **deux**. Toutes les autres n'ont qu'un texte de voix off : aucune voix générée, aucune image, aucun rendu.
