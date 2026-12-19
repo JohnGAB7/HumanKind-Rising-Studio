@@ -8,5 +8,3 @@ Envoie-la à quelqu'un qui bâtit le sien. 🤍
 🕊️ HumanKind Rising
 
 #destin #effort #liberté #conscience #motivation #sagesse #développementpersonnel
-
-*Inspiré d'un enseignement de Sadhguru, relu dans la vision HumanKind Rising. Ce texte n'est pas une citation.*
