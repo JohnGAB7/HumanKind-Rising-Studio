@@ -12,7 +12,8 @@ John demande au compte principal de **publier les vidéos faites, dans l'ordre c
 
 - Nouvel enseignement de John (la situation extérieure demande les autres, la joie intérieure ne dépend que de soi), dossier `02-liberte-interieure-et-maitrise-de-soi/027-dedans-le-feu/`, branche `claude/027-production`. La 026 (le destin) est sur `claude/026-production`, autre fil.
 - **19/12, 10 h 50** : source, voix off v1 (82 mots, ≈35 s, angle « hiver dehors / feu dedans », distinct de la 024 et de la 016), légende et recherche d'images Pixabay écrites. **Voix ElevenLabs non générée : en attente de l'accord de John.**
-- Ensuite : voix → transcription → sons ElevenLabs (`sons-demande.json`) → animation sur le gabarit 020 v2.2 → contrôle qualité → rendu → fusion.
+- **PAUSE (John, 19/12, 10 h 37) : crédits épuisés, plus rien à faire tourner jusqu'au 24/12/2026 à 14 h 15.** La 027 reste **à faire** à la reprise. Le texte source complet de John (anglais) est dans `00-source-reference.md` du dossier, avec les idées et la vérification anti-doublon ; la voix off v1 et sa version balisée dans `07-final-voiceover.md`. Les candidates Pixabay arrivent peut-être dans `animation/candidats/` (recherche lancée avant la pause) : choisir les 5 visuels.
+- À la reprise : accord de John pour la voix → voix → transcription → sons ElevenLabs (`sons-demande.json`) → animation sur le gabarit 020 v2.2 → contrôle qualité → rendu → fusion.
 
 ### Production en cours (19/12, fil « Améliorer les vidéos grâce à Actu-Basics »)
 
