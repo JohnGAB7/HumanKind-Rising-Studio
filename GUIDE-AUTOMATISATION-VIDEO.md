@@ -1,6 +1,6 @@
 # Guide de production automatique — pour toute IA qui reprend HumanKind Rising
 
-**Mis à jour le 16/12/2026** (pauses par ponctuation, légendes sans mention, format court accrocheur). Ce guide suffit pour produire une vidéo de bout en bout, sans l'aide de Claude ni de ChatGPT. Il remplace les étapes « ChatGPT propose / Claude relit » des anciens documents (`EDITORIAL_WORKFLOW.md`, `docs/CLAUDE_HANDOFF_PROMPT.md`, `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`), qui restent pour l'historique.
+**Mis à jour le 19/12/2026** (zone sûre TikTok, nappe et volume normalisé, contrôle qualité automatique ; avant : pauses par ponctuation, légendes sans mention, format court accrocheur). Ce guide suffit pour produire une vidéo de bout en bout, sans l'aide de Claude ni de ChatGPT. Il remplace les étapes « ChatGPT propose / Claude relit » des anciens documents (`EDITORIAL_WORKFLOW.md`, `docs/CLAUDE_HANDOFF_PROMPT.md`, `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`), qui restent pour l'historique.
 
 À lire avant de commencer : `ETAT-DU-PROJET.md` (où on en est), `docs/CATALOGUE-TIKTOK.md` (anti-doublon), `BRAND_GUIDELINES.md`, `VIDEO_PRODUCTION_SPEC.md`, `COPYRIGHT_AND_ORIGINALITY.md`.
 
@@ -82,11 +82,13 @@ Partir d'`animation.html` d'une production récente (015 ou 016) et ne changer q
 - la scène de **rupture sur fond noir** (métaphore animée propre au sujet) ;
 - `lessons(t)` : chaque `words(texte, x, y, t, t0, t1, …)` avec `t0` = temps du premier mot dans `voix-off-mots.json` ;
 - `CTA` = trois temps rapprochés à partir du premier mot de la dernière phrase (ex. 020 v2 : `[28.3, 28.8, 29.3]`), `CTA_OUT` ≈ fin de voix + 0,4 à 0,9 s, `SIG` juste après ; fin totale ≈ 4 s après la voix.
-Textes en haut (y ≈ 430) et en bas (y ≈ 1480) pour laisser le centre à l'image ; jamais de fondu au noir au début.
+**Zone sûre TikTok / Reels / Shorts (19/12/2026, reprise de la charte Actu-Basics)** : tout texte dans x 90–890 et y 250–1440 (les 480 px du bas et les 190 px de droite sont couverts par la légende et les boutons). Partir de la 020 v2.1 : constantes `SAFE`, `TX = 490` (centre des textes), `MAXW = 790` (une ligne trop large est réduite automatiquement) ; textes en haut (y ≈ 430) et en bas (y ≈ 1220 et 1330, jamais plus bas) ; appel (pictos) à y ≈ 1150, signature colombe 1110 / nom 1250 / devise 1320. Jamais de fondu au noir au début.
 Aperçu local de quelques images : `node render.js --preview 0.5,10,25 --frames-dir /tmp/apercu` (dans `animation/`).
 Si la voix est régénérée après coup, inutile de tout recaler : ajouter une table `TMAP` (temps nouvelle voix → ancienne) et `oldTime()` comme dans la 015 et la 016.
 
 ### 2.7 Rendu et vérification
+Avant de pousser, lancer le contrôle qualité : `node outils/controle-qualite.js <dossier de la production>`. Il **bloque** le rendu si un texte sort de la zone sûre et avertit si la voix sort de 30–45 s, si aucun texte n'est lisible à t = 0, si la légende cite Sadhguru ou Pixabay ou n'a pas 6 à 8 hashtags. Le workflow le relance et ajoute son rapport à `controle-technique.txt`.
+Son (19/12/2026, repris d'Actu-Basics) : le rendu ajoute une nappe très douce qui s'efface quand la voix parle et normalise le volume à -14 LUFS (`outils/mixer-son.sh`, sans ElevenLabs). Pour s'en passer ou la régler : `animation/son.json` avec `{"nappe": false}` ou `{"nappe_db": -22}` (défaut -24).
 Pousser `animation.html` (et `visuels/`) : `render-video.yml` rend le MP4 et le pousse dans `export/`. Une seule production par push (le workflow prend la première modifiée). Puis :
 ```bash
 ffprobe -v error -show_entries stream=codec_name,width,height:format=duration -of compact export/*-avec-voix.mp4   # h264 1080x1920 + aac

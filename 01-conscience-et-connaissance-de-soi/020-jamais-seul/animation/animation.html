@@ -16,6 +16,7 @@
 <script>
 // HumanKind Rising — 020 « Jamais seul »
 // Animation déterministe : renderFrame(t) dessine l'image à l'instant t (secondes).
+// v2.1 du 19/12/2026 : textes, appel et signature remontés dans la zone sûre TikTok (même voix).
 // v2 du 15/12/2026 (test d'ouverture accrocheuse validé par John) : voix ElevenLabs (Louis, Eleven v3, 30,3 s).
 // Repères (voix-off-mots.json) : vide 0,28 · seul 1,70 · connais 3,22 · Écoute 4,78 · cœur 5,96 · souffle 7,34 ·
 // rien décidé 9,78 · Quelque chose 11,60 · arbre 15,56 · manque 17,64 · présent 20,74 · jamais été seul 24,24 ·
@@ -26,6 +27,9 @@
 // Rupture sur fond noir (11,2–16,9 s) : un point de lumière qui bat comme un cœur, d'où pousse un arbre de lumière,
 // puis le même battement dans d'innombrables points.
 const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 34.4;
+// Zone sûre TikTok / Reels / Shorts (charte Actu-Basics, 19/12/2026) : textes dans x 90–890, y 250–1440.
+// TX = centre des textes (décalé à gauche, loin des boutons TikTok) ; MAXW = largeur maximale d'une ligne.
+const SAFE = { x0: 90, x1: 890, y0: 250, y1: 1440 }, TX = 490, MAXW = 790;
 const C = {
   deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0],
   turq: [64, 200, 196], turqSoft: [120, 220, 214],
@@ -72,15 +76,19 @@ function text(str, x, y, { font = "Cormorant", size = 88, style = "normal", weig
 }
 // Texte qui apparaît mot par mot (t0 = début du premier mot dans la voix)
 function words(str, x, y, t, t0, t1, opts = {}) {
+  x = TX;   // toujours centré dans la zone sûre
   const parts = str.split(" ");
-  const size = opts.size || 88;
-  ctx.save();
-  ctx.font = `${opts.style || "normal"} 400 ${size}px "${opts.font || "Cormorant"}"`;
-  ctx.letterSpacing = (opts.spacing || 0) + "px";
-  const widths = parts.map(p => ctx.measureText(p).width);
-  const sp = ctx.measureText(" ").width;
-  ctx.restore();
-  const total = widths.reduce((a, b) => a + b, 0) + sp * (parts.length - 1);
+  let size = opts.size || 88;
+  const measure = () => {
+    ctx.save();
+    ctx.font = `${opts.style || "normal"} 400 ${size}px "${opts.font || "Cormorant"}"`;
+    ctx.letterSpacing = (opts.spacing || 0) + "px";
+    const w = parts.map(p => ctx.measureText(p).width), s = ctx.measureText(" ").width;
+    ctx.restore();
+    return [w, s, w.reduce((a, b) => a + b, 0) + s * (parts.length - 1)];
+  };
+  let [widths, sp, total] = measure();
+  if (total > MAXW) { size = Math.floor(size * MAXW / total); [widths, sp, total] = measure(); opts = { ...opts, size }; }
   let xx = x - total / 2;
   const out = 1 - ss(t1 - 0.6, t1, t);
   const step = opts.step ?? 0.16;
@@ -210,7 +218,7 @@ function ctaIcons(t, y) {
     const t0 = CTA[i];
     const al = ss(t0, t0 + 0.7, t) * (1 - ss(CTA_OUT[0], CTA_OUT[1], t));
     if (al <= 0) return;
-    const x = CX + (i - 1) * 270, yy = y + (1 - al) * 16;
+    const x = TX + (i - 1) * 260, yy = y + (1 - al) * 16;
     ctx.save(); ctx.translate(x, yy); ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round";
     ctx.shadowColor = rgba(C.gold, al); ctx.shadowBlur = 16; ctx.strokeStyle = rgba(C.white, al);
     ctx.beginPath();
@@ -229,12 +237,12 @@ const SIG = 30.9;
 function signature(t) {
   const da = ss(SIG, SIG + 1.2, t);
   if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
-    const s = 128 * lerp(0.9, 1, easeIO(da)), y = 1330 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
+    const s = 128 * lerp(0.9, 1, easeIO(da)), y = 1110 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
     ctx.save(); ctx.globalAlpha = da; ctx.shadowColor = rgba(C.gold, 0.55 * da); ctx.shadowBlur = 30;
-    ctx.drawImage(DOVE, CX - s / 2, y - s / 2, s, s); ctx.restore();
+    ctx.drawImage(DOVE, TX - s / 2, y - s / 2, s, s); ctx.restore();
   }
-  text("HUMANKIND RISING", CX, 1450, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(SIG + 0.4, SIG + 1.3, t), rise: 14, glow: 20 });
-  text("POUR LA BEAUTÉ DE LA VIE", CX, 1515, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(SIG + 0.8, SIG + 1.7, t), rise: 10 });
+  text("HUMANKIND RISING", TX, 1250, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(SIG + 0.4, SIG + 1.3, t), rise: 14, glow: 20 });
+  text("POUR LA BEAUTÉ DE LA VIE", TX, 1320, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(SIG + 0.8, SIG + 1.7, t), rise: 10 });
 }
 
 
@@ -242,12 +250,17 @@ function signature(t) {
 // ---------- textes à l'écran (une idée par texte, calés sur la voix) ----------
 // Accroche : toute la question est lisible dès t = 0 (miniature, défilement), chaque mot s'allume quand il est dit.
 function hookLine(parts, y, t, opts) {
-  const size = opts.size;
-  ctx.save();
-  ctx.font = `${opts.style || "normal"} 400 ${size}px "Cormorant"`;
-  const widths = parts.map(p => ctx.measureText(p[0]).width), sp = ctx.measureText(" ").width;
-  ctx.restore();
-  let xx = CX - (widths.reduce((a, b) => a + b, 0) + sp * (parts.length - 1)) / 2;
+  let size = opts.size;
+  const measure = () => {
+    ctx.save();
+    ctx.font = `${opts.style || "normal"} 400 ${size}px "Cormorant"`;
+    const w = parts.map(p => ctx.measureText(p[0]).width), s = ctx.measureText(" ").width;
+    ctx.restore();
+    return [w, s, w.reduce((a, b) => a + b, 0) + s * (parts.length - 1)];
+  };
+  let [widths, sp, total] = measure();
+  if (total > MAXW) { size = Math.floor(size * MAXW / total); [widths, sp, total] = measure(); opts = { ...opts, size }; }
+  let xx = TX - total / 2;
   const out = 1 - ss(4.3, 4.85, t);
   parts.forEach(([w, t0], i) => {
     const on = ss(t0 - 0.05, t0 + 0.25, t);
@@ -272,15 +285,15 @@ function hook(t) {
 function lessons(t) {
   hook(t);
   words("Écoute.", CX, 430, t, 4.78, 9.1, { size: 96, style: "italic", step: 0.2 });
-  words("Ton cœur bat.", CX, 1400, t, 5.84, 10.9, { size: 88, style: "italic", color: C.gold, step: 0.16 });
-  words("Ton souffle va et vient.", CX, 1510, t, 7.24, 10.9, { size: 80, style: "italic", step: 0.22 });
+  words("Ton cœur bat.", CX, 1220, t, 5.84, 10.9, { size: 88, style: "italic", color: C.gold, step: 0.16 });
+  words("Ton souffle va et vient.", CX, 1330, t, 7.24, 10.9, { size: 80, style: "italic", step: 0.22 });
   words("Et tu n'as rien décidé.", CX, 430, t, 9.36, 11.2, { size: 80, style: "italic", step: 0.12 });
   words("Quelque chose fait vivre ce corps.", CX, 330, t, 11.6, 14.1, { size: 70, style: "italic", step: 0.2 });
   words("La même chose fait pousser l'arbre.", CX, 330, t, 14.28, 16.8, { size: 70, style: "italic", step: 0.16 });
   words("Ce qui te manque", CX, 430, t, 17.12, 23.3, { size: 84, style: "italic", step: 0.18 });
   words("n'est pas quelqu'un d'autre.", CX, 540, t, 17.94, 23.3, { size: 72, style: "italic", step: 0.18 });
-  words("C'est d'être présent", CX, 1400, t, 20.14, 23.3, { size: 80, style: "italic", color: C.gold, step: 0.2 });
-  words("à ce qui vit en toi.", CX, 1510, t, 21.26, 23.3, { size: 80, style: "italic", color: C.gold, step: 0.18 });
+  words("C'est d'être présent", CX, 1220, t, 20.14, 23.3, { size: 80, style: "italic", color: C.gold, step: 0.2 });
+  words("à ce qui vit en toi.", CX, 1330, t, 21.26, 23.3, { size: 80, style: "italic", color: C.gold, step: 0.18 });
   words("Tu n'as jamais été seul.", CX, 430, t, 23.86, 27.8, { size: 88, style: "italic", step: 0.18 });
   words("Pas un seul instant.", CX, 560, t, 26.06, 27.8, { size: 80, style: "italic", color: C.gold, step: 0.16 });
   words("Envoie-la à quelqu'un", CX, 430, t, 28.3, 31.0, { size: 80, style: "italic", step: 0.18 });
@@ -304,10 +317,10 @@ function renderFrame(t) {
   drawDust(t, 0.6 * (1 - env(t, RUP[0], RUP[1], 0.5, 0.9)), 0.6);
   lessons(t);
   // bandeau sombre en bas pour lire l'appel et la signature
-  const band = ctx.createLinearGradient(0, 1150, 0, H), bk = ss(27.8, 28.6, t);
+  const band = ctx.createLinearGradient(0, 900, 0, H), bk = ss(27.8, 28.6, t);
   band.addColorStop(0, "rgba(4,10,22,0)"); band.addColorStop(0.35, rgba(C.night, 0.6 * bk)); band.addColorStop(1, rgba(C.night, 0.75 * bk));
-  ctx.fillStyle = band; ctx.fillRect(0, 1150, W, H - 1150);
-  ctaIcons(t, 1380);
+  ctx.fillStyle = band; ctx.fillRect(0, 900, W, H - 900);
+  ctaIcons(t, 1150);
   signature(t);
   const vg = ctx.createRadialGradient(CX, CY, 500, CX, CY, 1250);
   vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.45)");
