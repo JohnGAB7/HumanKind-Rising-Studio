@@ -6,7 +6,7 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 
 **Mise à jour** : à chaque publication, John indique la date (ou la vidéo publiée) et Claude met à jour le tableau ci-dessous et la liste complète, dans le même fil. Un nouveau relevé complet du site ne se fait que sur demande de John.
 
-**Dernière mise à jour : 15/12/2026.** Un thème déjà publié peut être refait dans le nouveau format animé, mais seulement avec un angle, une accroche, des images et une conclusion nouveaux, et pas dans les semaines qui suivent sa première publication.
+**Dernière mise à jour : 19/12/2026.** Un thème déjà publié peut être refait dans le nouveau format animé, mais seulement avec un angle, une accroche, des images et une conclusion nouveaux, et pas dans les semaines qui suivent sa première publication.
 
 ## Correspondance avec les dossiers du dépôt
 
@@ -26,12 +26,12 @@ Relevé du 03/12/2026 (220 vidéos, du 29/12/2025 au 02/12/2026, sur 346 au tota
 | 012 Ce qui n'est pas mécanique (IA et conscience) | vidéo faite le 05/12, **mise de côté par John** (« ne me parle pas trop ») | animé |
 | 013 L'eau vive (stagnation) | publiée entre le 05/12 et le 06/12/2026 | animé |
 | 014 Le frein intérieur (friction, comparaison) | **mis de côté par John le 06/12** (voix off v1 seulement) ; très proche du 31/08 | |
-| 015 Ce que tu as, ce que tu es (format court) | vidéo produite le 12/12 (62 s, voix Eleven v3), à publier | |
+| 015 Ce que tu as, ce que tu es (format court) | 19/12/2026 à 9 h 37 (62 s) | animé, voix ElevenLabs v3 |
 | 016 Détendu et pleinement vivant (l'aise, le verre, la méditation ; format court) | 13/12/2026 (58 s) | animé, voix ElevenLabs v3 |
 | 017 Qui répond à ta place ? (réagir ou répondre ; format court) | voix off v2 accrocheuse écrite le 16/12 (branche `claude/017-production`), voix non générée ; proche du 13/01, du 02/07 et du 14/06 ; pas avant le 25/12 environ (espacement avec la 007) | |
 | 018 Deviens-le vraiment (attentes, excellence, engagement ; format court) | voix off v2 prête, à raccourcir au format accrocheur ; proche de la 003 (02/12), pas avant le 23/12 | |
 | 019 À pleine foulée (peur de souffrir ; format court) | 14/12/2026 (53 s) | animé, voix ElevenLabs v3 |
-| 020 Jamais seul (solitude, la vie en soi ; format court) | v2 produite le 15/12 (34 s, test d'ouverture accrocheuse), à publier, pas avant le 20/12 (proche de la 005) | animé |
+| 020 Jamais seul (solitude, la vie en soi ; format court) | v2.2 validée par John le 19/12 (34 s, accroche, musique et bruitages), à publier le 20/12 à 8 h | animé |
 | 021 Un seul but (mukti ; les événements comme marchepieds) | voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 | |
 
 Backlog Notion « À valider », déjà publié selon toute probabilité : « Observer son esprit » (17/11), « Le corps et l'esprit : des instruments » (14/11, « tremplin, pas une prison »), « Adapter le passé en sagesse » (12/11), « La vie ne cesse jamais de s'ouvrir » / « Nature Of Life » (03/11). Non retrouvés : « Dépasser les divisions du mental », « Tu n'es pas ce que tu accumules ».

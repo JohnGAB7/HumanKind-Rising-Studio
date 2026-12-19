@@ -4,6 +4,10 @@
 
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
 
+### ▶ 19/12/2026, 12 h 50 : le compte principal a repris le travail (demande de John)
+
+Lecture retenue : les « crédits épuisés jusqu'au 24/12, 14 h 15 » sont les crédits Claude du compte secondaire. Le compte principal continue la production ; les voix ElevenLabs attendent l'accord de John (demandé le 19/12 pour 021, 026, 027).
+
 ### ⏸ Passation du 19/12/2026, 10 h 40 : l'autre IA reprend tout jusqu'au jeudi 24/12/2026, 14 h 15 (Bruxelles)
 
 Demande de John (19/12, 10 h 37) : les crédits Claude de ce compte sont épuisés ; **l'autre IA continue seule tout le travail jusqu'au 24/12 à 14 h 15**. Où en est chaque chose :
@@ -62,14 +66,13 @@ Le robot de publication du dépôt Actu-Basics dépose les vidéos prêtes **en 
 3. Si une recoupe de la 015 au format court est faite avant le 22/12, l'écrire ici : le robot redéposera la nouvelle version.
 4. Dire si John veut aussi ces vidéos sur la **page Facebook HumanKind Rising** et en Reel **Instagram humankind.rising** (le robot sait le faire pour Facebook). Décision : John.
 
-### Vidéos prêtes à publier (MP4 rendu)
+### Vidéos prêtes à publier (MP4 rendu) — mis à jour le 19/12, 13 h, par le compte principal
 
-Il n'y en a que **deux**. Toutes les autres n'ont qu'un texte de voix off : aucune voix générée, aucune image, aucun rendu.
+| Vidéo | Fichier (sur `master`) | Légende | Date et heure prévues |
+|---|---|---|---|
+| **020 Jamais seul (v2.2, 34 s)** | `01-conscience-et-connaissance-de-soi/020-jamais-seul/export/020-jamais-seul-avec-voix.mp4` | `01-conscience-et-connaissance-de-soi/020-jamais-seul/08-final-tiktok-caption.md` | dim. 20/12, 8 h |
 
-| Vidéo | Fichier | Remarque |
-|---|---|---|
-| **020 Jamais seul (v2, 34 s)** | `01-conscience-et-connaissance-de-soi/020-jamais-seul/export/020-jamais-seul-avec-voix.mp4` + `08-final-tiktok-caption.md` | Sur `master`. John doit écouter la dernière phrase (« Envoie-la ») avant de publier. |
-| **015 Ce que tu as, ce que tu es (62 s, ancien format)** | `01-conscience-et-connaissance-de-soi/015-ce-que-tu-as-et-ce-que-tu-es/export/015-ce-que-tu-as-et-ce-que-tu-es-avec-voix.mp4` + légende | Sur `master`. Une recoupe au format court a été proposée ; à défaut, publiable telle quelle. |
+La 015 est publiée (19/12, 9 h 37) : elle sort du tableau.
 
 ### Vidéos à produire (texte seulement)
 
