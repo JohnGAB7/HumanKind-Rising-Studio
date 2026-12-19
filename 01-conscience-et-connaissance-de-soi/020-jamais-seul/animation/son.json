@@ -1,0 +1,13 @@
+{
+  "musique": {"fichier": "sons/musique.mp3", "db": -17, "fondu_fin": 3},
+  "effets": [
+    {"fichier": "sons/vent-parc.mp3", "debut": 0.0,   "duree": 5.0, "db": -22, "fondu": 1.0},
+    {"fichier": "sons/foret.mp3",     "debut": 4.6,   "duree": 6.6, "db": -24, "fondu": 1.0, "fondu_debut": 0.8},
+    {"fichier": "sons/coeur.mp3",     "debut": 5.85,  "duree": 4.8, "db": -15, "fondu": 1.0},
+    {"fichier": "sons/souffle.mp3",   "debut": 7.25,  "duree": 3.6, "db": -20, "fondu": 0.8},
+    {"fichier": "sons/lumiere.mp3",   "debut": 14.2,  "duree": 3.0, "db": -18, "fondu": 1.0},
+    {"fichier": "sons/nuit.mp3",      "debut": 16.5,  "duree": 7.0, "db": -26, "fondu": 1.2, "fondu_debut": 0.8},
+    {"fichier": "sons/lac.mp3",       "debut": 23.2,  "duree": 11.2, "db": -25, "fondu": 2.0, "fondu_debut": 1.0},
+    {"fichier": "sons/cloche.mp3",    "debut": 30.9,  "duree": 3.5, "db": -16, "fondu": 1.5}
+  ]
+}

@@ -1,6 +1,6 @@
 # Guide de production automatique — pour toute IA qui reprend HumanKind Rising
 
-**Mis à jour le 19/12/2026** (zone sûre TikTok, nappe et volume normalisé, contrôle qualité automatique ; avant : pauses par ponctuation, légendes sans mention, format court accrocheur). Ce guide suffit pour produire une vidéo de bout en bout, sans l'aide de Claude ni de ChatGPT. Il remplace les étapes « ChatGPT propose / Claude relit » des anciens documents (`EDITORIAL_WORKFLOW.md`, `docs/CLAUDE_HANDOFF_PROMPT.md`, `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`), qui restent pour l'historique.
+**Mis à jour le 19/12/2026** (zone sûre TikTok, musique et bruitages ElevenLabs, volume normalisé, contrôle qualité automatique ; avant : pauses par ponctuation, légendes sans mention, format court accrocheur). Ce guide suffit pour produire une vidéo de bout en bout, sans l'aide de Claude ni de ChatGPT. Il remplace les étapes « ChatGPT propose / Claude relit » des anciens documents (`EDITORIAL_WORKFLOW.md`, `docs/CLAUDE_HANDOFF_PROMPT.md`, `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`), qui restent pour l'historique.
 
 À lire avant de commencer : `ETAT-DU-PROJET.md` (où on en est), `docs/CATALOGUE-TIKTOK.md` (anti-doublon), `BRAND_GUIDELINES.md`, `VIDEO_PRODUCTION_SPEC.md`, `COPYRIGHT_AND_ORIGINALITY.md`.
 
@@ -88,7 +88,7 @@ Si la voix est régénérée après coup, inutile de tout recaler : ajouter une 
 
 ### 2.7 Rendu et vérification
 Avant de pousser, lancer le contrôle qualité : `node outils/controle-qualite.js <dossier de la production>`. Il **bloque** le rendu si un texte sort de la zone sûre et avertit si la voix sort de 30–45 s, si aucun texte n'est lisible à t = 0, si la légende cite Sadhguru ou Pixabay ou n'a pas 6 à 8 hashtags. Le workflow le relance et ajoute son rapport à `controle-technique.txt`.
-Son (19/12/2026, repris d'Actu-Basics) : le rendu ajoute une nappe très douce qui s'efface quand la voix parle et normalise le volume à -14 LUFS (`outils/mixer-son.sh`, sans ElevenLabs). Pour s'en passer ou la régler : `animation/son.json` avec `{"nappe": false}` ou `{"nappe_db": -22}` (défaut -24).
+Son (19/12/2026, demande de John : utiliser ses crédits ElevenLabs pour des rendus impeccables, **plus de nappe synthétique**) : écrire `animation/sons-demande.json` (une musique instrumentale Eleven Music + des bruitages par scène, descriptions en anglais, voir la 020) ; son push lance `sons.yml`, qui crée `animation/sons/*.mp3` (avec provenance) puis relance le rendu. `animation/son.json` place chaque son (début, durée, volume en dB) ; la musique baisse seule quand la voix parle ; le tout est normalisé à -14 LUFS (`outils/mixer-son.py`). Un son déjà créé n'est jamais refait (supprimer le fichier pour le refaire). La voix n'est jamais régénérée par ce flux.
 Pousser `animation.html` (et `visuels/`) : `render-video.yml` rend le MP4 et le pousse dans `export/`. Une seule production par push (le workflow prend la première modifiée). Puis :
 ```bash
 ffprobe -v error -show_entries stream=codec_name,width,height:format=duration -of compact export/*-avec-voix.mp4   # h264 1080x1920 + aac
