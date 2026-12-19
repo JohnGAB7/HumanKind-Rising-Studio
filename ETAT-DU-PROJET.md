@@ -54,6 +54,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 024 | Mortellement sérieux | Voix off v1 (PR #14) ; pas avant le 03/01 (proche de la 016) |
 | 025 | Cent pour cent logique | Voix off v1 (PR #15) |
 | 026 | Le prix du destin (destin et effort) | Voix off v1 et images faites le 19/12 ; arrêt (crédits épuisés jusqu'au 24/12, 14 h 15) ; voix en attente de l'accord de John |
+| 027 | Dedans, le feu (la joie intérieure ne dépend que de soi) | Voix off v1 (19/12, `claude/027-production`) ; arrêt (crédits épuisés jusqu'au 24/12, 14 h 15) ; voix en attente de l'accord de John ; pas la semaine de la 024 |
 
 ## 2 bis. Branches et PR (19/12/2026)
 
@@ -69,7 +70,7 @@ Avant de créer un dossier ou un numéro, vérifier ce tableau, le tableau de bo
 | `claude/025-production` | [#15](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/15) | 025 source + voix off v1 | ouverte |
 | 12 autres branches `claude/...` | #1 à #8, #10 | anciennes productions | **déjà fusionnées dans `master`**, rien à reprendre (suppression proposée à John) |
 
-Numéro suivant libre : **027** (026 « Le prix du destin » en production, branche `claude/026-production`).
+Numéro suivant libre : **028** (026 « Le prix du destin » sur `claude/026-production`, 027 « Dedans, le feu » sur `claude/027-production`, 19/12).
 
 ## 3. Chaîne de production (une vidéo)
 
