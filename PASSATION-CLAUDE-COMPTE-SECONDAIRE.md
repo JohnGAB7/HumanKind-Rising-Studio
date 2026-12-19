@@ -8,6 +8,12 @@ John demande au compte principal de **publier les vidéos faites, dans l'ordre c
 
 **Règle de John (19/12)** : chaque IA tient cette section à jour à chaque production (ce qui est produit, ce qui est en cours, sur quelle branche), pour que l'autre IA soit toujours au courant. Rien n'a été publié ni généré automatiquement pendant le relais.
 
+### Production en cours : 026 « Le prix du destin » (19/12, fil « Créer la vidéo 026 sur le destin »)
+
+- Nouvel enseignement de John (le destin qu'on crée par l'effort), dossier `04-vivre-pleinement-et-se-transformer/026-le-prix-du-destin/`, branche `claude/026-production`.
+- **19/12, 10 h 45** : source, voix off v1 (88 mots, ≈40 s), légende et recherche d'images Pixabay écrites. **Voix ElevenLabs non générée : en attente de l'accord de John.** Ne pas déposer `animation/voix-off-elevenlabs.txt` sans lui.
+- Ensuite : voix → transcription → sons ElevenLabs (`sons-demande.json`) → animation sur le gabarit 020 v2.2 → contrôle qualité → rendu → fusion.
+
 ### Production en cours (19/12, fil « Améliorer les vidéos grâce à Actu-Basics »)
 
 Claude a étudié le dépôt Actu-Basics et proposé six améliorations classées : [`docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`](./docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md). **John a validé les points 1 à 3 le 19/12, appliqués et fusionnés dans `master`** (branche `claude/project-thread-lq9qni`) :

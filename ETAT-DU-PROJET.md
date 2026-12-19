@@ -51,6 +51,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 023 | Namasté | Voix off v1 (PR #13) ; 2 semaines après la 022 |
 | 024 | Mortellement sérieux | Voix off v1 (PR #14) ; pas avant le 03/01 (proche de la 016) |
 | 025 | Cent pour cent logique | Voix off v1 (PR #15) |
+| 026 | Le prix du destin (destin et effort) | Voix off v1 écrite le 19/12 (branche `claude/026-production`) ; voix en attente de l'accord de John |
 
 ## 2 bis. Branches et PR (19/12/2026)
 
@@ -66,7 +67,7 @@ Avant de créer un dossier ou un numéro, vérifier ce tableau, le tableau de bo
 | `claude/025-production` | [#15](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/15) | 025 source + voix off v1 | ouverte |
 | 12 autres branches `claude/...` | #1 à #8, #10 | anciennes productions | **déjà fusionnées dans `master`**, rien à reprendre (suppression proposée à John) |
 
-Numéro suivant libre : **026**.
+Numéro suivant libre : **027** (026 « Le prix du destin » en production, branche `claude/026-production`).
 
 ## 3. Chaîne de production (une vidéo)
 
