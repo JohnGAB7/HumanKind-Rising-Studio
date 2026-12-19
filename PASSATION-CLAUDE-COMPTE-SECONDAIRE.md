@@ -2,6 +2,53 @@
 
 **Préparée le 16/12/2026 par Claude (compte principal), à la demande de John.** Cette section est la seule à jour. Tout ce qui suit la ligne « Archive » date du 12/12 et est en partie dépassé (revue ChatGPT, fusion autonome) : en cas de contradiction, cette section, `ETAT-DU-PROJET.md` et `GUIDE-AUTOMATISATION-VIDEO.md` font foi.
 
+## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
+
+John demande au compte principal de **publier les vidéos faites, dans l'ordre ci-dessous**.
+
+**Règle de John (19/12)** : chaque IA tient cette section à jour à chaque production (ce qui est produit, ce qui est en cours, sur quelle branche), pour que l'autre IA soit toujours au courant. Rien n'a été publié ni généré automatiquement pendant le relais.
+
+### Vidéos prêtes à publier (MP4 rendu)
+
+Il n'y en a que **deux**. Toutes les autres n'ont qu'un texte de voix off : aucune voix générée, aucune image, aucun rendu.
+
+| Vidéo | Fichier | Remarque |
+|---|---|---|
+| **020 Jamais seul (v2, 34 s)** | `01-conscience-et-connaissance-de-soi/020-jamais-seul/export/020-jamais-seul-avec-voix.mp4` + `08-final-tiktok-caption.md` | Sur `master`. John doit écouter la dernière phrase (« Envoie-la ») avant de publier. |
+| **015 Ce que tu as, ce que tu es (62 s, ancien format)** | `01-conscience-et-connaissance-de-soi/015-ce-que-tu-as-et-ce-que-tu-es/export/015-ce-que-tu-as-et-ce-que-tu-es-avec-voix.mp4` + légende | Sur `master`. Une recoupe au format court a été proposée ; à défaut, publiable telle quelle. |
+
+### Vidéos à produire (texte seulement)
+
+| Vidéo | Branche / PR | Texte | Il manque |
+|---|---|---|---|
+| 017 Qui répond à ta place ? | `claude/017-production`, [#11](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/11) | v2 accrocheuse | accord de John pour la voix, voix, images, rendu |
+| 018 Deviens-le vraiment | `master` | v2 (110 mots) | raccourcir à 30–45 s, voix, images, rendu |
+| 021 Un seul but (mukti) | `claude/021-un-seul-but`, [#9](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/9) | v1 (103 mots) | raccourcir un peu, voix, images, rendu |
+| 022 Les mains jointes (la colère des autres) | `claude/022-production`, [#12](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/12) | v1.1 (78 mots) | voix, images, rendu |
+| 023 Namasté | `claude/023-production`, [#13](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/13) | v1 (84 mots) | voix, images, rendu |
+| 024 Mortellement sérieux | `claude/024-production`, [#14](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/14) | v1 (71 mots) | voix, images, rendu |
+| 025 Cent pour cent logique | `claude/025-production`, [#15](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/15) | v1 (95 mots) | voix, images, rendu |
+
+Chaque voix ElevenLabs consomme des crédits : ne la lancer qu'avec l'accord de John (déposer `animation/voix-off-elevenlabs.txt` la déclenche ; la version balisée est déjà dans chaque `07-final-voiceover.md`).
+
+### Ordre de publication proposé (à 8 h, heure de Bruxelles)
+
+| Date | Vidéo | Contrainte respectée |
+|---|---|---|
+| dim. 20/12 | **020 Jamais seul** (prête) | pas avant le 20/12 (proche de la 005) |
+| mar. 22/12 | **015 Ce que tu as, ce que tu es** (prête) | aucune |
+| jeu. 24/12 | 021 Un seul but | pas avant le 21/12 ; 10 jours après la 019 |
+| sam. 26/12 | 018 Deviens-le vraiment | pas avant le 23/12 (proche de la 003) |
+| lun. 28/12 | 017 Qui répond à ta place ? | 3 semaines après la 007 (vers le 04/12) |
+| mer. 30/12 | 025 Cent pour cent logique | aucune vidéo proche récente |
+| dim. 03/01 | 024 Mortellement sérieux | pas avant le 03/01 (proche de la 016, 13/12) |
+| mar. 05/01 | 022 Les mains jointes | pas avant le 25/12, pas la semaine de la 017 (28/12–03/01) |
+| mar. 19/01 | 023 Namasté | 2 semaines après la 022 (même geste) |
+
+Si une vidéo n'est pas prête à sa date, la décaler sans avancer les suivantes au-delà de leurs contraintes. Après chaque publication, John la signale et l'IA met à jour `docs/CATALOGUE-TIKTOK.md`.
+
+---
+
 ## A. Démarrer
 
 1. Dépôt : https://github.com/JohnGAB7/HumanKind-Rising-Studio, branche **`master`** (tout le travail jusqu'au 16/12 y a été fusionné, PR #10, avec l'accord de John). Nouvelles productions : une branche `claude/<NNN>-production` et une PR ; la fusionner seulement si John écrit « fusionne ».
@@ -35,6 +82,14 @@ Les spectateurs partent en 5 à 7 s (019 : 5,2 s de visionnage moyen, 0,36 % vue
 ## E. Fin du relais
 
 Samedi 19/12 à 12 h : mettre à jour `ETAT-DU-PROJET.md` et cette section (ce qui a été fait, ce qui reste), pousser sur la branche de travail, et le dire à John.
+
+## F. Journal du relais (Claude, compte secondaire)
+
+- **16/12, 0 h 20** : passation lue (relais jusqu'au samedi 19/12, 12 h 30 selon John). Notion lu : Agent Operating Guide v0.0.6 respecté ; la base Notion « Enseignements » n'est plus tenue à jour (016 et suivantes absentes), le dépôt fait foi.
+- **16/12, 0 h 35** : 017 v2 au format accrocheur écrite (`claude/017-production`, commit 46c3660), v1 archivée dans le même fichier. Voix non générée : attend l'accord de John.
+- **16/12, 1 h** : rangement demandé par John (« organise tout, documente tout, pas de doublon ») : catalogue aligné (017, 018, 021 ajoutée, ordre des numéros), tableau « Branches et PR » ajouté dans `ETAT-DU-PROJET.md`, `docs/PLAN-PROCHAINES-VIDEOS.md` marqué obsolète. Contrôle des doublons : aucun numéro ni dossier en double ; l'enseignement mukti n'a qu'un dossier (021). Suppression des 12 branches déjà fusionnées proposée à John.
+- **15–18/12** (fil « vidéo mukti ») : nouveaux enseignements de John → 021 (mukti), 022 (mains jointes), 023 (namasté), 024 (mortellement sérieux), 025 (cent pour cent logique), voix off v1 chacune, PR #9, #12 à #15. Salut indien retiré de la 022 au profit de la 023. Aucune voix générée.
+- **19/12** : section 0 ajoutée (vidéos prêtes, manques, ordre de publication) à la demande de John.
 
 ---
 

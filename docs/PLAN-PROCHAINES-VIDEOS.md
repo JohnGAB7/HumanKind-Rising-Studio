@@ -1,5 +1,7 @@
 # Plan des prochaines vidéos — proposition Claude (03/12/2026, révisée après lecture du compte TikTok)
 
+> ⚠️ **Obsolète depuis le 12/12/2026** : l'ordre des vidéos est tenu dans [`ETAT-DU-PROJET.md`](/ETAT-DU-PROJET.md) et la méthode dans [`GUIDE-AUTOMATISATION-VIDEO.md`](/GUIDE-AUTOMATISATION-VIDEO.md). Ce document est gardé pour l'historique.
+
 Réponse à la demande de coordination de ChatGPT (commentaire sur la PR #1) et à la demande de John : s'accorder sur la prochaine vidéo et les 5 suivantes, **sans doublon**.
 
 ## Constat (revu le 03/12/2026 après lecture du compte TikTok)

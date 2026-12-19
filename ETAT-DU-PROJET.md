@@ -1,4 +1,4 @@
-# État du projet — à lire en premier (mis à jour le 16/12/2026, 0 h 30)
+# État du projet — à lire en premier (mis à jour le 19/12/2026)
 
 Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle est la référence pour John et pour toute IA qui reprend le travail. **Pour produire une vidéo : [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md).** Relais du 16/12 au samedi 19/12, 12 h : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md).
 
@@ -6,13 +6,19 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 
 ## 1. Prochaines actions
 
-| Ordre | Vidéo | Ce qui est attendu |
+**Seules la 020 et la 015 sont rendues et publiables.** Les autres n'ont qu'un texte de voix off. Ordre de publication daté et liste de ce qui manque : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md), section 0.
+
+| Date (8 h) | Vidéo | État |
 |---|---|---|
-| 1 | **020 Jamais seul (v2, 34 s)** | Test du format court accrocheur. John écoute (vérifier « Envoie-la » dans la dernière phrase), puis publie **au plus tôt le 20/12, à 8 h**. Ensuite, comparer ses statistiques TikTok Studio à celles de la 019. |
-| 2 | **017 Qui répond à ta place ?** | Prochaine à produire, **dans le format court accrocheur** (guide, sections 2.3 et 2.6). À espacer d'au moins 3 semaines de la 007 (publiée vers le 04/12). |
-| 3 | 018 Deviens-le vraiment | Voix off v2 prête, à raccourcir au format accrocheur ; publication pas avant le 23/12. |
-| — | 015 Ce que tu as, ce que tu es | Produite (62 s, ancien format). Proposer à John de la recouper au format accrocheur avant publication. |
-| — | Nouvelles sources | John les envoie ; l'IA suit `GUIDE-AUTOMATISATION-VIDEO.md`. |
+| 20/12 | 020 Jamais seul | prête (John écoute « Envoie-la ») |
+| 22/12 | 015 Ce que tu as, ce que tu es | prête (62 s, ancien format) |
+| 24/12 | 021 Un seul but | à produire |
+| 26/12 | 018 Deviens-le vraiment | à raccourcir puis produire |
+| 28/12 | 017 Qui répond à ta place ? | à produire (voix en attente de l'accord de John) |
+| 30/12 | 025 Cent pour cent logique | à produire |
+| 03/01 | 024 Mortellement sérieux | à produire |
+| 05/01 | 022 Les mains jointes | à produire |
+| 19/01 | 023 Namasté | à produire |
 
 ## 2. Tableau de bord des vidéos
 
@@ -34,11 +40,31 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 014 | Le frein intérieur | **Mise de côté par John** (voix off v1 seulement) |
 | 015 | Ce que tu as, ce que tu es | Vidéo produite le 12/12 (62 s, voix Eleven v3, images Pixabay) — à publier par John |
 | 016 | Détendu et pleinement vivant | Publiée le 13/12 (58 s) — 299 vues au 15/12 |
-| 017 | Qui répond à ta place ? | Voix off v1 — **prochaine à produire** (format accrocheur) ; à espacer de la 007 |
+| 017 | Qui répond à ta place ? | **Voix off v2 accrocheuse écrite le 16/12** (branche `claude/017-production`) ; attend l'accord de John pour la voix ; pas avant le 25/12 environ (espacement avec la 007) |
 | 018 | Deviens-le vraiment | Voix off v2 prête ; pas avant le 23/12 |
 | 019 | À pleine foulée (peur de souffrir) | Publiée le 14/12 (53 s) — 254 vues, visionnage moyen 5,2 s, 0,36 % en entier |
-| 021 | Un seul but (mukti) | Source + voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 |
 | 020 | Jamais seul | **v2 produite le 15/12 (34 s, test d'accroche)** — à valider et publier par John, pas avant le 20/12 ; v1 de 62 s conservée (commit 96408bf) |
+| 021 | Un seul but (mukti) | Source + voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 |
+| 022 | Les mains jointes (la colère des autres) | Voix off v1.1 (PR #12) ; pas avant le 25/12, ni la semaine de la 017 |
+| 023 | Namasté | Voix off v1 (PR #13) ; 2 semaines après la 022 |
+| 024 | Mortellement sérieux | Voix off v1 (PR #14) ; pas avant le 03/01 (proche de la 016) |
+| 025 | Cent pour cent logique | Voix off v1 (PR #15) |
+
+## 2 bis. Branches et PR (19/12/2026)
+
+Avant de créer un dossier ou un numéro, vérifier ce tableau, le tableau de bord ci-dessus et le catalogue : **un enseignement = un seul numéro, un seul dossier, une seule branche**.
+
+| Branche | PR | Contenu | État |
+|---|---|---|---|
+| `claude/017-production` | [#11](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/11) | 017 v2 (voix off accrocheuse) + rangement du 16/12 | en cours, voix en attente de l'accord de John |
+| `claude/021-un-seul-but` | [#9](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/9) | 021 source + voix off v1 (103 mots) | ouverte, à raccourcir au format accrocheur avant la voix |
+| `claude/022-production` | [#12](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/12) | 022 source + voix off v1.1 | ouverte |
+| `claude/023-production` | [#13](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/13) | 023 source + voix off v1 | ouverte |
+| `claude/024-production` | [#14](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/14) | 024 source + voix off v1 | ouverte |
+| `claude/025-production` | [#15](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/15) | 025 source + voix off v1 | ouverte |
+| 12 autres branches `claude/...` | #1 à #8, #10 | anciennes productions | **déjà fusionnées dans `master`**, rien à reprendre (suppression proposée à John) |
+
+Numéro suivant libre : **026**.
 
 ## 3. Chaîne de production (une vidéo)
 
