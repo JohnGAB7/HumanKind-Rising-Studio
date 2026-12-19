@@ -8,6 +8,12 @@ John demande au compte principal de **publier les vidéos faites, dans l'ordre c
 
 **Règle de John (19/12)** : chaque IA tient cette section à jour à chaque production (ce qui est produit, ce qui est en cours, sur quelle branche), pour que l'autre IA soit toujours au courant. Rien n'a été publié ni généré automatiquement pendant le relais.
 
+### Production en cours : 027 « Dedans, le feu » (19/12, fil « Créer la vidéo 027 sur la joie intérieure »)
+
+- Nouvel enseignement de John (la situation extérieure demande les autres, la joie intérieure ne dépend que de soi), dossier `02-liberte-interieure-et-maitrise-de-soi/027-dedans-le-feu/`, branche `claude/027-production`. La 026 (le destin) est sur `claude/026-production`, autre fil.
+- **19/12, 10 h 50** : source, voix off v1 (82 mots, ≈35 s, angle « hiver dehors / feu dedans », distinct de la 024 et de la 016), légende et recherche d'images Pixabay écrites. **Voix ElevenLabs non générée : en attente de l'accord de John.**
+- Ensuite : voix → transcription → sons ElevenLabs (`sons-demande.json`) → animation sur le gabarit 020 v2.2 → contrôle qualité → rendu → fusion.
+
 ### Production en cours (19/12, fil « Améliorer les vidéos grâce à Actu-Basics »)
 
 Claude a étudié le dépôt Actu-Basics et proposé six améliorations classées : [`docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`](./docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md). **John a validé les points 1 à 3 le 19/12, appliqués et fusionnés dans `master`** (branche `claude/project-thread-lq9qni`) :
