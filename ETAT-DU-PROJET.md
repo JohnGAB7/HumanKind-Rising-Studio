@@ -51,7 +51,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 023 | Namasté | Voix off v1 (PR #13) ; 2 semaines après la 022 |
 | 024 | Mortellement sérieux | Voix off v1 (PR #14) ; pas avant le 03/01 (proche de la 016) |
 | 025 | Cent pour cent logique | Voix off v1 (PR #15) |
-| 026 | Le prix du destin (destin et effort) | Voix off v1 écrite le 19/12 (branche `claude/026-production`) ; voix en attente de l'accord de John |
+| 026 | Le prix du destin (destin et effort) | Voix off v1 et images faites le 19/12 ; arrêt (crédits épuisés jusqu'au 24/12, 14 h 15) ; voix en attente de l'accord de John |
 
 ## 2 bis. Branches et PR (19/12/2026)
 
