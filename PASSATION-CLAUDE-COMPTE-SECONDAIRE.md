@@ -39,7 +39,7 @@ Chaque voix ElevenLabs consomme des crédits : ne la lancer qu'avec l'accord de 
 | sam. 26/12 | 018 Deviens-le vraiment | pas avant le 23/12 (proche de la 003) |
 | lun. 28/12 | 017 Qui répond à ta place ? | 3 semaines après la 007 (vers le 04/12) |
 | mer. 30/12 | 025 Cent pour cent logique | aucune vidéo proche récente |
-| sam. 03/01 | 024 Mortellement sérieux | pas avant le 03/01 (proche de la 016, 13/12) |
+| dim. 03/01 | 024 Mortellement sérieux | pas avant le 03/01 (proche de la 016, 13/12) |
 | mar. 05/01 | 022 Les mains jointes | pas avant le 25/12, pas la semaine de la 017 (28/12–03/01) |
 | mar. 19/01 | 023 Namasté | 2 semaines après la 022 (même geste) |
 
