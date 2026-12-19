@@ -1,8 +1,4 @@
 [
-  {"id": "orage", "q": "dark storm clouds plain light rays"},
-  {"id": "etoile", "q": "starry night sky polar star mountains"},
-  {"id": "gue", "q": "stepping stones river clear water"},
-  {"id": "sommet", "q": "mountain peak above sea of clouds sunrise"},
-  {"id": "piquenique", "q": "picnic blanket basket meadow path"},
-  {"id": "lumiere", "q": "path golden light after rain", "colors": "turquoise"}
+  {"id": "orage", "q": "storm clouds over field sunbeam breaking through"},
+  {"id": "lumiere", "q": "forest path golden sunlight morning mist"}
 ]
