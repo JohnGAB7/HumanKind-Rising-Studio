@@ -1,0 +1,7 @@
+[
+  {"id": "feuilles", "q": "brown fallen leaves frost ground winter"},
+  {"id": "fenetre", "q": "frosted window ice pattern winter"},
+  {"id": "cheminee", "q": "fireplace wood fire logs cozy"},
+  {"id": "braise", "q": "glowing embers dark fire"},
+  {"id": "aube", "q": "winter sunrise snow field calm", "colors": "turquoise"}
+]

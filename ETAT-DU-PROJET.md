@@ -1,15 +1,28 @@
-# État du projet — à lire en premier (mis à jour le 12/12/2026)
+# État du projet — à lire en premier (mis à jour le 19/12/2026)
 
-Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle est la référence pour John, Claude et ChatGPT.
+> **19/12, 10 h 40** : l'autre IA reprend seule tout le travail jusqu'au 24/12/2026 à 14 h 15 (demande de John). Point complet en tête de la section 0 de `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`.
 
-## 1. Ce que ChatGPT doit relire maintenant
+> **19/12** : zone sûre TikTok, musique et bruitages ElevenLabs (plus de nappe synthétique), volume -14 LUFS et contrôle qualité automatique ajoutés au rendu (repris d'Actu-Basics, validé par John) ; partir de la 020 v2.1 pour toute nouvelle animation. Détail : `docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`.
 
-| Ordre | Vidéo | Fichier à relire | Ce qui est attendu |
-|---|---|---|---|
-| 1 | **016 Détendu et pleinement vivant** | [`05-nature-de-la-vie-et-experience-de-lexistence/016-detendu-et-pleinement-vivant/07-final-voiceover.md`](./05-nature-de-la-vie-et-experience-de-lexistence/016-detendu-et-pleinement-vivant/07-final-voiceover.md) | Revue faite le 12/12 ; voix off définitive livrée, **attend la validation de John** |
-| 2 | 015 Ce que tu as, ce que tu es | [`01-conscience-et-connaissance-de-soi/015-ce-que-tu-as-et-ce-que-tu-es/07-final-voiceover.md`](./01-conscience-et-connaissance-de-soi/015-ce-que-tu-as-et-ce-que-tu-es/07-final-voiceover.md) | Revue de la voix off v1 |
-| 3 | 017 Qui répond à ta place ? | [`02-liberte-interieure-et-maitrise-de-soi/017-reagir-ou-repondre/07-final-voiceover.md`](./02-liberte-interieure-et-maitrise-de-soi/017-reagir-ou-repondre/07-final-voiceover.md) | Revue de la voix off v1 |
-| — | 018 Deviens-le vraiment | [`04-vivre-pleinement-et-se-transformer/018-deviens-ce-que-tu-veux/07-final-voiceover.md`](./04-vivre-pleinement-et-se-transformer/018-deviens-ce-que-tu-veux/07-final-voiceover.md) | v2 déjà revue à partir de l'analyse ChatGPT du 12/12 ; prête. Publication pas avant le 23/12 |
+Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle est la référence pour John et pour toute IA qui reprend le travail. **Pour produire une vidéo : [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md).** Relais du 16/12 au samedi 19/12, 12 h : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md).
+
+> **Branche de référence : `master`** (tout le travail jusqu'au 16/12 y est fusionné, PR #10). Chaque nouvelle production se fait sur une branche `claude/<NNN>-production` avec une PR, fusionnée seulement quand John écrit « fusionne ». Astuce : fusionner avec « [skip ci] » dans le titre pour ne pas relancer la voix ElevenLabs sur `master`.
+
+## 1. Prochaines actions
+
+**Seules la 020 et la 015 sont rendues et publiables.** Les autres n'ont qu'un texte de voix off. Ordre de publication daté et liste de ce qui manque : [`PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`](./PASSATION-CLAUDE-COMPTE-SECONDAIRE.md), section 0.
+
+| Date (8 h) | Vidéo | État |
+|---|---|---|
+| 20/12 | 020 Jamais seul | v2.2 du 19/12 (zone sûre TikTok, musique et bruitages ElevenLabs, -14 LUFS), validée par John le 19/12 |
+| 22/12 | 015 Ce que tu as, ce que tu es | prête (62 s, ancien format) |
+| 24/12 | 021 Un seul but | à produire |
+| 26/12 | 018 Deviens-le vraiment | à raccourcir puis produire |
+| 28/12 | 017 Qui répond à ta place ? | à produire (voix en attente de l'accord de John) |
+| 30/12 | 025 Cent pour cent logique | à produire |
+| 03/01 | 024 Mortellement sérieux | à produire |
+| 05/01 | 022 Les mains jointes | à produire |
+| 19/01 | 023 Namasté | à produire |
 
 ## 2. Tableau de bord des vidéos
 
@@ -29,19 +42,39 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 012 | Ce qui n'est pas mécanique (IA) | Vidéo faite, **mise de côté par John** |
 | 013 | L'eau vive (stagnation) | Publiée entre le 05 et le 06/12 |
 | 014 | Le frein intérieur | **Mise de côté par John** (voix off v1 seulement) |
-| 015 | Ce que tu as, ce que tu es | **Vidéo produite le 12/12 (57 s), entièrement automatique**, à publier par John |
-| 016 | Détendu et pleinement vivant | **Vidéo produite le 12/12 (52,5 s, voix ElevenLabs)**, à publier par John |
-| 017 | Qui répond à ta place ? | Voix off v1, attend la revue ChatGPT ; à espacer de la 007 |
+| 015 | Ce que tu as, ce que tu es | Vidéo produite le 12/12 (62 s, voix Eleven v3, images Pixabay) — à publier par John |
+| 016 | Détendu et pleinement vivant | Publiée le 13/12 (58 s) — 299 vues au 15/12 |
+| 017 | Qui répond à ta place ? | **Voix off v2 accrocheuse écrite le 16/12** (branche `claude/017-production`) ; attend l'accord de John pour la voix ; pas avant le 25/12 environ (espacement avec la 007) |
 | 018 | Deviens-le vraiment | Voix off v2 prête ; pas avant le 23/12 |
+| 019 | À pleine foulée (peur de souffrir) | Publiée le 14/12 (53 s) — 254 vues, visionnage moyen 5,2 s, 0,36 % en entier |
+| 020 | Jamais seul | **v2 produite le 15/12 (34 s, test d'accroche)** — à valider et publier par John, pas avant le 20/12 ; v1 de 62 s conservée (commit 96408bf) |
+| 021 | Un seul but (mukti) | Source + voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 |
+| 022 | Les mains jointes (la colère des autres) | Voix off v1.1 (PR #12) ; pas avant le 25/12, ni la semaine de la 017 |
+| 023 | Namasté | Voix off v1 (PR #13) ; 2 semaines après la 022 |
+| 024 | Mortellement sérieux | Voix off v1 (PR #14) ; pas avant le 03/01 (proche de la 016) |
+| 025 | Cent pour cent logique | Voix off v1 (PR #15) |
+| 026 | Le prix du destin (destin et effort) | Voix off v1 et images faites le 19/12 ; arrêt (crédits épuisés jusqu'au 24/12, 14 h 15) ; voix en attente de l'accord de John |
+| 027 | Dedans, le feu (la joie intérieure ne dépend que de soi) | Voix off v1 (19/12, `claude/027-production`) ; arrêt (crédits épuisés jusqu'au 24/12, 14 h 15) ; voix en attente de l'accord de John ; pas la semaine de la 024 |
+
+## 2 bis. Branches et PR (19/12/2026)
+
+Avant de créer un dossier ou un numéro, vérifier ce tableau, le tableau de bord ci-dessus et le catalogue : **un enseignement = un seul numéro, un seul dossier, une seule branche**.
+
+| Branche | PR | Contenu | État |
+|---|---|---|---|
+| `claude/017-production` | [#11](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/11) | 017 v2 (voix off accrocheuse) + rangement du 16/12 | en cours, voix en attente de l'accord de John |
+| `claude/021-un-seul-but` | [#9](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/9) | 021 source + voix off v1 (103 mots) | ouverte, à raccourcir au format accrocheur avant la voix |
+| `claude/022-production` | [#12](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/12) | 022 source + voix off v1.1 | ouverte |
+| `claude/023-production` | [#13](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/13) | 023 source + voix off v1 | ouverte |
+| `claude/024-production` | [#14](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/14) | 024 source + voix off v1 | ouverte |
+| `claude/025-production` | [#15](https://github.com/JohnGAB7/HumanKind-Rising-Studio/pull/15) | 025 source + voix off v1 | ouverte |
+| 12 autres branches `claude/...` | #1 à #8, #10 | anciennes productions | **déjà fusionnées dans `master`**, rien à reprendre (suppression proposée à John) |
+
+Numéro suivant libre : **028** (026 « Le prix du destin » sur `claude/026-production`, 027 « Dedans, le feu » sur `claude/027-production`, 19/12).
 
 ## 3. Chaîne de production (une vidéo)
 
-1. John fournit la source → Claude écrit l'analyse et la voix off v1 (`07-final-voiceover.md`).
-2. ChatGPT relit → Claude intègre et donne à John le **texte définitif** (simple + balisé ElevenLabs) et les prompts d'images.
-3. Voix : générée automatiquement par GitHub (`generate-voice.yml`, ElevenLabs) dès que le texte balisé est déposé dans `animation/voix-off-elevenlabs.txt` ; sinon John envoie le MP3.
-4. Images : John les génère avec ChatGPT et les envoie (941×1672, Claude les met en 1080×1920).
-5. Transcription mot à mot (`transcribe-voice.yml`) → Claude cale l'animation → rendu (`render-video.yml`) → `export/<prod>-avec-voix.mp4`.
-6. John publie lui-même (aucune publication automatique) et le signale ; Claude met à jour [`docs/CATALOGUE-TIKTOK.md`](./docs/CATALOGUE-TIKTOK.md).
+Entièrement automatique depuis le 12/12/2026 : source de John → voix off écrite et relue par l'IA (plus de revue ChatGPT) → voix ElevenLabs (Louis, Eleven v3, pauses par ponctuation) → transcription mot à mot → images Pixabay → animation → rendu sur GitHub Actions → John écoute et publie. Détail complet : [`GUIDE-AUTOMATISATION-VIDEO.md`](./GUIDE-AUTOMATISATION-VIDEO.md).
 
 ## 4. Où trouver quoi
 
@@ -49,7 +82,8 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 - Catalogue des vidéos publiées et thèmes déjà traités : [`docs/CATALOGUE-TIKTOK.md`](./docs/CATALOGUE-TIKTOK.md).
 - Quand et comment publier : [`docs/GUIDE-PUBLICATION.md`](./docs/GUIDE-PUBLICATION.md).
 - Règles de production : [`VIDEO_PRODUCTION_SPEC.md`](./VIDEO_PRODUCTION_SPEC.md).
-- Branche principale : `master`. Tout le travail validé y est fusionné ; une branche `claude/...` ouverte contient le travail en cours.
+- Branche principale : `master`. **Ne fusionner qu'avec le « fusionne » de John**, avec « [skip ci] » dans le titre de fusion.
+- Légendes : sans mention de Sadhguru ni de Pixabay (John, 14/12).
 
 ## 5. Images automatiques : ce qui a été vérifié
 

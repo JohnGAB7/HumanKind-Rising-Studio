@@ -1,5 +1,7 @@
 # Prompt de travail pour Claude — HumanKind Rising
 
+> ⚠️ **Obsolète depuis le 12/12/2026** pour la méthode : la revue ChatGPT est supprimée, la voix est générée par ElevenLabs (Eleven v3) et les images viennent de Pixabay. Suivre [`GUIDE-AUTOMATISATION-VIDEO.md`](/GUIDE-AUTOMATISATION-VIDEO.md). Ce document est gardé pour l'historique.
+
 Lis d'abord README.md, EDITORIAL_INDEX.md, docs/PRODUCTION_TEMPLATE.md, BRAND_GUIDELINES.md, EDITORIAL_WORKFLOW.md, VIDEO_PRODUCTION_SPEC.md et COPYRIGHT_AND_ORIGINALITY.md.
 
 Pour chaque production :

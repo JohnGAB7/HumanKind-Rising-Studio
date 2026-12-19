@@ -1,0 +1,55 @@
+# Musique et bruitages ElevenLabs d'une production (19/12/2026, demandé par John : utiliser ses crédits pour
+# des rendus impeccables). Se lance au push de animation/sons-demande.json ou à la main. Consomme des crédits
+# ElevenLabs : un son déjà présent dans animation/sons/ n'est jamais recréé. La voix n'est jamais touchée ici.
+name: Sons ElevenLabs (musique et bruitages)
+
+on:
+  workflow_dispatch:
+    inputs:
+      production:
+        description: "Production (ex. 020-jamais-seul)"
+        required: true
+  push:
+    paths:
+      - "*/*/animation/sons-demande.json"
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  sons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Choisir la production
+        id: prod
+        run: |
+          P="${{ github.event.inputs.production }}"
+          if [ -z "$P" ]; then
+            P=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null | grep -oP '^[^/]+/\K[^/]+(?=/animation/sons-demande\.json)' | head -1)
+          fi
+          DIR=$(find . -mindepth 2 -maxdepth 2 -type d -name "$P" -not -path "./.git/*" | head -1 | sed 's|^\./||')
+          [ -z "$DIR" ] && { echo "Production $P introuvable"; exit 1; }
+          echo "name=$P" >> "$GITHUB_OUTPUT"
+          echo "dir=$DIR" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Créer les sons
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python outils/elevenlabs-sons.py "${{ steps.prod.outputs.dir }}"
+      - name: Pousser les sons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "${{ steps.prod.outputs.dir }}/animation/sons"
+          git commit -m "Sons ElevenLabs ${{ steps.prod.outputs.name }} [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i * 5)); done
+      - name: Relancer le rendu avec les sons
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run render-video.yml --ref ${{ github.ref_name }} -f production=${{ steps.prod.outputs.name }}

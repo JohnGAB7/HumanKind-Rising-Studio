@@ -1,0 +1,4 @@
+Son « musique » créé par ElevenLabs (Eleven Music (/v1/music, instrumental)) le 2026-12-19, via sons.yml.
+Description : Intimate, contemplative cinematic ambient piece: soft felt piano playing sparse, tender notes over a warm, airy string pad, slow tempo around 60 BPM, gentle and hopeful, a quiet sense of loneliness slowly turning into warmth and presence, a subtle swell around the middle, resolving softly and peacefully at the end, spacious reverb, no drums, no vocals
+Paramètres : {"music_length_ms": 36000, "force_instrumental": true}
+Licence : usage commercial couvert par la formule payante de John.

@@ -1,0 +1,7 @@
+[
+  {"id": "pas", "q": "stepping stones river mist"},
+  {"id": "orage", "q": "storm clouds dark sky light"},
+  {"id": "labyrinthe", "q": "hedge maze aerial"},
+  {"id": "route", "q": "open road mountains sunrise"},
+  {"id": "mer", "q": "calm sea sunrise horizon", "colors": "turquoise"}
+]

@@ -1,0 +1,22 @@
+codec_name=h264
+codec_type=video
+width=1080
+height=1920
+pix_fmt=yuv420p
+r_frame_rate=30/1
+duration=34.400000
+Aucune piste audio : OK
+Son : 9 piste(s) sous la voix ; volume intégré : -14.2 LUFS
+avec-voix: codec_name=h264
+avec-voix: codec_type=video
+avec-voix: codec_name=aac
+avec-voix: codec_type=audio
+avec-voix: duration=34.400000
+
+CONTRÔLE QUALITÉ — 020-jamais-seul
+
+INFO        Accroche lisible dès t = 0 : Ce vide, quand seul… tu le connais ?
+INFO        Durée de l'animation : 34,40 s
+INFO        Durée de la voix : 30,24 s
+
+RÉSULTAT : OK (0 avertissement(s))
