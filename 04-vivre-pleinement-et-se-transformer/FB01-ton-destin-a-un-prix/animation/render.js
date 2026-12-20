@@ -59,7 +59,7 @@ const server = http.createServer((req, res) => {
   await browser.close(); server.close();
 
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", String(FPS), "-i", path.join(FRAMES, "%05d.jpg"),
-    "-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "17", "-pix_fmt", "yuv420p",
+    "-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "20", "-vf", "scale=in_range=full:out_range=tv,format=yuv420p",
     "-an", "-movflags", "+faststart", OUT], { stdio: "inherit" });
   console.log("MP4 :", OUT);
 })().catch(e => { console.error(e); process.exit(1); });
