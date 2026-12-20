@@ -1,6 +1,6 @@
 # Source / référence reçue
 
-> **Mise de côté par John le 20/12/2026** (trop proche des 022 et 023 sur les mains jointes). Texte et images conservés sur cette branche ; ne pas produire sans sa demande.
+> **Production demandée par John le 20/12/2026 à 8 h 07** (il était revenu sur la mise de côté). Publication conseillée début février (2 semaines après la 023).
 
 - Auteur/intervenant : Sadhguru (enseignement public)
 - Reçue de John le 20/12/2026 à 0 h 05 (texte anglais collé dans la conversation)
