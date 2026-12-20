@@ -95,6 +95,7 @@ Le robot de publication du dépôt Actu-Basics dépose les vidéos prêtes **en 
 | **021 Un seul but (54,7 s)** — à valider par John | `04-vivre-pleinement-et-se-transformer/021-un-seul-but/export/021-un-seul-but-avec-voix.mp4` | `…/021-un-seul-but/08-final-tiktok-caption.md` | jeu. 24/12, 8 h |
 | **026 Le prix du destin (43,6 s)** — à valider par John | `04-vivre-pleinement-et-se-transformer/026-le-prix-du-destin/export/026-le-prix-du-destin-avec-voix.mp4` | `…/026-le-prix-du-destin/08-final-tiktok-caption.md` | à placer par John (proposé : sam. 26/12, 8 h, avant la 018) |
 | **027 Dedans, le feu (42,9 s)** — à valider par John | `02-liberte-interieure-et-maitrise-de-soi/027-dedans-le-feu/export/027-dedans-le-feu-avec-voix.mp4` | `…/027-dedans-le-feu/08-final-tiktok-caption.md` | à placer par John (thème d'hiver : proposé lun. 28/12, 8 h) |
+| **028 La première union (46,7 s)** — PR #29, à valider par John | `01-conscience-et-connaissance-de-soi/028-la-premiere-union/export/028-la-premiere-union-avec-voix.mp4` | `…/028-la-premiere-union/08-final-tiktok-caption.md` | à placer par John (règle du 20/12 : deux par jour) |
 
 La 015 est publiée (19/12, 9 h 37) : elle sort du tableau. Les dates des 026 et 027 décaleraient la 018 et la 017 de quelques jours : décision de John.
 
