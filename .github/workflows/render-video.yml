@@ -105,7 +105,7 @@ jobs:
           fi
           { cat controle.txt; echo; cat "$RUNNER_TEMP/qc.txt"; } > "$D/controle-technique.txt"
           # GitHub refuse les fichiers de plus de 100 Mo (formats longs) : ils restent dans l'artefact du run.
-          for f in "$D"/*.mp4; do [ $(stat -c %s "$f") -gt 95000000 ] && { echo "$f > 95 Mo : gardé dans l'artefact seulement" | tee -a "$D/controle-technique.txt"; rm "$f"; }; done
+          for f in "$D"/*.mp4; do [ $(stat -c %s "$f") -gt 95000000 ] && { echo "$f > 95 Mo : gardé dans l'artefact seulement" | tee -a "$D/controle-technique.txt"; rm "$f"; } || true; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$D"
