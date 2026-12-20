@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>028 — La première union</title>
+<style>
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Regular.woff2) format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Montserrat"; src: url(fonts/Montserrat-Light.woff2) format("woff2"); font-weight: 300; }
+  html, body { margin: 0; background: #050b16; }
+  canvas { display: block; width: 360px; height: 640px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// HumanKind Rising — 028 « La première union »
+// Animation déterministe : renderFrame(t) dessine l'image à l'instant t (secondes).
+// Gabarit : 020 v2.2 (zone sûre TikTok, accroche lisible à t = 0, fin courte).
+// Voix ElevenLabs (Louis, Eleven v3, 42,6 s), repères de voix-off-mots.json :
+// anxiété 0,26 · sens 1,56 · deux élans 3,82 · côté 5,20 · yoga 6,90 · féminin 8,24 · masculin 9,28 · veut dire 11,52 ·
+// union 12,34 · essaie ceci 14,34 · Joins les mains 16,16 · paume 17,62 · Parfaitement 19,42 · Regarde 21,0 · ciel 23,86 ·
+// arbre 25,10 · enfant 26,26 · Peu importe 27,44 · amour 30,94 · Dix minutes 32,34 · se poser 36,42 · première union 38,46 ·
+// Envoie-la 40,54 · soucis 42,36 · fin 42,6.
+// Images : Pixabay (licence Pixabay), voir candidats/credits.json. Aucune main n'est montrée.
+// Rupture sur fond noir (10,6–20,7 s) : deux vagues de lumière, turquoise à gauche et or à droite, qui tirent chacune
+// de son côté ; sur « union », elles se rejoignent au centre en une seule flamme blanche ; sur « Joins les mains »,
+// la flamme se resserre ; sur « Parfaitement », elle devient parfaitement calme et droite.
+const HOOK_END = 2.6;
+const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = 46.7;
+// Zone sûre TikTok / Reels / Shorts (charte Actu-Basics, 19/12/2026) : textes dans x 90–890, y 250–1440.
+// TX = centre des textes (décalé à gauche, loin des boutons TikTok) ; MAXW = largeur maximale d'une ligne.
+const SAFE = { x0: 90, x1: 890, y0: 250, y1: 1440 }, TX = 490, MAXW = 790;
+const C = {
+  deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0],
+  turq: [64, 200, 196], turqSoft: [120, 220, 214],
+  gold: [232, 200, 130], copper: [214, 138, 84], white: [248, 246, 240],
+};
+const cv = document.getElementById("c");
+const ctx = cv.getContext("2d");
+
+// ---------- outils ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const ss = (a, b, t) => { const k = clamp((t - a) / (b - a)); return k * k * (3 - 2 * k); };
+const easeIO = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const env = (t, a, b, fi = 0.8, fo = 0.8) => ss(a, a + fi, t) * (1 - ss(b - fo, b, t));
+const rgba = (c, a) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${clamp(a)})`;
+const mix = (c1, c2, k) => [lerp(c1[0], c2[0], k), lerp(c1[1], c2[1], k), lerp(c1[2], c2[2], k)];
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+
+
+// ---------- données fixes ----------
+const R = rng(20);
+const dust = Array.from({ length: 140 }, () => ({ x: R() * W, y: R() * H, s: 0.6 + R() * 2.2, v: 6 + R() * 18, ph: R() * 6.28, a: 0.08 + R() * 0.3 }));
+const lives = Array.from({ length: 70 }, () => ({ x: 60 + R() * 960, y: 200 + R() * 1550, s: 2 + R() * 4, d: R() * 1.6 }));
+const beat = t => { const p = ((t % 0.86) + 0.86) % 0.86; return Math.exp(-p * 9) + 0.6 * (p > 0.2 ? Math.exp(-(p - 0.2) * 9) : 0); };
+
+// ---------- texte ----------
+function text(str, x, y, { font = "Cormorant", size = 88, style = "normal", weight = 400, color = C.white, alpha = 1, spacing = 0, rise = 0, glow = 18, backing = true } = {}) {
+  if (alpha <= 0.001) return;
+  ctx.save();
+  ctx.font = `${style} ${weight} ${size}px "${font}"`;
+  ctx.letterSpacing = spacing + "px";
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  if (backing) {   // voile sombre derrière le texte pour la lisibilité sur image
+    const w = ctx.measureText(str).width * 0.75 + size;
+    ctx.save(); ctx.translate(x, y); ctx.scale(w / size, 1.1);
+    const vg = ctx.createRadialGradient(0, 0, 0, 0, 0, size);
+    vg.addColorStop(0, `rgba(4,10,22,${0.5 * alpha})`); vg.addColorStop(1, "rgba(4,10,22,0)");
+    ctx.fillStyle = vg; ctx.fillRect(-size, -size, size * 2, size * 2); ctx.restore();
+  }
+  ctx.shadowColor = "rgba(0,0,0,0.6)"; ctx.shadowBlur = glow;
+  ctx.fillStyle = rgba(color, alpha);
+  ctx.fillText(str, x + spacing / 2, y + (1 - alpha) * rise);
+  ctx.restore();
+}
+// Texte qui apparaît mot par mot (t0 = début du premier mot dans la voix)
+function words(str, x, y, t, t0, t1, opts = {}) {
+  x = TX;   // toujours centré dans la zone sûre
+  const parts = str.split(" ");
+  let size = opts.size || 88;
+  const measure = () => {
+    ctx.save();
+    ctx.font = `${opts.style || "normal"} 400 ${size}px "${opts.font || "Cormorant"}"`;
+    ctx.letterSpacing = (opts.spacing || 0) + "px";
+    const w = parts.map(p => ctx.measureText(p).width), s = ctx.measureText(" ").width;
+    ctx.restore();
+    return [w, s, w.reduce((a, b) => a + b, 0) + s * (parts.length - 1)];
+  };
+  let [widths, sp, total] = measure();
+  if (total > MAXW) { size = Math.floor(size * MAXW / total); [widths, sp, total] = measure(); opts = { ...opts, size }; }
+  let xx = x - total / 2;
+  const out = 1 - ss(t1 - 0.6, t1, t);
+  const step = opts.step ?? 0.16;
+  parts.forEach((p, i) => {
+    const a = ss(t0 + i * step, t0 + i * step + 0.5, t) * out;
+    text(p, xx + widths[i] / 2, y, { ...opts, alpha: a * (opts.alpha ?? 1), rise: 18 });
+    xx += widths[i] + sp;
+  });
+}
+
+
+
+// ---------- images fixes animées (zoom, dérive) ----------
+const STILLS = [
+  // la tempête : travelling avant rapide dès la 1re image (accroche), garde les deux élans
+  { id: "tempete", a: -0.6, b: 11.0, fi: 0.01, fo: 0.6, z: [1.42, 1.08], dx: [-30, 0], dy: [60, 0], rot: [0.02, 0], ease: "out" },
+  { id: "ciel",    a: 20.4, b: 25.0, fi: 0.6, fo: 0.5, z: [1.06, 1.16], dx: [0, 0], dy: [20, -20], rot: [0, 0] },
+  { id: "arbre",   a: 24.6, b: 29.4, fi: 0.5, fo: 0.6, z: [1.16, 1.06], dx: [0, 0], dy: [-10, 10], rot: [0, 0] },
+  { id: "soleil",  a: 29.0, b: 38.0, fi: 0.6, fo: 0.7, z: [1.06, 1.18], dx: [0, 0], dy: [20, -20], rot: [0, 0] },
+  // le coucher sur l'eau porte la fin, l'appel et la signature
+  { id: "lac",     a: 37.5, b: 99,   fi: 0.8, fo: 0.01, z: [1.14, 1.03], dx: [0, 0], dy: [20, -20], rot: [0, 0] },
+];
+
+// ---------- éléments ----------
+function background() {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, rgba(C.deep, 1)); g.addColorStop(1, rgba(C.night, 1));
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+}
+function drawDust(t, amount, gold = 0) {
+  if (amount <= 0) return;
+  dust.forEach(d => {
+    const y = ((d.y - t * d.v) % H + H) % H;
+    const x = d.x + Math.sin(t * 0.4 + d.ph) * 14;
+    const a = d.a * (0.6 + 0.4 * Math.sin(t * 1.3 + d.ph)) * amount;
+    ctx.fillStyle = rgba(mix(C.white, C.gold, gold), a);
+    ctx.beginPath(); ctx.arc(x, y, d.s, 0, 6.283); ctx.fill();
+  });
+}
+
+// Rupture — fond noir : deux élans, puis l'union.
+const RUP = [10.6, 20.7];
+function wave(t, side, col, k, merge) {
+  // side = -1 (gauche) ou 1 (droite) ; merge 0→1 : la vague rejoint le centre
+  const cx = TX + side * lerp(250, 0, merge), cy = 920;
+  ctx.strokeStyle = rgba(col, 0.55 * k * (1 - merge * 0.7)); ctx.lineWidth = 4; ctx.lineCap = "round";
+  ctx.shadowColor = rgba(col, 0.9); ctx.shadowBlur = 16;
+  for (let j = 0; j < 3; j++) {
+    ctx.beginPath();
+    for (let y = -380; y <= 380; y += 10) {
+      const amp = (36 - j * 9) * (1 - merge) * (0.7 + 0.3 * Math.sin(t * 6 + j));
+      const x = cx + side * (Math.sin(y * 0.02 + t * 3 + j) * amp + j * 22 * (1 - merge));
+      if (y === -380) ctx.moveTo(x, cy + y); else ctx.lineTo(x, cy + y);
+    }
+    ctx.stroke();
+  }
+  ctx.shadowBlur = 0;
+}
+function scenes(t) {
+  const a = env(t, RUP[0], RUP[1], 0.5, 0.9);
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.fillStyle = rgba(C.black, 1); ctx.fillRect(0, 0, W, H);
+  ctx.globalCompositeOperation = "lighter";
+  const k = ss(10.8, 11.5, t), merge = ss(11.9, 12.8, t);
+  wave(t, -1, C.turq, k, merge);
+  wave(t, 1, C.gold, k, merge);
+  // la flamme unique
+  const f = ss(12.2, 13.0, t), tight = ss(16.16, 17.8, t), calm = ss(19.42, 20.2, t);
+  if (f > 0) {
+    const cx = TX, cy = 980, flick = (1 - calm) * 0.15 * Math.sin(t * 13) * Math.sin(t * 4.1);
+    const h = (300 + 40 * Math.sin(t * 2)) * f * (1 + flick), wv = lerp(70, 44, tight);
+    const g = ctx.createRadialGradient(cx, cy - h * 0.35, 0, cx, cy - h * 0.35, h * 1.4);
+    g.addColorStop(0, rgba(C.white, 0.35 * f)); g.addColorStop(0.4, rgba(C.gold, 0.12 * f)); g.addColorStop(1, rgba(C.gold, 0));
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy - h * 0.35, h * 1.4, 0, 6.283); ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(cx - wv, cy);
+    ctx.quadraticCurveTo(cx - wv * 0.8, cy - h * 0.55, cx + flick * 60, cy - h);
+    ctx.quadraticCurveTo(cx + wv * 0.8, cy - h * 0.55, cx + wv, cy);
+    ctx.quadraticCurveTo(cx, cy + wv * 0.6, cx - wv, cy);
+    const gf = ctx.createLinearGradient(0, cy, 0, cy - h);
+    gf.addColorStop(0, rgba(C.white, 0.7 * f)); gf.addColorStop(0.6, rgba(C.gold, 0.35 * f)); gf.addColorStop(1, rgba(C.gold, 0));
+    ctx.fillStyle = gf; ctx.fill();
+  }
+  ctx.restore();
+}
+
+const IMG = {};
+function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
+const kOf = (s, t) => { const k = clamp((t - s.a) / (Math.min(s.b, DURATION) - s.a)); return s.ease === "out" ? 1 - Math.pow(1 - clamp(k * 2.2), 3) : easeIO(k); };
+function drawStills(t) {
+  let cover = 0;
+  STILLS.forEach(s => {
+    const al = env(t, s.a, s.b, s.fi, s.fo), im = IMG[s.id];
+    if (al <= 0 || !im) return;
+    const k = kOf(s, t);
+    ctx.save(); ctx.globalAlpha = al;
+    ctx.translate(CX + lerp(s.dx[0], s.dx[1], k), CY + lerp(s.dy[0], s.dy[1], k));
+    ctx.rotate(lerp(s.rot[0], s.rot[1], k));
+    const z = lerp(s.z[0], s.z[1], k); ctx.scale(z, z);
+    const bl = s.blur ? s.blur(t) : 0;
+    if (bl > 0.05) ctx.filter = `blur(${bl.toFixed(2)}px)`;
+    ctx.drawImage(im, -W / 2, -H / 2, W, H);
+    ctx.filter = "none";
+    ctx.restore();
+    cover = Math.max(cover, al);
+  });
+  ctx.fillStyle = rgba(C.night, 0.34 * cover); ctx.fillRect(0, 0, W, H);
+  return cover;
+}
+
+
+// Pictogrammes de l'appel (cœur, partage, abonnement), comme dans la 003
+const CTA = [40.54, 41.04, 41.54], CTA_OUT = [43.0, 43.5];
+function ctaIcons(t, y) {
+  const items = [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]];
+  items.forEach(([kind, label], i) => {
+    const t0 = CTA[i];
+    const al = ss(t0, t0 + 0.7, t) * (1 - ss(CTA_OUT[0], CTA_OUT[1], t));
+    if (al <= 0) return;
+    const x = TX + (i - 1) * 260, yy = y + (1 - al) * 16;
+    ctx.save(); ctx.translate(x, yy); ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.shadowColor = rgba(C.gold, al); ctx.shadowBlur = 16; ctx.strokeStyle = rgba(C.white, al);
+    ctx.beginPath();
+    if (kind === "heart") { ctx.moveTo(0, 26); ctx.bezierCurveTo(-46, -6, -26, -40, 0, -16); ctx.bezierCurveTo(26, -40, 46, -6, 0, 26); }
+    else if (kind === "share") { ctx.moveTo(-24, 24); ctx.quadraticCurveTo(-20, -12, 20, -12); ctx.moveTo(8, -26); ctx.lineTo(24, -12); ctx.lineTo(8, 2); }
+    else { ctx.arc(0, 0, 30, 0, 6.283); ctx.moveTo(-14, 0); ctx.lineTo(14, 0); ctx.moveTo(0, -14); ctx.lineTo(0, 14); }
+    ctx.stroke(); ctx.restore();
+    text(label, x, yy + 72, { font: "Montserrat", weight: 300, size: 26, spacing: 6, color: C.gold, alpha: al });
+  });
+}
+
+// Signature finale : colombe 🕊️ (image de l'émoji, comme dans la 003) + HUMANKIND RISING + POUR LA BEAUTÉ DE LA VIE
+const DOVE = new Image();
+const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
+const SIG = 43.3;
+function signature(t) {
+  const da = ss(SIG, SIG + 1.2, t);
+  if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
+    const s = 128 * lerp(0.9, 1, easeIO(da)), y = 1110 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
+    ctx.save(); ctx.globalAlpha = da; ctx.shadowColor = rgba(C.gold, 0.55 * da); ctx.shadowBlur = 30;
+    ctx.drawImage(DOVE, TX - s / 2, y - s / 2, s, s); ctx.restore();
+  }
+  text("HUMANKIND RISING", TX, 1250, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(SIG + 0.4, SIG + 1.3, t), rise: 14, glow: 20 });
+  text("POUR LA BEAUTÉ DE LA VIE", TX, 1320, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(SIG + 0.8, SIG + 1.7, t), rise: 10 });
+}
+
+
+
+// ---------- textes à l'écran (une idée par texte, calés sur la voix) ----------
+// Accroche : toute la question est lisible dès t = 0 (miniature, défilement), chaque mot s'allume quand il est dit.
+function hookLine(parts, y, t, opts) {
+  let size = opts.size;
+  const measure = () => {
+    ctx.save();
+    ctx.font = `${opts.style || "normal"} 400 ${size}px "Cormorant"`;
+    const w = parts.map(p => ctx.measureText(p[0]).width), s = ctx.measureText(" ").width;
+    ctx.restore();
+    return [w, s, w.reduce((a, b) => a + b, 0) + s * (parts.length - 1)];
+  };
+  let [widths, sp, total] = measure();
+  if (total > MAXW) { size = Math.floor(size * MAXW / total); [widths, sp, total] = measure(); opts = { ...opts, size }; }
+  let xx = TX - total / 2;
+  const out = 1 - ss(HOOK_END, HOOK_END + 0.55, t);
+  parts.forEach(([w, t0], i) => {
+    const on = ss(t0 - 0.05, t0 + 0.25, t);
+    const col = mix(C.white, opts.color || C.white, on);
+    text(w, xx + widths[i] / 2, y, { ...opts, color: col, alpha: (0.72 + 0.28 * on) * out, backing: false, glow: 24 });
+    xx += widths[i] + sp;
+  });
+}
+function hook(t) {
+  const a = 1 - ss(HOOK_END, HOOK_END + 0.55, t);
+  if (a <= 0) return;
+  const g = ctx.createLinearGradient(0, 560, 0, 1360);   // voile sombre central pour la lisibilité
+  g.addColorStop(0, "rgba(4,10,22,0)"); g.addColorStop(0.3, `rgba(4,10,22,${0.62 * a})`);
+  g.addColorStop(0.7, `rgba(4,10,22,${0.62 * a})`); g.addColorStop(1, "rgba(4,10,22,0)");
+  ctx.fillStyle = g; ctx.fillRect(0, 560, W, 800);
+  hookLine([["Ton", 0.0], ["anxiété", 0.26]], 740, t, { size: 140, color: C.white });
+  hookLine([["te", 0.68], ["tire", 0.9], ["dans", 1.04]], 920, t, { size: 104, style: "italic" });
+  hookLine([["tous", 1.22], ["les", 1.38], ["sens ?", 1.56]], 1090, t, { size: 120, style: "italic", color: C.gold });
+}
+
+// ---------- textes à l'écran (une idée par texte, calés sur la voix) ----------
+function lessons(t) {
+  hook(t);
+  words("En toi, deux élans", CX, 430, t, 3.1, 6.6, { size: 92, style: "italic", step: 0.25 });
+  words("tirent chacun de leur côté.", CX, 1220, t, 4.28, 6.6, { size: 80, style: "italic", color: C.gold, step: 0.16 });
+  words("Le yoga les appelle", CX, 430, t, 6.82, 10.5, { size: 88, style: "italic", step: 0.2 });
+  words("le féminin et le masculin.", CX, 1220, t, 7.72, 10.5, { size: 84, style: "italic", color: C.gold, step: 0.3 });
+  words("Et yoga veut dire :", CX, 380, t, 11.16, 13.9, { size: 88, style: "italic", step: 0.18 });
+  words("union.", CX, 1350, t, 12.34, 13.9, { size: 130, style: "italic", color: C.gold, step: 0.2 });
+  words("Alors essaie ceci.", CX, 380, t, 14.18, 15.9, { size: 92, style: "italic", step: 0.16 });
+  words("Joins les mains,", CX, 380, t, 16.16, 20.3, { size: 92, style: "italic", step: 0.18 });
+  words("paume contre paume.", CX, 500, t, 16.86, 20.3, { size: 84, style: "italic", step: 0.2 });
+  words("Parfaitement.", CX, 1350, t, 19.42, 20.3, { size: 110, style: "italic", color: C.gold, step: 0.2 });
+  words("Regarde quelque chose", CX, 430, t, 21.0, 28.8, { size: 88, style: "italic", step: 0.2 });
+  words("qui compte pour toi.", CX, 540, t, 21.86, 28.8, { size: 84, style: "italic", color: C.gold, step: 0.18 });
+  words("Le ciel.", CX, 1220, t, 23.62, 24.7, { size: 96, style: "italic", step: 0.2 });
+  words("Un arbre. Un enfant.", CX, 1220, t, 24.88, 27.2, { size: 92, style: "italic", step: 0.6 });
+  words("Peu importe.", CX, 1220, t, 27.44, 28.8, { size: 96, style: "italic", color: C.gold, step: 0.16 });
+  words("Regarde-le", CX, 430, t, 29.2, 34.5, { size: 88, style: "italic", step: 0.5 });
+  words("avec tout ton amour.", CX, 540, t, 30.14, 34.5, { size: 84, style: "italic", color: C.gold, step: 0.22 });
+  words("Dix minutes d'affilée.", CX, 1220, t, 32.34, 34.5, { size: 92, style: "italic", color: C.gold, step: 0.2 });
+  words("Tu sentiras peut-être", CX, 430, t, 34.84, 37.6, { size: 88, style: "italic", step: 0.2 });
+  words("l'agitation se poser.", CX, 1220, t, 35.76, 37.6, { size: 92, style: "italic", color: C.gold, step: 0.2 });
+  words("C'est la première union.", CX, 760, t, 38.1, 40.2, { size: 104, style: "italic", color: C.gold, step: 0.2 });
+  words("Envoie-la à quelqu'un", CX, 430, t, 40.54, 43.2, { size: 80, style: "italic", step: 0.16 });
+  words("qui porte trop de soucis.", CX, 540, t, 41.4, 43.2, { size: 80, style: "italic", color: C.gold, step: 0.14 });
+  words("La première union.", CX, 560, t, 43.6, 46.7, { size: 104, style: "italic", color: C.gold, step: 0.3 });
+}
+
+// ---------- rendu ----------
+function renderFrame(t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 1;
+  background();
+  ctx.save();
+  // respiration de caméra permanente
+  const s = 1 + 0.012 * Math.sin(t * 0.4);
+  ctx.translate(CX, CY); ctx.scale(s, s); ctx.translate(-CX, -CY);
+  drawStills(t);
+  ctx.restore();
+  scenes(t);
+  drawDust(t, 0.6 * (1 - env(t, RUP[0], RUP[1], 0.5, 0.9)), 0.6);
+  lessons(t);
+  // bandeau sombre en bas pour lire l'appel et la signature
+  const band = ctx.createLinearGradient(0, 900, 0, H), bk = ss(40.0, 40.0 + 0.8, t);
+  band.addColorStop(0, "rgba(4,10,22,0)"); band.addColorStop(0.35, rgba(C.night, 0.6 * bk)); band.addColorStop(1, rgba(C.night, 0.75 * bk));
+  ctx.fillStyle = band; ctx.fillRect(0, 900, W, H - 900);
+  ctaIcons(t, 1150);
+  signature(t);
+  const vg = ctx.createRadialGradient(CX, CY, 500, CX, CY, 1250);
+  vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.45)");
+  ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+}
+
+window.DURATION = DURATION;
+window.renderFrame = renderFrame;
+window.prepare = async () => {};
+window.ready = doveReady.then(() => Promise.all([...new Set(STILLS.map(s => s.id))].map(async id => { IMG[id] = await loadImg(`visuels/${id}.jpg`); }))).then(() => Promise.all([
+  document.fonts.load('400 80px "Cormorant"'),
+  document.fonts.load('italic 400 80px "Cormorant"'),
+  document.fonts.load('300 40px "Montserrat"'),
+])).then(() => { renderFrame(0); return true; });
+
+if (!location.search.includes("render")) {
+  const t0 = performance.now();
+  window.ready.then(() => { const loop = () => { renderFrame(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); }; loop(); });
+}
+</script>
+</body>
+</html>
