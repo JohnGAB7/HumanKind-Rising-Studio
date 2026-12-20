@@ -6,7 +6,7 @@
 
 ### 028 « La première union » (20/12/2026)
 
-Enseignement de John du 20/12 (mains jointes contre l'anxiété). Source, voix off v1, légende et 5 visuels sur la branche `claude/028-production`. **Mise de côté par John le 20/12** (troisième vidéo sur les mains jointes après la 022 et la 023) : ne pas produire sans sa demande.
+Enseignement de John du 20/12 (mains jointes contre l'anxiété). Source, voix off v1, légende et 5 visuels sur la branche `claude/028-production`. Mise de côté puis **production demandée par John le 20/12 à 8 h 07** ; publication conseillée début février (2 semaines après la 023).
 
 ### Chaîne YouTube (20/12/2026)
 
