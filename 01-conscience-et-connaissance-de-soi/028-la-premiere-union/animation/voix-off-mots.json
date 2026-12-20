@@ -2,446 +2,451 @@
 {
 "w": "Son",
 "start": 0.0,
-"end": 0.26
+"end": 0.2
 },
 {
 "w": "anxiété",
-"start": 0.26,
-"end": 0.68
+"start": 0.2,
+"end": 0.64
 },
 {
 "w": "te",
-"start": 0.68,
-"end": 0.9
+"start": 0.64,
+"end": 0.8
 },
 {
 "w": "tire",
-"start": 0.9,
-"end": 1.04
+"start": 0.8,
+"end": 0.96
 },
 {
 "w": "dans",
-"start": 1.04,
-"end": 1.22
+"start": 0.96,
+"end": 1.14
 },
 {
 "w": "tous",
-"start": 1.22,
-"end": 1.38
+"start": 1.14,
+"end": 1.3
 },
 {
 "w": "les",
-"start": 1.38,
-"end": 1.56
+"start": 1.3,
+"end": 1.46
 },
 {
-"w": "sens.",
-"start": 1.56,
-"end": 2.28
+"w": "sens",
+"start": 1.46,
+"end": 1.92
+},
+{
+"w": "?",
+"start": 1.92,
+"end": 2.26
 },
 {
 "w": "En",
-"start": 3.1,
-"end": 3.1
+"start": 3.6,
+"end": 3.8
 },
 {
 "w": "toi,",
-"start": 3.1,
-"end": 3.54
+"start": 3.8,
+"end": 4.16
 },
 {
 "w": "deux",
-"start": 3.82,
-"end": 3.96
-},
-{
-"w": "élan",
-"start": 3.96,
-"end": 4.28
-},
-{
-"w": "tirent",
-"start": 4.28,
+"start": 4.56,
 "end": 4.7
 },
 {
-"w": "chacun",
+"w": "élan",
 "start": 4.7,
-"end": 4.88
+"end": 5.04
+},
+{
+"w": "tirent",
+"start": 5.04,
+"end": 5.56
+},
+{
+"w": "chacun",
+"start": 5.56,
+"end": 5.74
 },
 {
 "w": "de",
-"start": 4.88,
-"end": 5.06
+"start": 5.74,
+"end": 5.9
 },
 {
 "w": "leur",
-"start": 5.06,
-"end": 5.2
+"start": 5.9,
+"end": 6.02
 },
 {
 "w": "côté.",
-"start": 5.2,
-"end": 5.58
+"start": 6.02,
+"end": 6.4
 },
 {
 "w": "Le",
-"start": 6.82,
-"end": 6.9
+"start": 7.66,
+"end": 7.76
 },
 {
 "w": "yoga",
-"start": 6.9,
-"end": 7.14
+"start": 7.76,
+"end": 7.98
 },
 {
 "w": "les",
-"start": 7.14,
-"end": 7.44
+"start": 7.98,
+"end": 8.26
 },
 {
 "w": "appelle",
-"start": 7.44,
-"end": 7.72
+"start": 8.26,
+"end": 8.6
 },
 {
 "w": "le",
-"start": 7.72,
-"end": 8.24
+"start": 8.6,
+"end": 9.1
 },
 {
 "w": "féminin",
-"start": 8.24,
-"end": 8.78
+"start": 9.1,
+"end": 9.66
 },
 {
 "w": "et",
-"start": 8.78,
-"end": 9.0
+"start": 9.66,
+"end": 9.9
 },
 {
 "w": "le",
-"start": 9.0,
-"end": 9.28
+"start": 9.9,
+"end": 10.18
 },
 {
 "w": "masculin.",
-"start": 9.28,
-"end": 10.32
+"start": 10.18,
+"end": 10.52
 },
 {
 "w": "Et",
-"start": 11.16,
-"end": 11.24
+"start": 11.6,
+"end": 11.76
 },
 {
 "w": "yoga",
-"start": 11.24,
-"end": 11.52
+"start": 11.76,
+"end": 12.2
 },
 {
 "w": "veut",
-"start": 11.52,
-"end": 11.72
+"start": 12.2,
+"end": 12.6
 },
 {
 "w": "dire",
-"start": 11.72,
-"end": 12.34
+"start": 12.6,
+"end": 13.32
 },
 {
 "w": "union.",
-"start": 12.34,
-"end": 12.86
+"start": 13.32,
+"end": 13.88
 },
 {
 "w": "Alors",
-"start": 14.18,
-"end": 14.34
+"start": 15.1,
+"end": 15.32
 },
 {
 "w": "essaie",
-"start": 14.34,
-"end": 14.62
+"start": 15.32,
+"end": 15.54
 },
 {
 "w": "ceci.",
-"start": 14.62,
-"end": 15.76
+"start": 15.54,
+"end": 16.0
 },
 {
 "w": "Joins",
-"start": 16.16,
-"end": 16.34
+"start": 17.04,
+"end": 17.2
 },
 {
 "w": "les",
-"start": 16.34,
-"end": 16.56
+"start": 17.2,
+"end": 17.4
 },
 {
-"w": "mains",
-"start": 16.56,
-"end": 16.86
+"w": "mains,",
+"start": 17.4,
+"end": 17.78
 },
 {
 "w": "paume",
-"start": 16.86,
-"end": 17.28
+"start": 18.2,
+"end": 18.3
 },
 {
 "w": "contre",
-"start": 17.28,
-"end": 17.62
+"start": 18.3,
+"end": 18.64
 },
 {
 "w": "paume.",
-"start": 17.62,
-"end": 18.7
+"start": 18.64,
+"end": 19.0
 },
 {
 "w": "Parfaitement.",
-"start": 19.42,
-"end": 20.02
+"start": 20.36,
+"end": 21.04
 },
 {
 "w": "Regarde",
-"start": 21.0,
-"end": 21.32
+"start": 22.14,
+"end": 22.46
 },
 {
 "w": "quelque",
-"start": 21.32,
-"end": 21.66
+"start": 22.46,
+"end": 22.78
 },
 {
 "w": "chose",
-"start": 21.66,
-"end": 21.86
+"start": 22.78,
+"end": 22.96
 },
 {
 "w": "qui",
-"start": 21.86,
-"end": 22.06
+"start": 22.96,
+"end": 23.14
 },
 {
 "w": "compte",
-"start": 22.06,
-"end": 22.28
+"start": 23.14,
+"end": 23.38
 },
 {
 "w": "pour",
-"start": 22.28,
-"end": 22.56
+"start": 23.38,
+"end": 23.66
 },
 {
 "w": "toi.",
-"start": 22.56,
-"end": 22.86
+"start": 23.66,
+"end": 23.96
 },
 {
 "w": "Le",
-"start": 23.62,
-"end": 23.86
+"start": 24.78,
+"end": 25.02
 },
 {
 "w": "ciel,",
-"start": 23.86,
-"end": 24.2
+"start": 25.02,
+"end": 25.4
 },
 {
 "w": "un",
-"start": 24.88,
-"end": 25.1
+"start": 26.16,
+"end": 26.4
 },
 {
 "w": "arbre,",
-"start": 25.1,
-"end": 25.64
+"start": 26.4,
+"end": 27.12
 },
 {
 "w": "un",
-"start": 26.08,
-"end": 26.26
+"start": 27.54,
+"end": 27.74
 },
 {
 "w": "enfant,",
-"start": 26.26,
-"end": 26.7
+"start": 27.74,
+"end": 28.16
 },
 {
 "w": "peu",
-"start": 27.44,
-"end": 27.58
+"start": 28.98,
+"end": 29.14
 },
 {
 "w": "importe.",
-"start": 27.58,
-"end": 28.58
+"start": 29.14,
+"end": 29.64
 },
 {
 "w": "Regarde",
-"start": 29.2,
-"end": 29.74
+"start": 30.7,
+"end": 31.24
 },
 {
 "w": "-le",
-"start": 29.74,
-"end": 30.14
+"start": 31.24,
+"end": 31.46
 },
 {
 "w": "avec",
-"start": 30.14,
-"end": 30.52
+"start": 31.46,
+"end": 31.82
 },
 {
 "w": "tout",
-"start": 30.52,
-"end": 30.74
+"start": 31.82,
+"end": 32.04
 },
 {
 "w": "ton",
-"start": 30.74,
-"end": 30.94
+"start": 32.04,
+"end": 32.2
 },
 {
 "w": "amour.",
-"start": 30.94,
-"end": 31.98
+"start": 32.2,
+"end": 32.5
 },
 {
 "w": "Dix",
-"start": 32.34,
-"end": 32.54
+"start": 33.56,
+"end": 33.8
 },
 {
 "w": "minutes",
-"start": 32.54,
-"end": 32.98
+"start": 33.8,
+"end": 34.26
 },
 {
 "w": "d",
-"start": 32.98,
-"end": 33.24
+"start": 34.26,
+"end": 34.56
 },
 {
 "w": "'affilée.",
-"start": 33.24,
-"end": 34.24
+"start": 34.56,
+"end": 35.0
 },
 {
 "w": "Tu",
-"start": 34.84,
-"end": 34.94
+"start": 36.2,
+"end": 36.3
 },
 {
 "w": "sentiras",
-"start": 34.94,
-"end": 35.36
+"start": 36.3,
+"end": 36.72
 },
 {
 "w": "peut",
-"start": 35.36,
-"end": 35.58
+"start": 36.72,
+"end": 36.92
 },
 {
 "w": "-être",
-"start": 35.58,
-"end": 35.76
+"start": 36.92,
+"end": 37.1
 },
 {
 "w": "l",
-"start": 35.76,
-"end": 35.92
+"start": 37.1,
+"end": 37.22
 },
 {
 "w": "'agitation",
-"start": 35.92,
-"end": 36.42
+"start": 37.22,
+"end": 37.7
 },
 {
 "w": "se",
-"start": 36.42,
-"end": 36.7
+"start": 37.7,
+"end": 37.94
 },
 {
 "w": "poser.",
-"start": 36.7,
-"end": 37.04
+"start": 37.94,
+"end": 38.26
 },
 {
 "w": "C",
-"start": 38.1,
-"end": 38.1
+"start": 39.38,
+"end": 39.38
 },
 {
 "w": "'est",
-"start": 38.1,
-"end": 38.22
+"start": 39.38,
+"end": 39.48
 },
 {
 "w": "la",
-"start": 38.22,
-"end": 38.46
+"start": 39.48,
+"end": 39.72
 },
 {
 "w": "première",
-"start": 38.46,
-"end": 38.76
+"start": 39.72,
+"end": 40.04
 },
 {
 "w": "union.",
-"start": 38.76,
-"end": 39.2
+"start": 40.04,
+"end": 40.48
 },
 {
 "w": "En",
-"start": 40.54,
-"end": 40.68
+"start": 41.8,
+"end": 41.96
 },
 {
 "w": "voilà",
-"start": 40.68,
-"end": 40.84
+"start": 41.96,
+"end": 42.14
 },
 {
 "w": "à",
-"start": 40.84,
-"end": 41.12
+"start": 42.14,
+"end": 42.42
 },
 {
 "w": "quelqu",
-"start": 41.12,
-"end": 41.26
+"start": 42.42,
+"end": 42.6
 },
 {
 "w": "'un",
-"start": 41.26,
-"end": 41.4
+"start": 42.6,
+"end": 42.74
 },
 {
 "w": "qui",
-"start": 41.4,
-"end": 41.58
+"start": 42.74,
+"end": 42.94
 },
 {
 "w": "porte",
-"start": 41.58,
-"end": 41.86
+"start": 42.94,
+"end": 43.22
 },
 {
 "w": "trop",
-"start": 41.86,
-"end": 42.1
+"start": 43.22,
+"end": 43.5
 },
 {
 "w": "de",
-"start": 42.1,
-"end": 42.36
+"start": 43.5,
+"end": 43.76
 },
 {
 "w": "soucis.",
-"start": 42.36,
-"end": 42.62
+"start": 43.76,
+"end": 44.06
 }
 ]
