@@ -47,6 +47,7 @@ Cette page dit où en est chaque vidéo et ce qui est attendu maintenant. Elle e
 | 017 | Qui répond à ta place ? | **Voix off v2 accrocheuse écrite le 16/12** (branche `claude/017-production`) ; attend l'accord de John pour la voix ; pas avant le 25/12 environ (espacement avec la 007) |
 | 018 | Deviens-le vraiment | Voix off v2 prête ; pas avant le 23/12 |
 | 019 | À pleine foulée (peur de souffrir) | Publiée le 14/12 (53 s) — 254 vues, visionnage moyen 5,2 s, 0,36 % en entier |
+| 028 | La première union (mains jointes, anxiété) | **Mise de côté par John le 20/12** ; texte et images sur `claude/028-production` |
 | 020 | Jamais seul | **v2 produite le 15/12 (34 s, test d'accroche)** — à valider et publier par John, pas avant le 20/12 ; v1 de 62 s conservée (commit 96408bf) |
 | 021 | Un seul but (mukti) | Source + voix off v1 sur `claude/021-un-seul-but` (PR #9) ; pas avant le 21/12 |
 | 022 | Les mains jointes (la colère des autres) | Voix off v1.1 (PR #12) ; pas avant le 25/12, ni la semaine de la 017 |

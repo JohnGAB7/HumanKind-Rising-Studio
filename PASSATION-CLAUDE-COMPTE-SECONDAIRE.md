@@ -4,6 +4,10 @@
 
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
 
+### 028 « La première union » (20/12/2026)
+
+Enseignement de John du 20/12 (mains jointes contre l'anxiété). Source, voix off v1, légende et 5 visuels sur la branche `claude/028-production`. **Mise de côté par John le 20/12** (troisième vidéo sur les mains jointes après la 022 et la 023) : ne pas produire sans sa demande.
+
 ### Chaîne YouTube (20/12/2026)
 
 - **Chaîne YouTube** (créée par John le 20/12/2026) : https://www.youtube.com/@humankind.rising — rien n'y est publié automatiquement ; John décide s'il y met les vidéos (Shorts 9:16 compatibles).
