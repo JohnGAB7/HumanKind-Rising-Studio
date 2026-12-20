@@ -1,0 +1,4 @@
+Son « vent-hiver » créé par ElevenLabs (text to sound effects, modèle eleven_text_to_sound_v2) le 2026-12-19, via sons.yml.
+Description : Cold late autumn wind over frosty fallen leaves, dry leaves rustling and skittering on the ground, chilly and quiet
+Paramètres : {"model_id": "eleven_text_to_sound_v2", "prompt_influence": 0.5, "loop": false, "duration_seconds": 5.0}
+Licence : usage commercial couvert par la formule payante de John.

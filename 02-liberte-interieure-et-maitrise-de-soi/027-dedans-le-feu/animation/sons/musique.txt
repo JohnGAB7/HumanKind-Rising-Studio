@@ -1,0 +1,4 @@
+Son « musique » créé par ElevenLabs (Eleven Music (/v1/music, instrumental)) le 2026-12-19, via sons.yml.
+Description : Warm intimate cinematic ambient piece for a winter evening: starts cool and sparse with soft high piano notes and airy pads, then gradually warms with gentle cello and soft warm strings, like a fire slowly kindling inside, hopeful and cozy, around 60 BPM, a soft swell in the middle, resolving peacefully, spacious reverb, no drums, no vocals
+Paramètres : {"music_length_ms": 44000, "force_instrumental": true}
+Licence : usage commercial couvert par la formule payante de John.
