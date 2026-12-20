@@ -1,0 +1,222 @@
+{
+ "titre": "TU N'ES PAS TES PENSÉES",
+ "serie": "LE MODE D'EMPLOI INTÉRIEUR · ÉPISODE 6",
+ "hook": [
+  {
+   "t": "Il y a une voix dans ta tête",
+   "size": 100
+  },
+  {
+   "t": "qui ne s'arrête presque jamais.",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "hook_fin": "qui ne s'arrête presque jamais",
+ "generique": "Mais d'où viennent",
+ "images": [
+  {
+   "id": "brume"
+  },
+  {
+   "id": "bruit",
+   "at": "Elle commente"
+  },
+  {
+   "id": "labyrinthe",
+   "at": "Et sans même y penser"
+  },
+  {
+   "id": "livres",
+   "at": "Mais d'où viennent"
+  },
+  {
+   "id": "feuilles",
+   "at": "Une opinion attrapée"
+  },
+  {
+   "id": "collection",
+   "at": "Ton mental est une immense"
+  },
+  {
+   "id": "nuage",
+   "at": "Une pensée c'est comme"
+  },
+  {
+   "id": "ciel",
+   "at": "Et derrière l'immensité"
+  },
+  {
+   "id": "vitre",
+   "at": "Et ce n'est pas tout"
+  },
+  {
+   "id": "lentille",
+   "at": "On croit voir une situation"
+  },
+  {
+   "id": "engrenages",
+   "at": "Ton mental est un instrument"
+  },
+  {
+   "id": "tempete",
+   "at": "La plupart de nos souffrances"
+  },
+  {
+   "id": "etoiles",
+   "at": "Tu n'es pas les nuages"
+  },
+  {
+   "id": "galet",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "montagne",
+   "at": "Et chaque fois que tu te surprends"
+  },
+  {
+   "id": "aube",
+   "at": "Tu n'as pas à faire taire"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi qui écoute"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Elle commente. Elle compare. Elle juge.",
+   "at": "Elle commente"
+  },
+  {
+   "t": "… et tu l'appelles : moi.",
+   "at": "tu l'appelles moi",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "D'où viennent tes pensées ?",
+   "at": "Mais d'où viennent",
+   "size": 96
+  },
+  {
+   "t": "Une immense collection",
+   "at": "Ton mental est une immense"
+  },
+  {
+   "t": "Ce que tu as ramassé n'est pas ce que tu es.",
+   "at": "Et ce que tu as ramassé",
+   "gold": true,
+   "size": 80
+  },
+  {
+   "t": "Une pensée, c'est comme un nuage.",
+   "at": "Une pensée c'est comme"
+  },
+  {
+   "t": "Croire chaque pensée",
+   "at": "Le problème c'est de croire"
+  },
+  {
+   "t": "Nous ne regardons pas le monde.",
+   "at": "Souvent nous ne regardons",
+   "y": 470
+  },
+  {
+   "t": "Nous le pensons.",
+   "at": "Nous le pensons",
+   "y": 600,
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Penser n'est pas voir.",
+   "at": "Penser n'est pas voir",
+   "gold": true,
+   "size": 110
+  },
+  {
+   "t": "Un instrument extraordinaire",
+   "at": "Ton mental est un instrument"
+  },
+  {
+   "t": "… ou une machine à souffrir",
+   "at": "il devient une machine"
+  },
+  {
+   "t": "Elles se jouent dans la tête.",
+   "at": "Elles se jouent"
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Cinq minutes. Regarde-les passer.",
+   "at": "Chaque jour cinq minutes",
+   "gold": true
+  },
+  {
+   "t": "Reviens. Doucement.",
+   "at": "reviens doucement"
+  },
+  {
+   "t": "Cesser de le prendre pour toi",
+   "at": "Seulement à cesser",
+   "gold": true
+  },
+  {
+   "t": "Un outil magnifique, entre tes mains",
+   "at": "un outil magnifique"
+  },
+  {
+   "t": "Qui écoute la voix dans ta tête ?",
+   "at": "qui écoute en ce moment",
+   "size": 96
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · D'OÙ VIENNENT TES PENSÉES",
+   "at": "Mais d'où viennent",
+   "fin": "Et ce n'est pas tout"
+  },
+  {
+   "label": "II · PENSER N'EST PAS VOIR",
+   "at": "Et ce n'est pas tout",
+   "fin": "Ton mental est un instrument"
+  },
+  {
+   "label": "III · L'INSTRUMENT",
+   "at": "Ton mental est un instrument",
+   "fin": "Alors où es-tu"
+  }
+ ],
+ "rupture": {
+  "at": "Alors où es-tu",
+  "fin": "Tu n'es pas les nuages",
+  "centre": "Alors où es-tu",
+  "anneaux": [
+   {
+    "t": "les pensées qui passent",
+    "at": "D'un côté"
+   },
+   {
+    "t": "ce qui les voit passer",
+    "at": "De l'autre"
+   },
+   {
+    "t": "une distance",
+    "at": "Et entre les deux"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Tu n'es pas les nuages. Tu es…",
+  "at": "le ciel",
+  "t": "le ciel",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un dont le mental ne s'arrête jamais."
+}

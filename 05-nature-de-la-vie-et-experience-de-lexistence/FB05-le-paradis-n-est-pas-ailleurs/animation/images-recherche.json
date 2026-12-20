@@ -1,0 +1,87 @@
+[
+ {
+  "id": "horizon",
+  "q": "sunrise horizon meadow",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "nuages",
+  "q": "clouds above sky heaven",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "valise",
+  "q": "old suitcase vintage",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "horloge",
+  "q": "old clock wall",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "gare",
+  "q": "empty train station platform",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "foret",
+  "q": "forest sunlight morning",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "rosee",
+  "q": "dew drops grass macro",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "chemin",
+  "q": "country road sunset",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "tasse",
+  "q": "coffee cup steam window",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "pluie",
+  "q": "rain window drops",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "barreaux",
+  "q": "window bars light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "orage",
+  "q": "storm clouds dark field",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "cercle",
+  "q": "ripples water circle",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "fleur",
+  "q": "flower blooming macro",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "cafe",
+  "q": "coffee beans pouring",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "lumiere",
+  "q": "sunlight room window",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ocean",
+  "q": "calm ocean horizon dawn",
+  "orientation": "horizontal"
+ }
+]

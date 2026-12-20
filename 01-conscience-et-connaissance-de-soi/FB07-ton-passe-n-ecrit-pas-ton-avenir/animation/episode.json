@@ -1,0 +1,229 @@
+{
+ "titre": "TON PASSÉ N'ÉCRIT PAS TON AVENIR",
+ "serie": "QUI SUIS-JE ? · ÉPISODE 7",
+ "hook": [
+  {
+   "t": "« Je suis comme ça.",
+   "size": 100
+  },
+  {
+   "t": "Je n'y peux rien. »",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "hook_fin": "Je n'y peux rien",
+ "generique": "Ton passé a réellement",
+ "images": [
+  {
+   "id": "miroir"
+  },
+  {
+   "id": "photos",
+   "at": "Derrière cette phrase"
+  },
+  {
+   "id": "cicatrice",
+   "at": "Une blessure"
+  },
+  {
+   "id": "album",
+   "at": "Ton passé a réellement"
+  },
+  {
+   "id": "sentier",
+   "at": "Mais ton passé n'existe plus"
+  },
+  {
+   "id": "echo",
+   "at": "Ce qui te fait souffrir"
+  },
+  {
+   "id": "valise",
+   "at": "Une parole d'il y a"
+  },
+  {
+   "id": "vitrail",
+   "at": "Et le plus subtil"
+  },
+  {
+   "id": "rearview",
+   "at": "On ne voit plus"
+  },
+  {
+   "id": "outils",
+   "at": "Ta mémoire est un outil"
+  },
+  {
+   "id": "terre",
+   "at": "Regarde ton passé comme"
+  },
+  {
+   "id": "arbre",
+   "at": "Le même passé"
+  },
+  {
+   "id": "page",
+   "at": "Chaque matin"
+  },
+  {
+   "id": "plume",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "pousse",
+   "at": "Un seul mot de plus"
+  },
+  {
+   "id": "route",
+   "at": "Tu n'es pas ton histoire"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi quelle page"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Une histoire derrière la phrase",
+   "at": "il y a presque toujours"
+  },
+  {
+   "t": "Il n'est pas question de l'effacer.",
+   "at": "Il n'est pas question"
+  },
+  {
+   "t": "Ton passé n'existe plus…",
+   "at": "Mais ton passé n'existe",
+   "y": 470
+  },
+  {
+   "t": "… sauf dans ta mémoire.",
+   "at": "ta mémoire",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Tu le rejoues encore, et encore.",
+   "at": "et que tu rejoues"
+  },
+  {
+   "t": "Pas parce qu'elle est encore dite.",
+   "at": "Pas parce qu'elle",
+   "y": 470
+  },
+  {
+   "t": "Parce que tu la portes.",
+   "at": "Parce que tu la portes",
+   "y": 600,
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Il colore tout ce que tu regardes.",
+   "at": "Il colore tout"
+  },
+  {
+   "t": "On ne voit plus ce qui est.",
+   "at": "On ne voit plus",
+   "y": 470
+  },
+  {
+   "t": "On voit ce qui a été.",
+   "at": "On voit ce qui a été",
+   "y": 600,
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Un outil précieux",
+   "at": "Ta mémoire est un outil"
+  },
+  {
+   "t": "Un outil se prend, et se repose.",
+   "at": "Mais un outil se prend",
+   "gold": true
+  },
+  {
+   "t": "Ton poids… ou ta sagesse",
+   "at": "Le même passé",
+   "size": 100
+  },
+  {
+   "t": "C'est ce que tu en fais.",
+   "at": "C'est ce que tu en fais",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "« Jusqu'ici, j'ai été comme ça. »",
+   "at": "Jusqu'ici j'ai été",
+   "gold": true,
+   "size": 96
+  },
+  {
+   "t": "Tu n'es pas ton histoire.",
+   "at": "Tu n'es pas ton histoire",
+   "y": 470
+  },
+  {
+   "t": "Tu es la main qui l'écrit.",
+   "at": "Tu es la main",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Quelle page veux-tu écrire ?",
+   "at": "quelle page veux-tu",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · CE QUI A EU LIEU",
+   "at": "Ton passé a réellement",
+   "fin": "Et le plus subtil"
+  },
+  {
+   "label": "II · LE FILTRE",
+   "at": "Et le plus subtil",
+   "fin": "Ta mémoire est un outil"
+  },
+  {
+   "label": "III · L'OUTIL",
+   "at": "Ta mémoire est un outil",
+   "fin": "Regarde ton passé comme"
+  }
+ ],
+ "rupture": {
+  "at": "Regarde ton passé comme",
+  "fin": "Chaque matin la vie",
+  "centre": "Regarde ton passé comme",
+  "anneaux": [
+   {
+    "t": "ce qui a fait mal",
+    "at": "Ce qui a fait mal"
+   },
+   {
+    "t": "un engrais",
+    "at": "peut devenir un engrais"
+   },
+   {
+    "t": "quelque chose de neuf",
+    "at": "quelque chose de neuf"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Chaque matin, la vie t'offre une page…",
+  "at": "blanche",
+  "t": "blanche",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui porte encore son passé."
+}

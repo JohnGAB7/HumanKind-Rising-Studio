@@ -1,0 +1,216 @@
+{
+ "titre": "LE PARADIS N'EST PAS AILLEURS",
+ "serie": "LA VIE, ICI · ÉPISODE 5",
+ "hook": [
+  {
+   "t": "Et si le plus beau des lieux…",
+   "size": 100
+  },
+  {
+   "t": "était celui où tu te trouves déjà ?",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "hook_fin": "où tu te trouves déjà",
+ "generique": "Mais pendant qu'on rêve",
+ "images": [
+  {
+   "id": "horizon"
+  },
+  {
+   "id": "nuages",
+   "at": "Depuis toujours"
+  },
+  {
+   "id": "valise",
+   "at": "Alors on attend"
+  },
+  {
+   "id": "foret",
+   "at": "Mais pendant qu'on rêve"
+  },
+  {
+   "id": "gare",
+   "at": "Elle nous a appris"
+  },
+  {
+   "id": "rosee",
+   "at": "Regarde autour de toi"
+  },
+  {
+   "id": "chemin",
+   "at": "Tu es vivant"
+  },
+  {
+   "id": "lumiere",
+   "at": "Alors qu'est-ce qui fait"
+  },
+  {
+   "id": "tasse",
+   "at": "Laver une tasse"
+  },
+  {
+   "id": "barreaux",
+   "at": "Mais quand tu le fais"
+  },
+  {
+   "id": "orage",
+   "at": "Attention ce n'est pas"
+  },
+  {
+   "id": "pluie",
+   "at": "Mais là où tu peux agir"
+  },
+  {
+   "id": "fleur",
+   "at": "Le paradis n'est pas un lieu"
+  },
+  {
+   "id": "cafe",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "horloge",
+   "at": "Ne remets pas ta joie"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi où cherches-tu"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Un ailleurs. Un plus tard.",
+   "at": "on nous parle d'un ailleurs"
+  },
+  {
+   "t": "Les vacances. La retraite. Le jour où…",
+   "at": "Les vacances"
+  },
+  {
+   "t": "La vie, elle, se passe ici.",
+   "at": "la vie elle se passe ici",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Nos journées comme une salle d'attente",
+   "at": "comme une salle d'attente"
+  },
+  {
+   "t": "Tu es vivant. Maintenant.",
+   "at": "Tu es vivant",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Paradis… ou enfer ?",
+   "at": "un paradis ou un enfer",
+   "size": 104
+  },
+  {
+   "t": "Pas le lieu.",
+   "at": "Pas le lieu",
+   "y": 470
+  },
+  {
+   "t": "La manière dont tu y es.",
+   "at": "La manière dont tu y es",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Une implication totale",
+   "at": "avec une implication totale"
+  },
+  {
+   "t": "À moitié… ailleurs.",
+   "at": "à moitié"
+  },
+  {
+   "t": "Ce n'est pas nier la souffrance.",
+   "at": "Ce n'est pas nier"
+  },
+  {
+   "t": "Quelle qualité de présence ?",
+   "at": "avec quelle qualité",
+   "gold": true,
+   "size": 96
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Un geste ordinaire, fait entièrement",
+   "at": "Et fais-le entièrement",
+   "gold": true
+  },
+  {
+   "t": "Sans être ailleurs.",
+   "at": "Sans être ailleurs"
+  },
+  {
+   "t": "Ce n'est pas une salle d'attente.",
+   "at": "Ce moment n'est pas",
+   "y": 470
+  },
+  {
+   "t": "C'est ta vie.",
+   "at": "C'est ta vie",
+   "y": 600,
+   "gold": true,
+   "size": 104
+  },
+  {
+   "t": "Où cherches-tu encore ton paradis ?",
+   "at": "où cherches-tu encore",
+   "size": 96
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · L'AILLEURS",
+   "at": "Mais pendant qu'on rêve",
+   "fin": "Regarde autour de toi"
+  },
+  {
+   "label": "II · ICI",
+   "at": "Regarde autour de toi",
+   "fin": "Alors qu'est-ce qui fait"
+  },
+  {
+   "label": "III · LA MANIÈRE D'Y ÊTRE",
+   "at": "Alors qu'est-ce qui fait",
+   "fin": "Imagine ta journée"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine ta journée",
+  "fin": "Le paradis n'est pas un lieu",
+  "centre": "Au centre ce que tu fais",
+  "anneaux": [
+   {
+    "t": "ce que tu fais",
+    "at": "Au centre ce que tu fais"
+   },
+   {
+    "t": "ta manière de le faire",
+    "at": "Autour ta manière"
+   },
+   {
+    "t": "ce que tu deviens",
+    "at": "Et tout autour"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Le paradis n'est pas un lieu à atteindre. C'est une manière…",
+  "at": "d'habiter",
+  "t": "d'habiter",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui attend trop de demain."
+}
