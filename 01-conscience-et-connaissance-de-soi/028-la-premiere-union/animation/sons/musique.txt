@@ -1,0 +1,4 @@
+Son « musique » créé par ElevenLabs (Eleven Music (/v1/music, instrumental)) le 2026-12-20, via sons.yml.
+Description : Calm intimate cinematic ambient piece: opens slightly restless and unresolved with two soft interlacing motifs, a low cello and a high airy piano, that drift apart, then gradually meet and settle into one warm sustained chord, like two hands joining, peaceful and tender, around 60 BPM, gentle swell in the middle, resolving into stillness, spacious reverb, no drums, no vocals
+Paramètres : {"music_length_ms": 48000, "force_instrumental": true}
+Licence : usage commercial couvert par la formule payante de John.

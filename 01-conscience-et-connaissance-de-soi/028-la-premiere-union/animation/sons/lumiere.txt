@@ -1,0 +1,4 @@
+Son « lumiere » créé par ElevenLabs (text to sound effects, modèle eleven_text_to_sound_v2) le 2026-12-20, via sons.yml.
+Description : Warm soft ambient hum of sunlight breaking through clouds, airy shimmering pad, very calm and uplifting
+Paramètres : {"model_id": "eleven_text_to_sound_v2", "prompt_influence": 0.5, "loop": false, "duration_seconds": 8.0}
+Licence : usage commercial couvert par la formule payante de John.
