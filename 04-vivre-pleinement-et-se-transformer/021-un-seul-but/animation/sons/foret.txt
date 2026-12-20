@@ -1,0 +1,4 @@
+Son « foret » créé par ElevenLabs (text to sound effects, modèle eleven_text_to_sound_v2) le 2026-12-19, via sons.yml.
+Description : Calm forest at morning after rain, soft dripping leaves, light breeze, a few distant gentle birds, sunlight and peace
+Paramètres : {"model_id": "eleven_text_to_sound_v2", "prompt_influence": 0.5, "loop": false, "duration_seconds": 15.0}
+Licence : usage commercial couvert par la formule payante de John.

@@ -1,0 +1,15 @@
+{
+  "musique": {"fichier": "sons/musique.mp3", "db": -29, "fondu_fin": 3},
+  "effets": [
+    {"fichier": "sons/vent-hiver.mp3", "debut": 0.0, "duree": 5.2, "db": -33, "fondu": 1.0},
+    {"fichier": "sons/givre.mp3", "debut": 4.6, "duree": 7.2, "db": -36, "fondu": 1.0, "fondu_debut": 0.6},
+    {"fichier": "sons/feu.mp3", "debut": 11.5, "duree": 4.4, "db": -33, "fondu": 1.0, "fondu_debut": 0.5},
+    {"fichier": "sons/allumage.mp3", "debut": 18.2, "duree": 4.0, "db": -30, "fondu": 1.2},
+    {"fichier": "sons/etincelles.mp3", "debut": 22.8, "duree": 3.0, "db": -32, "fondu": 1.0},
+    {"fichier": "sons/braises.mp3", "debut": 24.9, "duree": 6.4, "db": -34, "fondu": 1.0, "fondu_debut": 0.6},
+    {"fichier": "sons/givre.mp3", "debut": 31.0, "duree": 2.8, "db": -36, "fondu": 0.5, "fondu_debut": 0.4},
+    {"fichier": "sons/feu.mp3", "debut": 33.5, "duree": 3.4, "db": -33, "fondu": 0.8, "fondu_debut": 0.4},
+    {"fichier": "sons/aurore.mp3", "debut": 36.4, "duree": 6.5, "db": -36, "fondu": 1.5, "fondu_debut": 0.8},
+    {"fichier": "sons/cloche.mp3", "debut": 39.5, "duree": 3.4, "db": -28, "fondu": 1.5}
+  ]
+}

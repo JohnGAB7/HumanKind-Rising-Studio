@@ -1,0 +1,14 @@
+{
+  "musique": {"fichier": "sons/musique.mp3", "db": -29, "fondu_fin": 3},
+  "effets": [
+    {"fichier": "sons/orage.mp3", "debut": 0.0, "duree": 6.9, "db": -33, "fondu": 1.0},
+    {"fichier": "sons/nuit.mp3", "debut": 6.3, "duree": 5.7, "db": -36, "fondu": 1.0, "fondu_debut": 0.6},
+    {"fichier": "sons/riviere.mp3", "debut": 11.4, "duree": 9.3, "db": -35, "fondu": 1.0, "fondu_debut": 0.6},
+    {"fichier": "sons/liberation.mp3", "debut": 22.6, "duree": 4.0, "db": -30, "fondu": 1.2},
+    {"fichier": "sons/lumieres.mp3", "debut": 29.0, "duree": 3.0, "db": -32, "fondu": 1.0},
+    {"fichier": "sons/sommet.mp3", "debut": 30.4, "duree": 4.6, "db": -35, "fondu": 1.0, "fondu_debut": 0.7},
+    {"fichier": "sons/prairie.mp3", "debut": 34.4, "duree": 6.2, "db": -35, "fondu": 1.0, "fondu_debut": 0.6},
+    {"fichier": "sons/foret.mp3", "debut": 40.0, "duree": 14.7, "db": -35, "fondu": 2.0, "fondu_debut": 0.8},
+    {"fichier": "sons/cloche.mp3", "debut": 51.2, "duree": 3.5, "db": -28, "fondu": 1.5}
+  ]
+}

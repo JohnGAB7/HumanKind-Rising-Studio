@@ -1,0 +1,15 @@
+L'hiver arrive… <break time="0.4s" /> et ton humeur tombe avec les feuilles ? <break time="0.9s" />
+
+Dehors, <break time="0.2s" /> tout se négocie. <break time="0.4s" /> Pour changer ce qui t'entoure, <break time="0.2s" /> il te faut les autres, <break time="0.2s" /> du temps, <break time="0.2s" /> des compromis. <break time="0.9s" />
+
+Pour chauffer ta maison, <break time="0.2s" /> il te faut du bois. <break time="0.3s" /> Un chauffage. <break time="0.9s" />
+
+Mais pour être joyeux à l'intérieur… <break time="0.5s" /> il ne te faut que toi. <break time="1.0s" />
+
+Personne d'autre n'a la clé. <break time="0.4s" /> Et personne ne peut t'en empêcher. <break time="0.9s" />
+
+C'est le privilège d'être humain : <break time="0.3s" /> choisir comment tu es, <break time="0.2s" /> en dedans. <break time="0.9s" />
+
+Dehors, <break time="0.2s" /> l'hiver. <break time="0.4s" /> Dedans, <break time="0.2s" /> le feu. <break time="0.9s" />
+
+Envoie-la à quelqu'un qui a froid en ce moment.

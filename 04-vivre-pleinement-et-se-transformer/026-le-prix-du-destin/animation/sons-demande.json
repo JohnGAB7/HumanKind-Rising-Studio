@@ -1,0 +1,12 @@
+{
+  "musique": {"nom": "musique", "duree": 45, "texte": "Cinematic ambient piece about building one's own destiny: begins mysterious and still with soft low piano and a hazy pad, then a determined pulse slowly appears with gentle low strings, rising steadily with quiet resolve, opening into warm hopeful strings and bright piano toward the end, joyful but calm, around 70 BPM, spacious reverb, no drums, no vocals"},
+  "effets": [
+    {"nom": "carte", "duree": 6, "texte": "Old paper map unfolding softly on a wooden table, a small brass compass lid clicking open, quiet room"},
+    {"nom": "brume", "duree": 7, "texte": "Misty empty tree-lined alley at dawn, soft damp wind, very quiet, distant muffled ambience, mysterious"},
+    {"nom": "etincelle", "duree": 6, "texte": "A single spark crackling and fizzing as it travels, small bright sparkle sound moving upward, then stopping, delicate, cinematic"},
+    {"nom": "allumette", "duree": 4, "texte": "A match being struck and igniting with a strong crisp flare, then a soft steady flame"},
+    {"nom": "crete", "duree": 9, "texte": "Wind on a high grassy mountain ridge above the clouds, open and vast, soft steady gusts, serene"},
+    {"nom": "aube", "duree": 11, "texte": "Warm peaceful sunrise ambience, very soft airy breeze, a few distant gentle birds waking, hopeful and calm"},
+    {"nom": "cloche", "duree": 5, "texte": "Single soft warm meditation singing bowl strike with a long, gentle shimmering decay"}
+  ]
+}

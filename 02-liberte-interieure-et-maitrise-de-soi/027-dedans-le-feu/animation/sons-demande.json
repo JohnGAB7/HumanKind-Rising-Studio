@@ -1,0 +1,13 @@
+{
+  "musique": {"nom": "musique", "duree": 44, "texte": "Warm intimate cinematic ambient piece for a winter evening: starts cool and sparse with soft high piano notes and airy pads, then gradually warms with gentle cello and soft warm strings, like a fire slowly kindling inside, hopeful and cozy, around 60 BPM, a soft swell in the middle, resolving peacefully, spacious reverb, no drums, no vocals"},
+  "effets": [
+    {"nom": "vent-hiver", "duree": 5, "texte": "Cold late autumn wind over frosty fallen leaves, dry leaves rustling and skittering on the ground, chilly and quiet"},
+    {"nom": "givre", "duree": 7, "texte": "Quiet winter ambience heard from behind a frosted window, muffled cold wind outside, faint crackle of ice, still and calm"},
+    {"nom": "feu", "duree": 5, "texte": "Cozy wood fire crackling in a fireplace, soft pops and gentle flames, warm and close"},
+    {"nom": "allumage", "duree": 4, "texte": "A tiny ember glowing then softly igniting into a gentle flame, soft whoosh and warm crackle, intimate, cinematic"},
+    {"nom": "etincelles", "duree": 3, "texte": "Soft rising sparks from a fire, delicate crackles and tiny shimmering sparkles floating upward"},
+    {"nom": "braises", "duree": 7, "texte": "Glowing embers softly crackling and hissing in a fireplace, warm, intimate, very calm"},
+    {"nom": "aurore", "duree": 7, "texte": "Vast silent arctic night under the northern lights, very soft airy hum, faint distant wind over snow, serene"},
+    {"nom": "cloche", "duree": 5, "texte": "Single soft warm meditation singing bowl strike with a long, gentle shimmering decay"}
+  ]
+}

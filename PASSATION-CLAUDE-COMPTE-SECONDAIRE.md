@@ -2,7 +2,30 @@
 
 **Préparée le 16/12/2026 par Claude (compte principal), à la demande de John.** Cette section est la seule à jour. Tout ce qui suit la ligne « Archive » date du 12/12 et est en partie dépassé (revue ChatGPT, fusion autonome) : en cas de contradiction, cette section, `ETAT-DU-PROJET.md` et `GUIDE-AUTOMATISATION-VIDEO.md` font foi.
 
+> **Règle de production (John, 20/12/2026, 8 h 16 ; valable pour toutes les créations de vidéos, tous les dépôts et toutes les IA ; DEC-115 d'Actu-Basics)** : deux publications par jour sur chaque chaîne, toute la semaine. Quand le stock suffit, **la production de nouvelles vidéos s'arrête** ; elle ne reprend, chaîne par chaîne, que lorsque le stock de vidéos prêtes (MP4 rendu, non publié) de la chaîne **descend à 10**. Avant de produire une vidéo, compter le stock. Le 20/12, le stock HumanKind Rising prêt est de 4 vidéos (021, 026, 027, 028, en attente de fusion) : il est sous 10, donc la production continue.
+
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
+
+### 028 « La première union » (20/12/2026)
+
+Enseignement de John du 20/12 (mains jointes contre l'anxiété). Source, voix off v1, légende et 5 visuels sur la branche `claude/028-production`. Mise de côté puis **production demandée par John le 20/12 à 8 h 07** ; publication conseillée début février (2 semaines après la 023).
+
+### Chaîne YouTube (20/12/2026)
+
+- **Chaîne YouTube** (créée par John le 20/12/2026) : https://www.youtube.com/@humankind.rising — rien n'y est publié automatiquement ; John décide s'il y met les vidéos (Shorts 9:16 compatibles).
+
+### ▶ 19/12/2026, 13 h 15 : 021, 026 et 027 rendues (compte principal)
+
+John a autorisé le 19/12 les voix ElevenLabs de la 021, de la 026 et de la 027. Les trois vidéos sont faites de bout en bout sur le gabarit 020 v2.2 (zone sûre, accroche lisible à t = 0, musique + bruitages ElevenLabs, -14 LUFS, contrôle qualité OK, h264 1080×1920 30 fps + AAC, décodage vérifié) :
+
+| Vidéo | Branche / PR | Durée | Remarque |
+|---|---|---|---|
+| 021 Un seul but | `claude/021-un-seul-but`, PR #9 | 54,7 s (voix 50,6 s) | au-dessus de la cible 30–45 s : le texte de 103 mots a été gardé pour ne pas regénérer la voix |
+| 026 Le prix du destin | `claude/026-production`, PR #24 | 43,6 s | visuel final remplacé par un ciel d'aube (l'image des dunes montrait deux minuscules silhouettes) |
+| 027 Dedans, le feu | `claude/027-production`, PR #25 | 42,9 s | — |
+
+**En attente** : validation de John (écoute) et son « fusionne » pour les PR #9, #24, #25. La transcription entend « En voilà » pour « Envoie-la » dans les trois voix (comme pour la 020, validée) : John vérifie à l'oreille.
+Piège noté : `fetch-images.yml` réécrit `candidats/credits.json` avec la seule dernière recherche ; après une recherche partielle, réunir à la main les crédits des visuels retenus.
 
 ### ▶ 19/12/2026, 12 h 50 : le compte principal a repris le travail (demande de John)
 
@@ -66,13 +89,17 @@ Le robot de publication du dépôt Actu-Basics dépose les vidéos prêtes **en 
 3. Si une recoupe de la 015 au format court est faite avant le 22/12, l'écrire ici : le robot redéposera la nouvelle version.
 4. Dire si John veut aussi ces vidéos sur la **page Facebook HumanKind Rising** et en Reel **Instagram humankind.rising** (le robot sait le faire pour Facebook). Décision : John.
 
-### Vidéos prêtes à publier (MP4 rendu) — mis à jour le 19/12, 13 h, par le compte principal
+### Vidéos prêtes à publier (MP4 rendu) — mis à jour le 19/12, 13 h 15, par le compte principal
 
-| Vidéo | Fichier (sur `master`) | Légende | Date et heure prévues |
+| Vidéo | Fichier (sur `master` après fusion) | Légende | Date et heure prévues |
 |---|---|---|---|
-| **020 Jamais seul (v2.2, 34 s)** | `01-conscience-et-connaissance-de-soi/020-jamais-seul/export/020-jamais-seul-avec-voix.mp4` | `01-conscience-et-connaissance-de-soi/020-jamais-seul/08-final-tiktok-caption.md` | dim. 20/12, 8 h |
+| **020 Jamais seul (v2.2, 34 s)** | `01-conscience-et-connaissance-de-soi/020-jamais-seul/export/020-jamais-seul-avec-voix.mp4` | `…/020-jamais-seul/08-final-tiktok-caption.md` | dim. 20/12, 8 h |
+| **021 Un seul but (54,7 s)** — à valider par John | `04-vivre-pleinement-et-se-transformer/021-un-seul-but/export/021-un-seul-but-avec-voix.mp4` | `…/021-un-seul-but/08-final-tiktok-caption.md` | jeu. 24/12, 8 h |
+| **026 Le prix du destin (43,6 s)** — à valider par John | `04-vivre-pleinement-et-se-transformer/026-le-prix-du-destin/export/026-le-prix-du-destin-avec-voix.mp4` | `…/026-le-prix-du-destin/08-final-tiktok-caption.md` | à placer par John (proposé : sam. 26/12, 8 h, avant la 018) |
+| **027 Dedans, le feu (42,9 s)** — à valider par John | `02-liberte-interieure-et-maitrise-de-soi/027-dedans-le-feu/export/027-dedans-le-feu-avec-voix.mp4` | `…/027-dedans-le-feu/08-final-tiktok-caption.md` | à placer par John (thème d'hiver : proposé lun. 28/12, 8 h) |
+| **028 La première union (46,7 s)** — PR #29, à valider par John | `01-conscience-et-connaissance-de-soi/028-la-premiere-union/export/028-la-premiere-union-avec-voix.mp4` | `…/028-la-premiere-union/08-final-tiktok-caption.md` | à placer par John (règle du 20/12 : deux par jour) |
 
-La 015 est publiée (19/12, 9 h 37) : elle sort du tableau.
+La 015 est publiée (19/12, 9 h 37) : elle sort du tableau. Les dates des 026 et 027 décaleraient la 018 et la 017 de quelques jours : décision de John.
 
 ### Vidéos à produire (texte seulement)
 
