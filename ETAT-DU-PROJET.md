@@ -78,6 +78,7 @@ Entièrement automatique depuis le 12/12/2026 : source de John → voix off écr
 
 ## 4. Où trouver quoi
 
+- **Chaîne YouTube** (créée par John le 20/12/2026) : https://www.youtube.com/@humankind.rising — rien n'y est publié automatiquement ; John décide s'il y met les vidéos (Shorts 9:16 compatibles).
 - Dossier d'une vidéo : `<grand thème>/<numéro-titre>/` — `00-source-reference.md` (source), `07-final-voiceover.md` (voix off), `animation/` (images, voix, animation), `export/` (MP4 final), `08-*legende*` (légende).
 - Catalogue des vidéos publiées et thèmes déjà traités : [`docs/CATALOGUE-TIKTOK.md`](./docs/CATALOGUE-TIKTOK.md).
 - Quand et comment publier : [`docs/GUIDE-PUBLICATION.md`](./docs/GUIDE-PUBLICATION.md).

@@ -4,6 +4,10 @@
 
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
 
+### Chaîne YouTube (20/12/2026)
+
+- **Chaîne YouTube** (créée par John le 20/12/2026) : https://www.youtube.com/@humankind.rising — rien n'y est publié automatiquement ; John décide s'il y met les vidéos (Shorts 9:16 compatibles).
+
 ### ▶ 19/12/2026, 13 h 15 : 021, 026 et 027 rendues (compte principal)
 
 John a autorisé le 19/12 les voix ElevenLabs de la 021, de la 026 et de la 027. Les trois vidéos sont faites de bout en bout sur le gabarit 020 v2.2 (zone sûre, accroche lisible à t = 0, musique + bruitages ElevenLabs, -14 LUFS, contrôle qualité OK, h264 1080×1920 30 fps + AAC, décodage vérifié) :
