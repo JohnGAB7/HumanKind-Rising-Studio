@@ -1,5 +1,7 @@
 # État du projet — à lire en premier (mis à jour le 19/12/2026)
 
+> **Règle de production (John, 20/12/2026, 8 h 16 ; valable pour toutes les créations de vidéos, tous les dépôts et toutes les IA ; DEC-115 d'Actu-Basics)** : deux publications par jour sur chaque chaîne, toute la semaine. Quand le stock suffit, **la production de nouvelles vidéos s'arrête** ; elle ne reprend, chaîne par chaîne, que lorsque le stock de vidéos prêtes (MP4 rendu, non publié) de la chaîne **descend à 10**. Avant de produire une vidéo, compter le stock. Le 20/12, le stock HumanKind Rising prêt est de 4 vidéos (021, 026, 027, 028, en attente de fusion) : il est sous 10, donc la production continue.
+
 > **19/12, 10 h 40** : l'autre IA reprend seule tout le travail jusqu'au 24/12/2026 à 14 h 15 (demande de John). Point complet en tête de la section 0 de `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`.
 
 > **19/12** : zone sûre TikTok, musique et bruitages ElevenLabs (plus de nappe synthétique), volume -14 LUFS et contrôle qualité automatique ajoutés au rendu (repris d'Actu-Basics, validé par John) ; partir de la 020 v2.1 pour toute nouvelle animation. Détail : `docs/AMELIORATIONS-DEPUIS-ACTU-BASICS.md`.
