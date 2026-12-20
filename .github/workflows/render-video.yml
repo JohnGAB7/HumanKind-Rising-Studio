@@ -14,9 +14,9 @@ on:
 permissions:
   contents: write
 
-# Un seul rendu à la fois par branche (évite deux dépôts de MP4 concurrents)
+# Un seul rendu à la fois par production et par branche (plusieurs épisodes peuvent être rendus en parallèle)
 concurrency:
-  group: render-${{ github.ref }}
+  group: render-${{ github.ref }}-${{ github.event.inputs.production || github.sha }}
   cancel-in-progress: true
 
 jobs:
@@ -122,5 +122,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$D"
           git commit -m "Rendu vidéo ${{ steps.prod.outputs.name }} [skip ci]" || exit 0
-          git pull --rebase origin ${{ github.ref_name }}
-          git push origin HEAD:${{ github.ref_name }}
+          for i in 1 2 3 4 5; do git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i * 7)); done
