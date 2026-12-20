@@ -84,12 +84,23 @@ jobs:
             ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name -of default=nw=1 "${{ steps.prod.outputs.name }}-avec-voix.mp4" | sed 's/^/avec-voix: /' >> controle.txt
           fi
 
+      - name: Version verticale 9:16 (format long seulement)
+        run: |
+          N="${{ steps.prod.outputs.name }}"
+          if [ -f "$N-titre.png" ] && [ -f "$N-avec-voix.mp4" ]; then
+            ffmpeg -v error -y -i "$N-avec-voix.mp4" -loop 1 -i "$N-titre.png" -filter_complex "[0:v]split=2[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=30:2,eq=brightness=-0.18:saturation=0.8[bg];[b]crop=1680:1080:120:0,scale=1080:694:flags=lanczos[fg];[bg][fg]overlay=0:613[m];[1:v]format=rgba[t];[m][t]overlay=0:0:enable='between(t,20,$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$N-avec-voix.mp4" | awk '{print $1-12}'))':shortest=1,format=yuv420p[v]" -map "[v]" -map 0:a -c:v libx264 -profile:v high -preset medium -crf 22 -c:a copy -movflags +faststart "$N-vertical.mp4"
+            ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of default=nw=1 "$N-vertical.mp4" | sed 's/^/vertical: /' >> controle.txt
+          else
+            echo "Pas de format long : pas de version verticale."
+          fi
+
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.prod.outputs.name }}-video
           path: |
             ${{ steps.prod.outputs.name }}.mp4
             ${{ steps.prod.outputs.name }}-avec-voix.mp4
+            ${{ steps.prod.outputs.name }}-vertical.mp4
             controle.txt
           retention-days: 30
 
@@ -100,6 +111,7 @@ jobs:
           # Consigne du 02/12/2026 : avec une voix off, livrer uniquement la version avec voix
           if [ -f "${{ steps.prod.outputs.name }}-avec-voix.mp4" ]; then
             mv "${{ steps.prod.outputs.name }}-avec-voix.mp4" "$D/"
+            [ -f "${{ steps.prod.outputs.name }}-vertical.mp4" ] && mv "${{ steps.prod.outputs.name }}-vertical.mp4" "$D/" || true
           else
             mv "${{ steps.prod.outputs.name }}.mp4" "$D/"
           fi

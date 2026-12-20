@@ -1,0 +1,236 @@
+{
+ "titre": "TA COLÈRE TE BRÛLE EN PREMIER",
+ "serie": "LE MODE D'EMPLOI INTÉRIEUR · ÉPISODE 2",
+ "hook": [
+  {
+   "t": "Combien de fois as-tu regretté",
+   "size": 100
+  },
+  {
+   "t": "une phrase dite en trois secondes ?",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "hook_fin": "dite en trois secondes",
+ "generique": "Autour de nous",
+ "images": [
+  {
+   "id": "allumette"
+  },
+  {
+   "id": "vagues",
+   "at": "Une porte qui claque"
+  },
+  {
+   "id": "ville",
+   "at": "Autour de nous"
+  },
+  {
+   "id": "flamme",
+   "at": "Mais ce qui se passe"
+  },
+  {
+   "id": "engrenages",
+   "at": "La colère ne t'arrive pas"
+  },
+  {
+   "id": "livre",
+   "at": "Parce que personne ne nous a donné"
+  },
+  {
+   "id": "racines",
+   "at": "Regarde de plus près"
+  },
+  {
+   "id": "corde",
+   "at": "Et chaque fois que tu réagis"
+  },
+  {
+   "id": "feu",
+   "at": "La colère semble tournée"
+  },
+  {
+   "id": "lac",
+   "at": "Répondre, c'est autre chose"
+  },
+  {
+   "id": "sentier",
+   "at": "Alors ton intelligence"
+  },
+  {
+   "id": "sommets",
+   "at": "Et c'est tout ce qu'on peut faire"
+  },
+  {
+   "id": "eau",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "plume",
+   "at": "Trois respirations"
+  },
+  {
+   "id": "braises",
+   "at": "Ce qui se fabrique peut"
+  },
+  {
+   "id": "jardin",
+   "at": "Personne ne peut décider"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi qui veux-tu"
+  }
+ ],
+ "textes": [
+  {
+   "t": "« Il m'a mis en colère. »",
+   "at": "On dit il m'a mis"
+  },
+  {
+   "t": "Qui décide, à l'intérieur ?",
+   "at": "qui devrait en décider",
+   "gold": true,
+   "size": 96
+  },
+  {
+   "t": "La colère ne t'arrive pas.",
+   "at": "La colère ne t'arrive pas",
+   "y": 470
+  },
+  {
+   "t": "Elle se fabrique en toi.",
+   "at": "Elle se fabrique en toi",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Tu l'aimes, cette colère ?",
+   "at": "tu l'aimes cette colère"
+  },
+  {
+   "t": "Une machine… sans mode d'emploi.",
+   "at": "On a reçu la machine"
+  },
+  {
+   "t": "C'est ta mémoire qui répond.",
+   "at": "C'est ta mémoire",
+   "gold": true,
+   "size": 96
+  },
+  {
+   "t": "Une laisse invisible.",
+   "at": "tu lui tends une laisse",
+   "size": 100
+  },
+  {
+   "t": "Elle brûle d'abord celui qui la porte.",
+   "at": "Mais c'est d'abord celui"
+  },
+  {
+   "t": "Répondre : agir maintenant, en conscience.",
+   "at": "C'est agir maintenant"
+  },
+  {
+   "t": "Pas la solution parfaite.",
+   "at": "Pas la solution parfaite",
+   "y": 470
+  },
+  {
+   "t": "Ta meilleure.",
+   "at": "Ta meilleure",
+   "y": 600,
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Ce qui est possible se fera.",
+   "at": "Ce qui est possible se fera"
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Respire. Trois fois. Lentement.",
+   "at": "respire trois fois",
+   "gold": true,
+   "size": 96
+  },
+  {
+   "t": "Ce n'est plus le passé qui parle.",
+   "at": "Mais c'est assez pour",
+   "y": 470
+  },
+  {
+   "t": "C'est toi.",
+   "at": "C'est toi",
+   "y": 600,
+   "gold": true,
+   "size": 104
+  },
+  {
+   "t": "Pas pour te retenir. Pour choisir.",
+   "at": "Pas pour te retenir"
+  },
+  {
+   "t": "Ce qui se comprend peut se transformer.",
+   "at": "Et ce qui se comprend"
+  },
+  {
+   "t": "À l'intérieur de toi, c'est ton royaume.",
+   "at": "Mais à l'intérieur de toi",
+   "gold": true
+  },
+  {
+   "t": "Qui tient les commandes ?",
+   "at": "qui veux-tu laisser",
+   "size": 104
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · CE QUI SE FABRIQUE EN TOI",
+   "at": "La colère ne t'arrive pas",
+   "fin": "Regarde de plus près"
+  },
+  {
+   "label": "II · LE PASSÉ QUI RÉPOND",
+   "at": "Regarde de plus près",
+   "fin": "Répondre, c'est autre chose"
+  },
+  {
+   "label": "III · RÉPONDRE",
+   "at": "Répondre, c'est autre chose",
+   "fin": "Imagine un instant"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine un instant",
+  "fin": "Entre l'étincelle",
+  "centre": "Imagine un instant",
+  "anneaux": [
+   {
+    "t": "tout ce qui se passe en toi",
+    "at": "de tout ce qui se passe"
+   },
+   {
+    "t": "la colère… ou la joie ?",
+    "at": "Choisirais-tu"
+   },
+   {
+    "t": "qui tient les commandes ?",
+    "at": "La question est qui tient"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Entre l'étincelle et l'incendie, il y a toujours…",
+  "at": "un espace",
+  "t": "un espace",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui en a besoin aujourd'hui."
+}

@@ -1,0 +1,219 @@
+{
+ "titre": "TU N'ES RIEN DE CE QUE TU POSSÈDES",
+ "serie": "QUI SUIS-JE ? · ÉPISODE 3",
+ "hook": [
+  {
+   "t": "Si l'on t'enlevait tout ce que tu possèdes…",
+   "size": 92
+  },
+  {
+   "t": "que resterait-il de toi ?",
+   "size": 110,
+   "gold": true
+  }
+ ],
+ "hook_fin": "que resterait-il de toi",
+ "generique": "Toute notre vie",
+ "images": [
+  {
+   "id": "piece"
+  },
+  {
+   "id": "objets",
+   "at": "Ta maison"
+  },
+  {
+   "id": "grenier",
+   "at": "Toute notre vie"
+  },
+  {
+   "id": "ble",
+   "at": "Regarde ton corps"
+  },
+  {
+   "id": "bibliotheque",
+   "at": "Ton mental c'est pareil"
+  },
+  {
+   "id": "pierres",
+   "at": "Un tas ça s'accumule"
+  },
+  {
+   "id": "voiture",
+   "at": "Ta voiture est à toi"
+  },
+  {
+   "id": "miroir",
+   "at": "Mais ton corps"
+  },
+  {
+   "id": "masque",
+   "at": "Alors on passe des années"
+  },
+  {
+   "id": "forteresse",
+   "at": "Et plus elle grossit"
+  },
+  {
+   "id": "horizon",
+   "at": "Les limites que tu ressens"
+  },
+  {
+   "id": "dunes",
+   "at": "Pense à ceci"
+  },
+  {
+   "id": "sablier",
+   "at": "Tout cela tu peux le tenir"
+  },
+  {
+   "id": "bougie",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "riviere",
+   "at": "Quand cette frontière"
+  },
+  {
+   "id": "ciel",
+   "at": "Et tu peux les traverser"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi qu'est-ce que"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Quelqu'un serait encore là.",
+   "at": "quelqu'un serait encore",
+   "gold": true,
+   "size": 96
+  },
+  {
+   "t": "Nous finissons par croire que nous sommes tout cela.",
+   "at": "nous finissons par croire",
+   "size": 76
+  },
+  {
+   "t": "Des milliers de repas, transformés en toi.",
+   "at": "Des milliers de repas"
+  },
+  {
+   "t": "Un tas n'a jamais été quelqu'un.",
+   "at": "Mais un tas",
+   "gold": true,
+   "size": 96
+  },
+  {
+   "t": "Ce que tu accumules peut être à toi.",
+   "at": "Ce que tu accumules peut",
+   "y": 470
+  },
+  {
+   "t": "Mais cela ne peut pas être toi.",
+   "at": "Mais cela ne peut pas",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Là, la frontière devient floue.",
+   "at": "Là la frontière"
+  },
+  {
+   "t": "Chaque perte devient une blessure.",
+   "at": "chaque perte devient"
+  },
+  {
+   "t": "Protéger une identité",
+   "at": "à protéger une identité",
+   "size": 96
+  },
+  {
+   "t": "Plus elle grossit, plus la vie semble petite.",
+   "at": "Et plus elle grossit"
+  },
+  {
+   "t": "Les limites de cette identité",
+   "at": "mais celles de cette identité",
+   "gold": true
+  },
+  {
+   "t": "Rien de cela ne t'appartient pour toujours.",
+   "at": "Mais rien de cela"
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Trois choses que je confonds avec moi",
+   "at": "Et nomme trois choses",
+   "gold": true
+  },
+  {
+   "t": "« Cela, je l'ai. Ce n'est pas moi. »",
+   "at": "Cela je l'ai",
+   "size": 96
+  },
+  {
+   "t": "Il reste seulement des situations.",
+   "at": "Il reste seulement"
+  },
+  {
+   "t": "… légèrement.",
+   "at": "légèrement",
+   "gold": true,
+   "size": 110
+  },
+  {
+   "t": "Que confonds-tu encore avec toi ?",
+   "at": "qu'est-ce que tu confonds",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · CE QUI S'ACCUMULE",
+   "at": "Regarde ton corps",
+   "fin": "Voilà la frontière"
+  },
+  {
+   "label": "II · LA FRONTIÈRE",
+   "at": "Voilà la frontière",
+   "fin": "Alors on passe des années"
+  },
+  {
+   "label": "III · PROTÉGER UN RÔLE",
+   "at": "Alors on passe des années",
+   "fin": "Pense à ceci"
+  }
+ ],
+ "rupture": {
+  "at": "Pense à ceci",
+  "fin": "Ce qui reste quand",
+  "centre": "Pense à ceci",
+  "anneaux": [
+   {
+    "t": "les mains vides",
+    "at": "Tu es arrivé ici"
+   },
+   {
+    "t": "tout passe par tes mains",
+    "at": "Entre les deux"
+   },
+   {
+    "t": "rien ne t'appartient pour toujours",
+    "at": "Mais rien de cela"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Ce qui reste, quand tout passe…",
+  "at": "c'est toi",
+  "t": "toi",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui porte trop lourd en ce moment."
+}

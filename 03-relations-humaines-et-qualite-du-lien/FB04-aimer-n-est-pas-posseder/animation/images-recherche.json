@@ -1,0 +1,87 @@
+[
+ {
+  "id": "rose",
+  "q": "red rose dark background",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "lettre",
+  "q": "old letter wax seal",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "cadenas",
+  "q": "love locks bridge",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "arbres",
+  "q": "two trees field sunset",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "puzzle",
+  "q": "puzzle pieces",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "jardin",
+  "q": "flower garden bloom",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "cage",
+  "q": "empty bird cage",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "sable",
+  "q": "sand dunes wind",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "fanee",
+  "q": "wilted flower",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "reflet",
+  "q": "lake reflection mountains",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "enlaces",
+  "q": "two trees intertwined",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "rayons",
+  "q": "sky clouds sunbeams",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "oiseau",
+  "q": "bird flying sky sunset",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "feuilles",
+  "q": "sunlight through leaves",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "bougies",
+  "q": "candles warm light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "pierre",
+  "q": "heart shaped stone",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ocean",
+  "q": "calm ocean horizon dawn",
+  "orientation": "horizontal"
+ }
+]

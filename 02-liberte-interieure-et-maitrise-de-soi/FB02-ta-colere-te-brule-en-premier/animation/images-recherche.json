@@ -1,0 +1,87 @@
+[
+ {
+  "id": "allumette",
+  "q": "burning match flame dark",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "vagues",
+  "q": "stormy sea waves crashing",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ville",
+  "q": "city traffic night lights",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "flamme",
+  "q": "candle flame dark calm",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "engrenages",
+  "q": "clock mechanism gears",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "livre",
+  "q": "old book pages closeup",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "racines",
+  "q": "old tree roots",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "corde",
+  "q": "rope knot close up",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "feu",
+  "q": "forest fire flames night",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "braises",
+  "q": "glowing embers ashes",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "lac",
+  "q": "calm lake mist morning",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "sentier",
+  "q": "forest path sunlight",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "sommets",
+  "q": "mountain peaks sunrise",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "eau",
+  "q": "calm water ripples",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "plume",
+  "q": "white feather",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "jardin",
+  "q": "garden sunlight flowers",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ocean",
+  "q": "calm ocean horizon dawn",
+  "orientation": "horizontal"
+ }
+]
