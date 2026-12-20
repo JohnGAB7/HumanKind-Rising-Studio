@@ -1,0 +1,7 @@
+{
+  "musique": {"fichier": "sons/musique.mp3", "db": -29, "fondu_fin": 4},
+  "effets": [
+    {"fichier": "sons/orage.mp3", "debut": 112.3, "duree": 8.0, "db": -34, "fondu": 1.5, "fondu_debut": 0.8},
+    {"fichier": "sons/cloche.mp3", "debut": 225.2, "duree": 4.8, "db": -28, "fondu": 1.5}
+  ]
+}

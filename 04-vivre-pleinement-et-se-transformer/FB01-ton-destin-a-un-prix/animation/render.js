@@ -10,7 +10,7 @@ const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf("--" + k); return i >= 0 ? args[i + 1] : d; };
 const FPS = +opt("fps", 30);
 const WORKERS = +opt("workers", 4);
-const OUT = path.resolve(opt("out", "013-eau-vive-et-stagnation.mp4"));
+const OUT = path.resolve(opt("out", "FB01-ton-destin-a-un-prix.mp4"));
 const PREVIEW = opt("preview", null);
 const ROOT = __dirname;
 const FRAMES = path.resolve(opt("frames-dir", path.join(ROOT, "frames")));
@@ -30,17 +30,17 @@ const server = http.createServer((req, res) => {
   fs.mkdirSync(FRAMES, { recursive: true });
 
   const open = async () => {
-    const page = await browser.newPage({ viewport: { width: 400, height: 700 } });
+    const page = await browser.newPage({ viewport: { width: 1000, height: 600 } });
     await page.goto(url);
     await page.evaluate(() => window.ready);
     return page;
   };
-  const grab = (page, t) => page.evaluate(async t => { await window.prepare(t); window.renderFrame(t); return document.getElementById("c").toDataURL("image/png"); }, t);
+  const grab = (page, t) => page.evaluate(async t => { await window.prepare(t); window.renderFrame(t); return document.getElementById("c").toDataURL("image/jpeg", 0.95); }, t);
   const save = (file, data) => fs.writeFileSync(file, Buffer.from(data.split(",")[1], "base64"));
 
   if (PREVIEW) {
     const page = await open();
-    for (const s of PREVIEW.split(",")) save(path.join(FRAMES, `preview-${s}.png`), await grab(page, +s));
+    for (const s of PREVIEW.split(",")) save(path.join(FRAMES, `preview-${s}.jpg`), await grab(page, +s));
     await browser.close(); server.close(); return;
   }
 
@@ -51,14 +51,14 @@ const server = http.createServer((req, res) => {
     const page = await open();
     while (next < total) {
       const i = next++;
-      save(path.join(FRAMES, String(i).padStart(5, "0") + ".png"), await grab(page, i / FPS));
+      save(path.join(FRAMES, String(i).padStart(5, "0") + ".jpg"), await grab(page, i / FPS));
       if (++done % 150 === 0) console.log(`${done}/${total} images`);
     }
   };
   await Promise.all(Array.from({ length: WORKERS }, work));
   await browser.close(); server.close();
 
-  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", String(FPS), "-i", path.join(FRAMES, "%05d.png"),
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", String(FPS), "-i", path.join(FRAMES, "%05d.jpg"),
     "-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "17", "-pix_fmt", "yuv420p",
     "-an", "-movflags", "+faststart", OUT], { stdio: "inherit" });
   console.log("MP4 :", OUT);
