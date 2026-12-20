@@ -1,0 +1,14 @@
+{
+  "musique": {"fichier": "sons/musique.mp3", "db": -29, "fondu_fin": 3},
+  "effets": [
+    {"fichier": "sons/tempete.mp3", "debut": 0.0, "duree": 7.0, "db": -33, "fondu": 1.2},
+    {"fichier": "sons/tempete.mp3", "debut": 6.0, "duree": 5.0, "db": -35, "fondu": 1.5, "fondu_debut": 1.0},
+    {"fichier": "sons/fusion.mp3", "debut": 11.6, "duree": 4.0, "db": -31, "fondu": 1.2, "fondu_debut": 0.3},
+    {"fichier": "sons/souffle.mp3", "debut": 16.0, "duree": 4.6, "db": -34, "fondu": 1.2, "fondu_debut": 0.5},
+    {"fichier": "sons/ciel.mp3", "debut": 20.4, "duree": 4.6, "db": -35, "fondu": 1.0, "fondu_debut": 0.8},
+    {"fichier": "sons/arbre.mp3", "debut": 24.6, "duree": 4.8, "db": -35, "fondu": 1.0, "fondu_debut": 0.6},
+    {"fichier": "sons/lumiere.mp3", "debut": 29.0, "duree": 8.0, "db": -36, "fondu": 1.2, "fondu_debut": 0.8},
+    {"fichier": "sons/lac.mp3", "debut": 37.5, "duree": 8.0, "db": -36, "fondu": 1.5, "fondu_debut": 1.0},
+    {"fichier": "sons/cloche.mp3", "debut": 43.3, "duree": 3.4, "db": -28, "fondu": 1.5}
+  ]
+}

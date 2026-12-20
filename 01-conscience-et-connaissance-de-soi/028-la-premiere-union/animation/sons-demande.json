@@ -1,0 +1,13 @@
+{
+  "musique": {"nom": "musique", "duree": 48, "texte": "Calm intimate cinematic ambient piece: opens slightly restless and unresolved with two soft interlacing motifs, a low cello and a high airy piano, that drift apart, then gradually meet and settle into one warm sustained chord, like two hands joining, peaceful and tender, around 60 BPM, gentle swell in the middle, resolving into stillness, spacious reverb, no drums, no vocals"},
+  "effets": [
+    {"nom": "tempete", "duree": 7, "texte": "Distant storm over an empty beach, gusting wind and rolling waves, restless but not violent, cinematic"},
+    {"nom": "fusion", "duree": 4, "texte": "Two soft airy tones slowly converging and merging into one warm luminous shimmer, gentle magical swell, cinematic"},
+    {"nom": "souffle", "duree": 5, "texte": "A single slow calm breath of warm air, soft airy hum settling into silence, meditative"},
+    {"nom": "ciel", "duree": 5, "texte": "Soft high breeze in an open sky, gentle airy wind, faint distant birds, serene and spacious"},
+    {"nom": "arbre", "duree": 5, "texte": "Gentle breeze through the leaves of a large old tree in a quiet meadow, soft rustling, calm afternoon"},
+    {"nom": "lumiere", "duree": 8, "texte": "Warm soft ambient hum of sunlight breaking through clouds, airy shimmering pad, very calm and uplifting"},
+    {"nom": "lac", "duree": 8, "texte": "Calm lake at sunset, tiny gentle ripples lapping softly on the shore, very peaceful, distant soft breeze"},
+    {"nom": "cloche", "duree": 5, "texte": "Single soft warm meditation singing bowl strike with a long, gentle shimmering decay"}
+  ]
+}
