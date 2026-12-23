@@ -2,6 +2,8 @@
 
 **Préparée le 16/12/2026 par Claude (compte principal), à la demande de John.** Cette section est la seule à jour. Tout ce qui suit la ligne « Archive » date du 12/12 et est en partie dépassé (revue ChatGPT, fusion autonome) : en cas de contradiction, cette section, `ETAT-DU-PROJET.md` et `GUIDE-AUTOMATISATION-VIDEO.md` font foi.
 
+> **▶ 24/12/2026 : tâches à reprendre pour l'autre IA** (demande de John du 23/12). Liste complète et priorisée : [issue #30](https://github.com/JohnGAB7/HumanKind-Rising-Studio/issues/30), copie dans [`docs/TACHES-A-REPRENDRE.md`](./docs/TACHES-A-REPRENDRE.md). En bref : ne pas programmer YouTube (le robot d'Actu-Basics le fait déjà) ; faire fusionner la PR #27 ; mettre à jour le catalogue ; compter le stock ; produire S02 « Ce que tu refuses te gouverne » ; finir 017, 018, 022 à 025 après le contrôle des doublons ; S01 pas avant la mi-janvier.
+
 > **Règle de production (John, 20/12/2026, 8 h 16 ; valable pour toutes les créations de vidéos, tous les dépôts et toutes les IA ; DEC-115 d'Actu-Basics)** : deux publications par jour sur chaque chaîne, toute la semaine. Quand le stock suffit, **la production de nouvelles vidéos s'arrête** ; elle ne reprend, chaîne par chaîne, que lorsque le stock de vidéos prêtes (MP4 rendu, non publié) de la chaîne **descend à 10**. Avant de produire une vidéo, compter le stock. Le 20/12, le stock HumanKind Rising prêt est de 4 vidéos (021, 026, 027, 028, en attente de fusion) : il est sous 10, donc la production continue.
 
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)

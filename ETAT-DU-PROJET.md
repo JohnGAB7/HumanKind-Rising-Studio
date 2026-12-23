@@ -1,5 +1,7 @@
 # État du projet — à lire en premier (mis à jour le 19/12/2026)
 
+> **▶ 24/12/2026 : tâches à reprendre pour l'autre IA** (demande de John du 23/12). Liste complète et priorisée : [issue #30](https://github.com/JohnGAB7/HumanKind-Rising-Studio/issues/30), copie dans [`docs/TACHES-A-REPRENDRE.md`](./docs/TACHES-A-REPRENDRE.md). En bref : ne pas programmer YouTube (le robot d'Actu-Basics le fait déjà) ; faire fusionner la PR #27 ; mettre à jour le catalogue ; compter le stock ; produire S02 « Ce que tu refuses te gouverne » ; finir 017, 018, 022 à 025 après le contrôle des doublons ; S01 pas avant la mi-janvier.
+
 > **Règle de production (John, 20/12/2026, 8 h 16 ; valable pour toutes les créations de vidéos, tous les dépôts et toutes les IA ; DEC-115 d'Actu-Basics)** : deux publications par jour sur chaque chaîne, toute la semaine. Quand le stock suffit, **la production de nouvelles vidéos s'arrête** ; elle ne reprend, chaîne par chaîne, que lorsque le stock de vidéos prêtes (MP4 rendu, non publié) de la chaîne **descend à 10**. Avant de produire une vidéo, compter le stock. Le 20/12, le stock HumanKind Rising prêt est de 4 vidéos (021, 026, 027, 028, en attente de fusion) : il est sous 10, donc la production continue.
 
 > **19/12, 10 h 40** : l'autre IA reprend seule tout le travail jusqu'au 24/12/2026 à 14 h 15 (demande de John). Point complet en tête de la section 0 de `PASSATION-CLAUDE-COMPTE-SECONDAIRE.md`.
