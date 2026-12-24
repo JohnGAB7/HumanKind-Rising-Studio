@@ -1,0 +1,226 @@
+{
+ "titre": "UNE RELATION PEUT ÉCHOUER, PAS TON AMOUR",
+ "serie": "AIMER SANS ENFERMER · ÉPISODE 8",
+ "hook": [
+  {
+   "t": "Il y a des relations",
+   "size": 100
+  },
+  {
+   "t": "qui se brisent sans bruit.",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "hook_fin": "qui se brisent sans bruit",
+ "generique": "Regardons les choses en face",
+ "images": [
+  {
+   "id": "fissure"
+  },
+  {
+   "id": "table",
+   "at": "Un frère à qui"
+  },
+  {
+   "id": "banc",
+   "at": "Un ami qui s'est éloigné"
+  },
+  {
+   "id": "fenetre",
+   "at": "Et quelque part en nous"
+  },
+  {
+   "id": "chemins",
+   "at": "Regardons les choses en face"
+  },
+  {
+   "id": "pont",
+   "at": "Car une relation"
+  },
+  {
+   "id": "tempete",
+   "at": "Et tout ce qui se fait"
+  },
+  {
+   "id": "bougie",
+   "at": "L'amour lui est d'une autre"
+  },
+  {
+   "id": "sac",
+   "at": "Alors d'où vient la souffrance"
+  },
+  {
+   "id": "fleur",
+   "at": "Ce n'est pas l'amour qui"
+  },
+  {
+   "id": "source",
+   "at": "Pourtant la douceur"
+  },
+  {
+   "id": "coeur",
+   "at": "Mais quand on les distingue"
+  },
+  {
+   "id": "sentier",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "musique",
+   "at": "Et chaque jour offre-toi"
+  },
+  {
+   "id": "aube",
+   "at": "Aimer ces tapes"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi quelle douceur"
+  }
+ ],
+ "textes": [
+  {
+   "t": "« J'ai échoué à aimer. »",
+   "at": "J'ai échoué à aimer",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Entre frères. Entre sœurs. Entre amis.",
+   "at": "Entre frères"
+  },
+  {
+   "t": "Parfois, ça ne marche pas.",
+   "at": "ça ne marche pas"
+  },
+  {
+   "t": "Pas forcément la faute de quelqu'un",
+   "at": "Ce n'est pas forcément"
+  },
+  {
+   "t": "Une relation se fait dans le monde.",
+   "at": "c'est quelque chose que l'on fait"
+  },
+  {
+   "t": "Elle peut réussir… ou échouer.",
+   "at": "peut réussir"
+  },
+  {
+   "t": "L'amour se vit en toi.",
+   "at": "C'est quelque chose que tu vis",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Personne ne peut le terminer à ta place.",
+   "at": "personne ne peut le terminer"
+  },
+  {
+   "t": "Une attente qu'on n'ose pas nommer",
+   "at": "Souvent d'une attente"
+  },
+  {
+   "t": "Personne ne peut porter ce poids.",
+   "at": "Mais aucun être humain"
+  },
+  {
+   "t": "Ce n'est pas l'amour qui l'a fait partir.",
+   "at": "Ce n'est pas l'amour qui",
+   "y": 470
+  },
+  {
+   "t": "C'est le fardeau.",
+   "at": "C'est le fardeau",
+   "y": 600,
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "La douceur de tes émotions est vitale.",
+   "at": "Elle est vitale"
+  },
+  {
+   "t": "Elle ne dépend de personne.",
+   "at": "Elle ne dépend de personne",
+   "gold": true
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Qu'attendais-tu de l'autre, que tu peux te donner ?",
+   "at": "Qu'est-ce que j'attendais",
+   "size": 76,
+   "gold": true
+  },
+  {
+   "t": "Un moment de douceur, chaque jour",
+   "at": "offre-toi un moment"
+  },
+  {
+   "t": "Aimer, c'est ta prérogative.",
+   "at": "Aimer ces tapes",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Ton amour reste à toi.",
+   "at": "ton amour reste à toi"
+  },
+  {
+   "t": "La relation peut enfin respirer.",
+   "at": "que la relation peut enfin"
+  },
+  {
+   "t": "Quelle douceur attends-tu encore ?",
+   "at": "quelle douceur attends-tu",
+   "size": 96
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · QUAND ÇA NE MARCHE PAS",
+   "at": "Regardons les choses en face",
+   "fin": "Car une relation"
+  },
+  {
+   "label": "II · DEUX NATURES",
+   "at": "Car une relation",
+   "fin": "Alors d'où vient la souffrance"
+  },
+  {
+   "label": "III · LE FARDEAU",
+   "at": "Alors d'où vient la souffrance",
+   "fin": "Imagine deux cercles"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine deux cercles",
+  "fin": "Mais quand on les distingue",
+  "centre": "Imagine deux cercles",
+  "anneaux": [
+   {
+    "t": "la relation : entre toi et l'autre",
+    "at": "Le premier c'est la relation"
+   },
+   {
+    "t": "l'amour : en toi",
+    "at": "Le second c'est l'amour"
+   },
+   {
+    "t": "c'est toi qui en décides",
+    "at": "Celui-là c'est toi"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Même une relation qui s'achève laisse ton cœur…",
+  "at": "intact",
+  "t": "intact",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui traverse une relation difficile."
+}

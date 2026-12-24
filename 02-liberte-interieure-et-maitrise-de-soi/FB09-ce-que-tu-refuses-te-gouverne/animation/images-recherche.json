@@ -1,0 +1,87 @@
+[
+ {
+  "id": "brise",
+  "q": "wheat field wind",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "epine",
+  "q": "thorn branch close up",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "rose",
+  "q": "rose thorns stem",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "balance",
+  "q": "old scale balance",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "nuages",
+  "q": "dark clouds sky",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "foret",
+  "q": "jungle trees canopy",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "singe",
+  "q": "monkey statue stone",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "labyrinthe",
+  "q": "maze aerial",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "mur",
+  "q": "old stone wall",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "vagues",
+  "q": "waves crashing rocks",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "echo",
+  "q": "canyon cliffs light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "lanterne",
+  "q": "lantern night glow",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "chemin",
+  "q": "mountain road winding",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "mains",
+  "q": "open hands light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "plage",
+  "q": "wave receding beach sand",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "pinceau",
+  "q": "paint brush canvas colors",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ocean",
+  "q": "calm ocean horizon dawn",
+  "orientation": "horizontal"
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "fissure",
+  "q": "cracked earth dry",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "table",
+  "q": "empty dining table chairs",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "banc",
+  "q": "empty bench park autumn",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "fenetre",
+  "q": "window rain evening",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "chemins",
+  "q": "two paths fork road",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "pont",
+  "q": "old stone bridge river",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "tempete",
+  "q": "storm sea lighthouse",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "bougie",
+  "q": "single candle dark",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "sac",
+  "q": "heavy stones pile",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "fleur",
+  "q": "flower bloom sunlight",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "source",
+  "q": "spring water forest stream",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "cercles",
+  "q": "water ripples two circles",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "coeur",
+  "q": "heart shaped leaf",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "sentier",
+  "q": "forest path sunlight",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "musique",
+  "q": "piano keys light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "aube",
+  "q": "sunrise meadow mist",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ocean",
+  "q": "calm ocean horizon dawn",
+  "orientation": "horizontal"
+ }
+]
