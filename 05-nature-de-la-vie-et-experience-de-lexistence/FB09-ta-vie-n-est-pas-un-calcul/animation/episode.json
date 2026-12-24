@@ -99,7 +99,7 @@
    "at": "Ta logique peut"
   },
   {
-   "id": "oiseaux",
+   "id": "ciel",
    "at": "Et toi quel est"
   }
  ],
@@ -119,8 +119,7 @@
   },
   {
    "t": "Il manque tout ce qui la rend vivante.",
-   "at": "Il manque tout",
-   "gold": true
+   "at": "Il manque tout"
   },
   {
    "t": "La logique construit les ponts.",
