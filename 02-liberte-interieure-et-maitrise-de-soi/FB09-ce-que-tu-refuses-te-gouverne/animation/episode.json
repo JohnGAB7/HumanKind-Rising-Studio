@@ -76,7 +76,7 @@
   },
   {
    "id": "ocean",
-   "at": "Et toi qu'es-tu en train"
+   "at": "train de refuser"
   }
  ],
  "textes": [
@@ -180,7 +180,7 @@
   },
   {
    "t": "Qu'es-tu en train de refuser ?",
-   "at": "qu'es-tu en train",
+   "at": "train de refuser",
    "size": 100
   }
  ],
