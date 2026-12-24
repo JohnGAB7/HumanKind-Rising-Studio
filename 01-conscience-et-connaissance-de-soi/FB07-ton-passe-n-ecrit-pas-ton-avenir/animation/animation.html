@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>HumanKind Rising — format long 16:9</title>
+<style>
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Regular.woff2) format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Montserrat"; src: url(fonts/Montserrat-Light.woff2) format("woff2"); font-weight: 300; }
+  html, body { margin: 0; background: #050b16; }
+  canvas { display: block; width: 960px; height: 540px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+// HumanKind Rising — modèle commun des épisodes longs (Facebook / YouTube), 1920×1080.
+// Tout le contenu vient de episode.json ; les temps viennent de voix-off-mots.json (repères = phrases de la voix).
+// Copié depuis outils/format-long/ (FB01 « Ton destin a un prix » en est le prototype).
+// episode.json :
+//  titre, serie (ligne sous le titre), hook: [{t, size, gold}], hook_fin (phrase), generique (phrase où le titre apparaît),
+//  images: [{id, at}] (chronologiques), textes: [{t, at, y?, size?, gold?, fin?}] (chronologiques),
+//  chapitres: [{label, at, fin}], rupture: {at, fin, centre, anneaux: [{t, at}]}, mot: {avant, at, t, fin}, appel (phrase finale).
+const W = 1920, H = 1080, CX = 960, CY = 540;
+const FORMAT = "long";
+const SAFE_ZONE = { x0: 96, x1: 1824, y0: 54, y1: 900 }, TX = 960, MAXW = 1560;
+let DURATION = 60;
+const C = { deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0], turq: [64, 200, 196], turqSoft: [120, 220, 214],
+  gold: [232, 200, 130], copper: [214, 138, 84], white: [248, 246, 240] };
+const cv = document.getElementById("c");
+const ctx = cv.getContext("2d");
+
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const ss = (a, b, t) => { const k = clamp((t - a) / (b - a)); return k * k * (3 - 2 * k); };
+const easeIO = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const env = (t, a, b, fi = 0.8, fo = 0.8) => ss(a, a + fi, t) * (1 - ss(b - fo, b, t));
+const rgba = (c, a) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${clamp(a)})`;
+const mix = (c1, c2, k) => [lerp(c1[0], c2[0], k), lerp(c1[1], c2[1], k), lerp(c1[2], c2[2], k)];
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+const R = rng(7);
+const dust = Array.from({ length: 160 }, () => ({ x: R() * W, y: R() * H, s: 0.6 + R() * 2.2, v: 5 + R() * 14, ph: R() * 6.28, a: 0.08 + R() * 0.28 }));
+const stars = Array.from({ length: 90 }, () => ({ a: R() * 6.283, r: R(), s: 1 + R() * 2.2, d: R() }));
+
+// ---------- repères : phrase de la voix → temps ----------
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter(Boolean);
+let TOK = [];   // [{w, start, end}] mot normalisé
+function buildTokens(mots) {
+  TOK = [];
+  mots.forEach(m => norm(m.w).forEach(w => TOK.push({ w, start: m.start, end: m.end })));
+}
+const ERREURS = [];
+function cue(phrase, from = 0) {   // renvoie [début, fin, index de fin]
+  const p = norm(phrase);
+  for (let k = p.length; k >= Math.min(2, p.length); k--) {
+    const q = p.slice(0, k);
+    for (let i = from; i <= TOK.length - q.length; i++) {
+      if (q.every((w, j) => TOK[i + j].w === w)) { const e = i + p.length - 1 < TOK.length ? i + Math.min(p.length, TOK.length - i) - 1 : TOK.length - 1; return [TOK[i].start, TOK[e].end, i]; }
+    }
+  }
+  ERREURS.push(phrase);
+  return [NaN, NaN, from];
+}
+
+// ---------- texte ----------
+function text(str, x, y, { font = "Cormorant", size = 88, style = "normal", weight = 400, color = C.white, alpha = 1, spacing = 0, rise = 0, glow = 18, backing = true, align = "center" } = {}) {
+  if (alpha <= 0.001) return;
+  ctx.save();
+  ctx.font = `${style} ${weight} ${size}px "${font}"`;
+  ctx.letterSpacing = spacing + "px";
+  ctx.textAlign = align; ctx.textBaseline = "middle";
+  if (backing) {
+    const w = ctx.measureText(str).width * 0.75 + size;
+    ctx.save(); ctx.translate(align === "left" ? x + w * 0.6 : x, y); ctx.scale(w / size, 1.1);
+    const vg = ctx.createRadialGradient(0, 0, 0, 0, 0, size);
+    vg.addColorStop(0, `rgba(4,10,22,${0.5 * alpha})`); vg.addColorStop(1, "rgba(4,10,22,0)");
+    ctx.fillStyle = vg; ctx.fillRect(-size, -size, size * 2, size * 2); ctx.restore();
+  }
+  ctx.shadowColor = "rgba(0,0,0,0.65)"; ctx.shadowBlur = glow;
+  ctx.fillStyle = rgba(color, alpha);
+  ctx.fillText(str, x + (align === "center" ? spacing / 2 : 0), y + (1 - alpha) * rise);
+  ctx.restore();
+}
+function fit(parts, size, style, font = "Cormorant") {
+  const m = () => { ctx.save(); ctx.font = `${style} 400 ${size}px "${font}"`;
+    const w = parts.map(p => ctx.measureText(p).width), s = ctx.measureText(" ").width; ctx.restore();
+    return [w, s, w.reduce((a, b) => a + b, 0) + s * (parts.length - 1)]; };
+  let r = m(); if (r[2] > MAXW) { size = Math.floor(size * MAXW / r[2]); r = m(); }
+  return [size, ...r];
+}
+function words(str, y, t, t0, t1, opts = {}) {
+  const parts = str.split(" ");
+  const [size, widths, sp, total] = fit(parts, opts.size || 84, opts.style || "italic");
+  let xx = TX - total / 2;
+  const out = 1 - ss(t1 - 0.6, t1, t);
+  const step = opts.step ?? 0.14;
+  parts.forEach((p, i) => {
+    const a = ss(t0 + i * step, t0 + i * step + 0.5, t) * out;
+    text(p, xx + widths[i] / 2, y, { style: "italic", ...opts, size, alpha: a, rise: 16 });
+    xx += widths[i] + sp;
+  });
+}
+
+// ---------- scènes construites depuis episode.json ----------
+let EP = {}, STILLS = [], TEXTS = [], CHAP = [], HOOK = [], HOOK_OUT = 9, GEN = null, RUP = null, MOT = null, CTA = [0, 0, 0], CTA_OUT = [0, 0], SIG = 0, APPEL = null;
+const IMG = {};
+function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
+const MOVES = [[[1.04, 1.16], [-30, 30], [0, 0]], [[1.16, 1.04], [0, 0], [20, -20]], [[1.05, 1.17], [30, -30], [0, 0]], [[1.14, 1.04], [0, 0], [-20, 20]]];
+
+function build(ep, mots) {
+  EP = ep; buildTokens(mots);
+  const vEnd = mots[mots.length - 1].end;
+  DURATION = Math.ceil((vEnd + 6.2) * 10) / 10;
+  // accroche : chaque mot s'allume quand il est dit
+  let k = 0;
+  HOOK = ep.hook.map(l => ({ ...l, parts: l.t.split(" ").map(w => { const n = norm(w); let tt = null;
+    if (n.length) { for (; k < TOK.length; k++) if (TOK[k].w === n[0]) { tt = TOK[k].start; k++; break; } }
+    return [w, tt]; }) }));
+  HOOK.forEach(l => { let last = 0; l.parts.forEach(p => { if (p[1] == null) p[1] = last; last = p[1]; }); });
+  HOOK_OUT = cue(ep.hook_fin)[1] + 0.3;
+  if (ep.generique) { const g = cue(ep.generique)[0]; GEN = [g - 1.4, g + 3.8]; }
+  // images
+  let from = 0;
+  const starts = ep.images.map((im, i) => { if (i === 0) return -0.6; const c = cue(im.at, from); from = c[2]; return c[0] - 0.5; });
+  STILLS = ep.images.map((im, i) => { const mv = MOVES[i % 4];
+    return { id: im.id, a: starts[i], b: i + 1 < starts.length ? starts[i + 1] + 1.0 : 9999, fi: i ? 1.0 : 0.01, fo: i + 1 < starts.length ? 1.0 : 0.01,
+      z: i ? mv[0] : [1.30, 1.06], dx: mv[1], dy: mv[2], ease: i ? null : "out" }; });
+  // textes
+  from = 0;
+  TEXTS = ep.textes.map(tx => { const c = cue(tx.at, from); from = c[2]; return { ...tx, t0: c[0] }; });
+  TEXTS.forEach((tx, i) => {
+    if (tx.fin) tx.t1 = cue(tx.fin, 0)[0] - 0.2;
+    else { const nx = TEXTS.slice(i + 1).find(o => (o.y ?? 540) === (tx.y ?? 540) || !o.y || !tx.y); tx.t1 = Math.min(nx ? nx.t0 - 0.15 : tx.t0 + 6, tx.t0 + 7.5); }
+  });
+  CHAP = (ep.chapitres || []).map(c => [c.label, cue(c.at)[0], cue(c.fin)[0] - 0.3]);
+  if (ep.rupture) { const r = ep.rupture; RUP = { a: cue(r.at)[0] - 0.4, b: cue(r.fin)[0] - 0.2, c: cue(r.centre)[0],
+    rings: r.anneaux.map(o => ({ t: o.t, at: cue(o.at)[0] })) }; }
+  if (ep.mot) { const m = ep.mot; MOT = { avant: m.avant, ta: cue(m.avant)[0], tw: cue(m.at, cue(m.avant)[2])[0], b: cue(m.fin)[0] - 0.2, t: m.t }; }
+  // un texte ne chevauche jamais le générique, la rupture ni le mot seul
+  const blocs = [GEN, RUP && [RUP.a, RUP.b], MOT && [MOT.ta - 0.3, MOT.b]].filter(Boolean);
+  TEXTS = TEXTS.filter(tx => {
+    for (const [a, b] of blocs) {
+      if (tx.t0 < a && tx.t1 > a - 0.1) tx.t1 = a - 0.1;
+      else if (tx.t0 >= a && tx.t0 < b) { tx.t0 = b + 0.1; }
+    }
+    return tx.t1 - tx.t0 >= 1.5;
+  });
+  const ap = cue(ep.appel); APPEL = { t: ep.appel_texte, t0: ap[0] };
+  CTA = [ap[0] + 2.8, ap[0] + 3.3, ap[0] + 3.8]; CTA_OUT = [vEnd + 1.0, vEnd + 1.6]; SIG = vEnd + 1.4;
+  if (ERREURS.length) throw new Error("Repères introuvables dans la voix : " + ERREURS.join(" | "));
+}
+
+const kOf = (s, t) => { const k = clamp((t - s.a) / (Math.min(s.b, DURATION) - s.a)); return s.ease === "out" ? 1 - Math.pow(1 - clamp(k * 2.2), 3) : easeIO(k); };
+function drawStills(t) {
+  let cover = 0;
+  STILLS.forEach(s => {
+    const al = env(t, s.a, s.b, s.fi, s.fo), im = IMG[s.id];
+    if (al <= 0 || !im) return;
+    const k = kOf(s, t);
+    ctx.save(); ctx.globalAlpha = al;
+    ctx.translate(CX + lerp(s.dx[0], s.dx[1], k), CY + lerp(s.dy[0], s.dy[1], k));
+    const z = lerp(s.z[0], s.z[1], k); ctx.scale(z, z);
+    ctx.drawImage(im, -W / 2, -H / 2, W, H);
+    ctx.restore(); cover = Math.max(cover, al);
+  });
+  ctx.fillStyle = rgba(C.night, 0.36 * cover); ctx.fillRect(0, 0, W, H);
+}
+function background() { const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, rgba(C.deep, 1)); g.addColorStop(1, rgba(C.night, 1)); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
+function drawDust(t, amount, gold = 0) {
+  dust.forEach(d => { const y = ((d.y - t * d.v) % H + H) % H, x = d.x + Math.sin(t * 0.4 + d.ph) * 14;
+    ctx.fillStyle = rgba(mix(C.white, C.gold, gold), d.a * (0.6 + 0.4 * Math.sin(t * 1.3 + d.ph)) * amount);
+    ctx.beginPath(); ctx.arc(x, y, d.s, 0, 6.283); ctx.fill(); });
+}
+function hook(t) {
+  const a = 1 - ss(HOOK_OUT, HOOK_OUT + 0.7, t);
+  if (a <= 0) return;
+  const g = ctx.createLinearGradient(0, 220, 0, 860);
+  g.addColorStop(0, "rgba(4,10,22,0)"); g.addColorStop(0.3, `rgba(4,10,22,${0.62 * a})`); g.addColorStop(0.7, `rgba(4,10,22,${0.62 * a})`); g.addColorStop(1, "rgba(4,10,22,0)");
+  ctx.fillStyle = g; ctx.fillRect(0, 220, W, 640);
+  const ys = HOOK.length === 1 ? [540] : HOOK.length === 2 ? [440, 650] : [380, 540, 700];
+  HOOK.forEach((l, li) => {
+    const [size, widths, sp, total] = fit(l.parts.map(p => p[0]), l.size || 96, "italic");
+    let xx = TX - total / 2;
+    l.parts.forEach(([w, t0], i) => { const on = ss(t0 - 0.05, t0 + 0.25, t);
+      text(w, xx + widths[i] / 2, ys[li], { size, style: "italic", color: mix(C.white, l.gold ? C.gold : C.white, on), alpha: (0.72 + 0.28 * on) * a, backing: false, glow: 24 });
+      xx += widths[i] + sp; });
+  });
+}
+const DOVE = new Image();
+const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
+function titleCard(t) {
+  if (!GEN) return;
+  const [a0, b0] = GEN, a = env(t, a0, b0, 0.9, 1.0);
+  if (a <= 0) return;
+  ctx.fillStyle = rgba(C.deep, 0.78 * a); ctx.fillRect(0, 0, W, H);
+  if (DOVE.complete && DOVE.naturalWidth) { const s = 110; ctx.save(); ctx.globalAlpha = a; ctx.shadowColor = rgba(C.gold, 0.5); ctx.shadowBlur = 30;
+    ctx.drawImage(DOVE, CX - s / 2, 300 - s / 2 + Math.sin(t * 1.1) * 4, s, s); ctx.restore(); }
+  let ts = 104;   // le titre tient dans 1 600 px, espacement des lettres compris
+  for (; ts > 56; ts -= 2) { ctx.save(); ctx.font = `normal 400 ${ts}px "Cormorant"`; ctx.letterSpacing = "12px"; const w = ctx.measureText(EP.titre).width; ctx.restore(); if (w <= 1600) break; }
+  text(EP.titre, CX, 470, { size: ts, spacing: 12, alpha: a * ss(a0 + 0.3, a0 + 1.3, t), rise: 14, glow: 24, backing: false });
+  ctx.save(); ctx.globalAlpha = a * ss(a0 + 0.9, a0 + 1.9, t); ctx.strokeStyle = rgba(C.gold, 0.8); ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.moveTo(CX - 180, 555); ctx.lineTo(CX + 180, 555); ctx.stroke(); ctx.restore();
+  text(EP.serie, CX, 620, { font: "Montserrat", weight: 300, size: 30, spacing: 10, color: C.gold, alpha: a * ss(a0 + 1.1, a0 + 2.1, t), backing: false });
+}
+function chapters(t) {
+  CHAP.forEach(([label, a, b]) => { const al = env(t, a, b, 1.0, 1.0); if (al <= 0) return;
+    text(label, 130, 110, { font: "Montserrat", weight: 300, size: 30, spacing: 8, color: C.gold, alpha: al, align: "left", glow: 14 });
+    ctx.save(); ctx.globalAlpha = al * 0.8; ctx.strokeStyle = rgba(C.gold, 0.8); ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(130, 140); ctx.lineTo(130 + 90 * ss(a, a + 1.4, t), 140); ctx.stroke(); ctx.restore(); });
+}
+// Rupture sur fond noir : un centre, puis des cercles qui s'élargissent (soi → les autres → le monde, ou toute progression)
+function sceneRupture(t) {
+  if (!RUP) return;
+  const a = env(t, RUP.a, RUP.b, 0.6, 0.9);
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, H);
+  ctx.globalCompositeOperation = "lighter";
+  const cy = 470, p = ss(RUP.c, RUP.c + 0.8, t), pulse = 1 + 0.08 * Math.sin(t * 3);
+  const g0 = ctx.createRadialGradient(CX, cy, 0, CX, cy, 70 * pulse);
+  g0.addColorStop(0, rgba(C.white, 0.95 * p)); g0.addColorStop(0.3, rgba(C.gold, 0.6 * p)); g0.addColorStop(1, rgba(C.gold, 0));
+  ctx.fillStyle = g0; ctx.beginPath(); ctx.arc(CX, cy, 70 * pulse, 0, 6.283); ctx.fill();
+  const radii = [170, 310, 420], cols = [C.turqSoft, C.gold, C.white];
+  RUP.rings.forEach((r, i) => { if (i === 0) return; const k = ss(r.at, r.at + 1.6, t); if (k <= 0) return;
+    ctx.strokeStyle = rgba(cols[i - 1], 0.7 * k); ctx.lineWidth = 2; ctx.shadowColor = rgba(cols[i - 1], 0.9); ctx.shadowBlur = 16;
+    ctx.beginPath(); ctx.arc(CX, cy, radii[i - 1] * easeIO(k), 0, 6.283); ctx.stroke(); ctx.shadowBlur = 0; });
+  const last = RUP.rings[RUP.rings.length - 1], km = ss(last.at + 1, last.at + 2.4, t);
+  if (km > 0) stars.forEach(s => { const r = 330 + s.r * 120, x = CX + Math.cos(s.a + t * 0.03) * r, y = cy + Math.sin(s.a + t * 0.03) * r * 0.9;
+    if (y > 880 || y < 70) return; ctx.fillStyle = rgba(C.white, (0.3 + 0.5 * s.d) * km); ctx.beginPath(); ctx.arc(x, y, s.s, 0, 6.283); ctx.fill(); });
+  ctx.restore();
+  const ly = [cy + 110, cy + 230, cy + 370], lc = [C.white, C.turqSoft, C.gold];
+  RUP.rings.forEach((r, i) => text(r.t, CX, ly[i] ?? cy + 370, { size: 46, style: "italic", color: lc[i] ?? C.gold, alpha: a * env(t, r.at, RUP.b, 0.5, 0.8), backing: false }));
+}
+function sceneMot(t) {
+  if (!MOT) return;
+  const a = env(t, MOT.ta - 0.3, MOT.b, 0.6, 1.0);
+  if (a <= 0) return;
+  ctx.fillStyle = rgba(C.black, a); ctx.fillRect(0, 0, W, H);
+  words(MOT.avant, 380, t, MOT.ta, MOT.b, { size: 58, backing: false });
+  const k = ss(MOT.tw - 0.1, MOT.tw + 0.7, t) * a;
+  const g = ctx.createRadialGradient(CX, 560, 0, CX, 560, 420);
+  g.addColorStop(0, rgba(C.gold, 0.22 * k)); g.addColorStop(1, rgba(C.gold, 0));
+  ctx.fillStyle = g; ctx.fillRect(0, 140, W, 840);
+  const [s] = fit([MOT.t], 200, "italic");
+  text(MOT.t, CX, 560, { size: s, style: "italic", color: C.gold, alpha: k * (1 - ss(MOT.b - 0.6, MOT.b, t)), rise: 20, glow: 30, backing: false, spacing: 6 });
+}
+function ctaIcons(t, y) {
+  [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]].forEach(([kind, label], i) => {
+    const al = ss(CTA[i], CTA[i] + 0.7, t) * (1 - ss(CTA_OUT[0], CTA_OUT[1], t)); if (al <= 0) return;
+    const x = TX + (i - 1) * 300, yy = y + (1 - al) * 16;
+    ctx.save(); ctx.translate(x, yy); ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.shadowColor = rgba(C.gold, al); ctx.shadowBlur = 16; ctx.strokeStyle = rgba(C.white, al); ctx.beginPath();
+    if (kind === "heart") { ctx.moveTo(0, 26); ctx.bezierCurveTo(-46, -6, -26, -40, 0, -16); ctx.bezierCurveTo(26, -40, 46, -6, 0, 26); }
+    else if (kind === "share") { ctx.moveTo(-24, 24); ctx.quadraticCurveTo(-20, -12, 20, -12); ctx.moveTo(8, -26); ctx.lineTo(24, -12); ctx.lineTo(8, 2); }
+    else { ctx.arc(0, 0, 30, 0, 6.283); ctx.moveTo(-14, 0); ctx.lineTo(14, 0); ctx.moveTo(0, -14); ctx.lineTo(0, 14); }
+    ctx.stroke(); ctx.restore();
+    text(label, x, yy + 72, { font: "Montserrat", weight: 300, size: 24, spacing: 6, color: C.gold, alpha: al });
+  });
+}
+function signature(t) {
+  const da = ss(SIG, SIG + 1.2, t);
+  if (da > 0 && DOVE.complete && DOVE.naturalWidth) { const s = 120 * lerp(0.9, 1, easeIO(da)), y = 400 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
+    ctx.save(); ctx.globalAlpha = da; ctx.shadowColor = rgba(C.gold, 0.55 * da); ctx.shadowBlur = 30; ctx.drawImage(DOVE, TX - s / 2, y - s / 2, s, s); ctx.restore(); }
+  text("HUMANKIND RISING", TX, 540, { font: "Montserrat", weight: 300, size: 52, spacing: 14, alpha: ss(SIG + 0.4, SIG + 1.3, t), rise: 14, glow: 20 });
+  text("POUR LA BEAUTÉ DE LA VIE", TX, 620, { font: "Montserrat", weight: 300, size: 28, spacing: 10, color: C.gold, alpha: ss(SIG + 0.8, SIG + 1.7, t), rise: 10 });
+}
+function lessons(t) {
+  hook(t);
+  TEXTS.forEach(tx => words(tx.t, tx.y ?? 540, t, tx.t0, tx.t1, { size: tx.size || 88, color: tx.gold ? C.gold : C.white }));
+  if (APPEL) words(APPEL.t, 330, t, APPEL.t0, CTA_OUT[1], { size: 72 });
+}
+function renderFrame(t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
+  background();
+  ctx.save(); const s = 1 + 0.01 * Math.sin(t * 0.35); ctx.translate(CX, CY); ctx.scale(s, s); ctx.translate(-CX, -CY);
+  drawStills(t); ctx.restore();
+  drawDust(t, 0.5, 0.6);
+  titleCard(t); chapters(t); sceneRupture(t); sceneMot(t); lessons(t);
+  const bk = ss(CTA[0] - 0.5, CTA[0] + 0.3, t); if (bk > 0) { ctx.fillStyle = rgba(C.night, 0.35 * bk); ctx.fillRect(0, 0, W, H); }
+  ctaIcons(t, 620); signature(t);
+  const vg = ctx.createRadialGradient(CX, CY, 520, CX, CY, 1150); vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.5)");
+  ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+}
+// Titre de la version verticale (1080×1920), posé au-dessus de la bande 16:9
+window.titreVertical = () => {
+  const c = document.createElement("canvas"); c.width = 1080; c.height = 1920; const x = c.getContext("2d");
+  x.textAlign = "center"; x.textBaseline = "middle"; x.shadowColor = "rgba(0,0,0,0.7)"; x.shadowBlur = 18;
+  let s = 66; x.font = `400 ${s}px "Cormorant"`; x.letterSpacing = "8px";
+  while (x.measureText(EP.titre).width > 780 && s > 30) { s -= 2; x.font = `400 ${s}px "Cormorant"`; }
+  x.fillStyle = "rgba(248,246,240,1)"; x.fillText(EP.titre, 490, 430);
+  x.strokeStyle = "rgba(232,200,130,0.85)"; x.lineWidth = 1.5; x.beginPath(); x.moveTo(380, 485); x.lineTo(600, 485); x.stroke();
+  x.font = '300 24px "Montserrat"'; x.letterSpacing = "7px"; x.fillStyle = "rgba(232,200,130,1)"; x.fillText(EP.serie, 490, 530);
+  return c.toDataURL("image/png");
+};
+window.renderFrame = renderFrame;
+window.FORMAT = FORMAT;
+window.SAFE_ZONE = SAFE_ZONE;
+window.prepare = async () => {};
+window.ready = Promise.all([fetch("episode.json").then(r => r.json()), fetch("voix-off-mots.json").then(r => r.json())])
+  .then(([ep, mots]) => { build(ep, mots); window.DURATION = DURATION; })
+  .then(() => doveReady)
+  .then(() => Promise.all([...new Set(STILLS.map(s => s.id))].map(async id => { IMG[id] = await loadImg(`visuels/${id}.jpg`); })))
+  .then(() => Promise.all([document.fonts.load('400 80px "Cormorant"'), document.fonts.load('italic 400 80px "Cormorant"'), document.fonts.load('300 40px "Montserrat"')]))
+  .then(() => { renderFrame(0); return true; });
+if (!location.search.includes("render")) {
+  const t0 = performance.now();
+  window.ready.then(() => { const loop = () => { renderFrame(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); }; loop(); });
+}
+</script>
+</body>
+</html>

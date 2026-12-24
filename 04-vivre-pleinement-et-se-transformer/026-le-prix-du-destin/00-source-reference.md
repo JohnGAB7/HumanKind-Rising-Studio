@@ -1,6 +1,6 @@
 # Source / référence reçue
 
-- Reçue de John le 19/12/2026 (texte anglais collé dans la conversation), comme nouvel enseignement ; intervenant non précisé
+- Reçue de John le 19/12/2026 (texte anglais collé dans la conversation), comme nouvel enseignement ; intervenant : Sadhguru (confirmé par John le 19/12/2026)
 - Statut des droits : on n'en reprend que les idées, jamais les formules
 
 ## Texte reçu (anglais)

@@ -1,0 +1,221 @@
+{
+ "titre": "AIMER N'EST PAS POSSÉDER",
+ "serie": "AIMER SANS ENFERMER · ÉPISODE 4",
+ "hook": [
+  {
+   "t": "Et si ce que tu appelles amour…",
+   "size": 100
+  },
+  {
+   "t": "était parfois une négociation ?",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "hook_fin": "était parfois une négociation",
+ "generique": "nous a appris à chercher",
+ "images": [
+  {
+   "id": "rose"
+  },
+  {
+   "id": "lettre",
+   "at": "Je t'aime si tu restes"
+  },
+  {
+   "id": "cadenas",
+   "at": "nous a appris à chercher"
+  },
+  {
+   "id": "fanee",
+   "at": "Puis la déception"
+  },
+  {
+   "id": "arbres",
+   "at": "Et si la bonne personne"
+  },
+  {
+   "id": "jardin",
+   "at": "Car quand tu mets ton cœur"
+  },
+  {
+   "id": "cage",
+   "at": "Le problème n'est pas l'amour"
+  },
+  {
+   "id": "sable",
+   "at": "Et ce qu'on serre trop fort"
+  },
+  {
+   "id": "reflet",
+   "at": "Alors la première question"
+  },
+  {
+   "id": "puzzle",
+   "at": "Chacun a ses manies"
+  },
+  {
+   "id": "enlaces",
+   "at": "Aimer ce n'est pas trouver"
+  },
+  {
+   "id": "oiseau",
+   "at": "L'amour véritable"
+  },
+  {
+   "id": "bougies",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "feuilles",
+   "at": "Observe simplement"
+  },
+  {
+   "id": "rayons",
+   "at": "L'amour n'est pas ce que tu reçois"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi qui pourrais-tu"
+  }
+ ],
+ "textes": [
+  {
+   "t": "« Je t'aime, si… »",
+   "at": "Je t'aime si tu restes",
+   "size": 110,
+   "gold": true
+  },
+  {
+   "t": "Mais on le vit souvent ainsi.",
+   "at": "Mais on le vit souvent"
+  },
+  {
+   "t": "La bonne personne",
+   "at": "chercher la bonne personne",
+   "size": 100
+  },
+  {
+   "t": "« Je me suis trompé de personne. »",
+   "at": "et on se dit"
+  },
+  {
+   "t": "Et si elle n'existait pas ?",
+   "at": "Et si la bonne personne",
+   "size": 96
+  },
+  {
+   "t": "Une libération.",
+   "at": "C'est une libération",
+   "gold": true,
+   "size": 104
+  },
+  {
+   "t": "Ce que vous en faites, ensemble.",
+   "at": "C'est ce que vous en faites",
+   "gold": true
+  },
+  {
+   "t": "Le problème n'est pas l'amour.",
+   "at": "Le problème n'est pas",
+   "y": 470
+  },
+  {
+   "t": "C'est le contrôle.",
+   "at": "C'est le contrôle",
+   "y": 600,
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Un contrat, des clauses, des dettes",
+   "at": "Il devient un contrat"
+  },
+  {
+   "t": "Ce qu'on serre trop fort, on l'étouffe.",
+   "at": "Et ce qu'on serre"
+  },
+  {
+   "t": "Suis-je quelqu'un avec qui il est bon d'être ?",
+   "at": "Suis-je moi quelqu'un",
+   "size": 80
+  },
+  {
+   "t": "Accorder vos deux imperfections",
+   "at": "C'est accepter d'accorder",
+   "gold": true
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Aimer sans rien attendre en retour",
+   "at": "aime quelqu'un sans rien",
+   "gold": true
+  },
+  {
+   "t": "Pas un merci. Pas un geste. Rien.",
+   "at": "Pas un merci"
+  },
+  {
+   "t": "La manière dont tu es",
+   "at": "C'est la manière dont tu es",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Personne ne peut te la prendre.",
+   "at": "Ni te la prendre"
+  },
+  {
+   "t": "Qui pourrais-tu aimer aujourd'hui ?",
+   "at": "qui pourrais-tu aimer",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · LA BONNE PERSONNE",
+   "at": "Et si la bonne personne",
+   "fin": "Le problème n'est pas l'amour"
+  },
+  {
+   "label": "II · LE CONTRÔLE",
+   "at": "Le problème n'est pas l'amour",
+   "fin": "Alors la première question"
+  },
+  {
+   "label": "III · COMMENCER PAR SOI",
+   "at": "Alors la première question",
+   "fin": "Regarde ce qui se passe"
+  }
+ ],
+ "rupture": {
+  "at": "Regarde ce qui se passe",
+  "fin": "L'amour véritable",
+  "centre": "Il commence en toi",
+  "anneaux": [
+   {
+    "t": "en toi",
+    "at": "Il commence en toi"
+   },
+   {
+    "t": "vers l'autre",
+    "at": "Il rejoint l'autre"
+   },
+   {
+    "t": "tout ce qui vit",
+    "at": "Et il déborde"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "L'amour véritable ne retient pas. Il…",
+  "at": "libère",
+  "t": "libère",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un que tu aimes."
+}

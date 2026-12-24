@@ -1,6 +1,6 @@
 # Voix off — 026 « Le prix du destin » (v1 du 19/12/2026, format court accrocheur)
 
-Adaptation originale HumanKind Rising d'un enseignement reçu de John. Ce n'est pas une citation. Chaîne automatique : écrite et relue par Claude, sans revue ChatGPT. Gabarit : 020 v2.2 (30–45 s, accroche lisible dès la 1re image, un seul appel).
+Inspiré d'un enseignement de Sadhguru, relu dans la vision HumanKind Rising. Ce n'est pas une citation. Chaîne automatique : écrite et relue par Claude, sans revue ChatGPT. Gabarit : 020 v2.2 (30–45 s, accroche lisible dès la 1re image, un seul appel).
 
 ## Texte v1 (proposé, voix non générée)
 

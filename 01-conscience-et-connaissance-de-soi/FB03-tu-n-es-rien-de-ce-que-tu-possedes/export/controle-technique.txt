@@ -1,0 +1,27 @@
+codec_name=h264
+codec_type=video
+width=1920
+height=1080
+pix_fmt=yuv420p
+r_frame_rate=30/1
+duration=212.200000
+Aucune piste audio : OK
+Son : 1 piste(s) sous la voix ; volume intégré : -14.4 LUFS
+avec-voix: codec_name=h264
+avec-voix: codec_type=video
+avec-voix: codec_name=aac
+avec-voix: codec_type=audio
+avec-voix: duration=212.200000
+vertical: codec_name=h264
+vertical: width=1080
+vertical: height=1920
+vertical: codec_name=aac
+vertical: duration=212.200000
+
+CONTRÔLE QUALITÉ — FB03-tu-n-es-rien-de-ce-que-tu-possedes
+
+INFO        Accroche lisible dès t = 0 : Si l'on t'enlevait que possèdes… que resterait-il de toi ?
+INFO        Durée de l'animation : 212,20 s
+INFO        Durée de la voix : 206,00 s
+
+RÉSULTAT : OK (0 avertissement(s))

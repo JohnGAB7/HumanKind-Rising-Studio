@@ -1,0 +1,92 @@
+[
+ {
+  "id": "piece",
+  "q": "empty room window light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "objets",
+  "q": "antique objects shelf",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "grenier",
+  "q": "attic old boxes",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ble",
+  "q": "wheat field golden",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "bibliotheque",
+  "q": "library bookshelves",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "pierres",
+  "q": "pile of stones",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "voiture",
+  "q": "vintage car road",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "miroir",
+  "q": "old mirror room",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "masque",
+  "q": "venetian mask",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "forteresse",
+  "q": "castle stone walls",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "horizon",
+  "q": "vast landscape horizon",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "dunes",
+  "q": "desert sand dunes",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "sablier",
+  "q": "hourglass sand",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "riviere",
+  "q": "river flowing stones",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "bougie",
+  "q": "candle evening calm",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ciel",
+  "q": "sky clouds sun rays",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "plume",
+  "q": "feather floating light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ocean",
+  "q": "calm ocean horizon dawn",
+  "orientation": "horizontal"
+ }
+]

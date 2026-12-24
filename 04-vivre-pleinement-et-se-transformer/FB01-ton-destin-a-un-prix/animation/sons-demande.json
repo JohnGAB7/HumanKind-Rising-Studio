@@ -1,0 +1,7 @@
+{
+  "musique": {"nom": "musique", "duree": 232, "texte": "Contemplative, hopeful cinematic ambient score for a reflective spoken-word film about destiny and effort: soft felt piano with sparse, warm notes over airy strings and a gentle low pad, slow tempo around 60 BPM, starting intimate and slightly melancholic, slowly gaining quiet determination and warmth in the middle, a soft luminous swell near the end, resolving peacefully, spacious reverb, steady and unobtrusive under a voice, no drums, no vocals"},
+  "effets": [
+    {"nom": "orage", "duree": 8, "texte": "Distant rolling thunder over a dark sea, low and soft, wind gusts, no rain close up"},
+    {"nom": "cloche", "duree": 5, "texte": "Single soft warm meditation singing bowl strike with a long, gentle shimmering decay"}
+  ]
+}

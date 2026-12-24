@@ -1,0 +1,87 @@
+[
+ {
+  "id": "brume",
+  "q": "foggy forest dark",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "bruit",
+  "q": "city lights blur night",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "labyrinthe",
+  "q": "maze aerial",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "livres",
+  "q": "old books shelf library",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "feuilles",
+  "q": "autumn leaves wind",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "collection",
+  "q": "jars shelf old",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "nuage",
+  "q": "single cloud blue sky",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ciel",
+  "q": "clear blue sky",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "vitre",
+  "q": "fogged window",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "lentille",
+  "q": "glass sphere landscape reflection",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "engrenages",
+  "q": "clock mechanism gears",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "tempete",
+  "q": "storm lightning sky",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "montagne",
+  "q": "mountain lake reflection calm",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "etoiles",
+  "q": "starry sky milky way",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "galet",
+  "q": "zen stones water",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "aube",
+  "q": "sunrise clouds sky",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ocean",
+  "q": "calm ocean horizon dawn",
+  "orientation": "horizontal"
+ }
+]

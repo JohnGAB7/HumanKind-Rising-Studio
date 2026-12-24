@@ -56,6 +56,9 @@ const fmt = t => t.toFixed(2).replace(".", ",") + " s";
   await page.goto(`http://127.0.0.1:${server.address().port}/animation.html?render`);
   await page.evaluate(() => window.ready);
   const duree = await page.evaluate(() => window.DURATION);
+  // Format long (16:9, Facebook / YouTube) : l'animation déclare sa zone sûre et FORMAT = "long".
+  const fmtAnim = await page.evaluate(() => ({ zone: window.SAFE_ZONE || null, long: window.FORMAT === "long" }));
+  if (fmtAnim.zone) Object.assign(SAFE, fmtAnim.zone);
   const hors = new Map();
   let premiere = [];
   for (let t = 0; t <= duree; t += 0.2) {
@@ -71,7 +74,7 @@ const fmt = t => t.toFixed(2).replace(".", ",") + " s";
     }
   }
   await browser.close(); server.close();
-  for (const m of hors.values()) bloquants.push(`Texte hors de la zone sûre TikTok (x ${SAFE.x0}–${SAFE.x1}, y ${SAFE.y0}–${SAFE.y1}) : ${m}`);
+  for (const m of hors.values()) bloquants.push(`Texte hors de la zone sûre${fmtAnim.long ? " 16:9" : " TikTok"} (x ${SAFE.x0}–${SAFE.x1}, y ${SAFE.y0}–${SAFE.y1}) : ${m}`);
   const lisible = premiere.filter(b => b.a >= 0.6 && b.size >= 50);
   if (lisible.length) infos.push(`Accroche lisible dès t = 0 : ${lisible.map(b => b.str).join(" ")}`);
   else avertissements.push("Aucun texte lisible en grand à t = 0 : la 1re image (miniature) doit montrer l'accroche.");
@@ -81,7 +84,7 @@ const fmt = t => t.toFixed(2).replace(".", ",") + " s";
   if (fs.existsSync(voix)) {
     const d = +execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", voix]).toString();
     infos.push(`Durée de la voix : ${fmt(d)}`);
-    if (d < 30 || d > 45) avertissements.push(`Voix de ${fmt(d)} : le format court accrocheur vise 30 à 45 s.`);
+    if (!fmtAnim.long && (d < 30 || d > 45)) avertissements.push(`Voix de ${fmt(d)} : le format court accrocheur vise 30 à 45 s.`);
     if (duree < d + 2) avertissements.push(`L'animation (${fmt(duree)}) finit moins de 2 s après la voix (${fmt(d)}).`);
   }
 

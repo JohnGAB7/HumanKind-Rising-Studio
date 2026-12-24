@@ -41,9 +41,10 @@ jobs:
           [ -f "$F" ] || { echo "Fichier introuvable : $F"; exit 1; }
           OUT="$DIR/animation/candidats"; mkdir -p "$OUT"; echo '[]' > "$OUT/credits.json"
           jq -c '.[]' "$F" | while read -r item; do
-            ID=$(jq -r .id <<<"$item"); Q=$(jq -r .q <<<"$item"); COL=$(jq -r '.colors // ""' <<<"$item")
+            ID=$(jq -r .id <<<"$item"); Q=$(jq -r .q <<<"$item"); COL=$(jq -r '.colors // ""' <<<"$item"); ORI=$(jq -r '.orientation // "vertical"' <<<"$item")
+            if [ "$ORI" = "horizontal" ]; then MIN="-d min_width=1920"; else MIN="-d min_height=1200"; fi
             RES=$(curl -sS -G "https://pixabay.com/api/" --data-urlencode "key=$PX_KEY" --data-urlencode "q=$Q" \
-              -d image_type=photo -d orientation=vertical -d safesearch=true -d per_page=12 -d min_height=1200 \
+              -d image_type=photo -d orientation=$ORI -d safesearch=true -d per_page=12 $MIN \
               ${COL:+--data-urlencode "colors=$COL"})
             # exclure les images avec des personnes
             echo "$RES" | jq -c '[.hits[] | select((.tags|test("\\b(people|person|woman|man|girl|boy|face|portrait|child|hand|hands)\\b"))|not)][:4] | to_entries[]' | while read -r h; do
