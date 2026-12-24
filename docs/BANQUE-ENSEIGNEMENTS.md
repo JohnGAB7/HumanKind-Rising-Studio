@@ -1,6 +1,6 @@
 # Banque d'enseignements — matière première HumanKind Rising
 
-Règle de John (21/12/2026) : les enseignements envoyés sont la matière première des vidéos. Avant toute production, vérifier qu'il n'y a pas de doublon (docs/CATALOGUE-TIKTOK.md, épisodes longs FB01 à FB07) et avancer sur des thèmes différents. Production seulement quand le stock publiable passe sous 10 vidéos. Format (règle de John du 24/12/2026) : chaque enseignement devient un épisode long 16:9 pour YouTube et Facebook, avec son équivalent vertical 9:16 pour TikTok et Instagram.
+Règle de John (21/12/2026) : les enseignements envoyés sont la matière première des vidéos. Avant toute production, vérifier qu'il n'y a pas de doublon (docs/CATALOGUE-TIKTOK.md, épisodes longs FB01 à FB07) et avancer sur des thèmes différents. Production seulement quand le stock publiable passe sous 10 vidéos. Format (règle de John du 24/12/2026) : chaque enseignement devient un épisode long 16:9 pour YouTube et Facebook, avec son équivalent vertical 9:16 pour TikTok et Instagram. Décision de John (24/12/2026) : Claude a le dernier mot sur l'organisation de ces publications (regroupements, ordre, espacement) pour éviter tout doublon.
 
 Provenance interne : enseignements de Sadhguru transmis par John, relus dans la vision HumanKind Rising. Jamais présentés comme citations ; aucune mention de source dans les légendes.
 
