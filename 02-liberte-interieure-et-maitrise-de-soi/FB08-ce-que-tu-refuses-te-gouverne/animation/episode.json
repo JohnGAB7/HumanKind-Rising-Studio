@@ -1,0 +1,263 @@
+{
+ "titre": "CE QUE TU REFUSES TE GOUVERNE",
+ "serie": "LE MODE D'EMPLOI INTÉRIEUR · ÉPISODE 8",
+ "hook": [
+  {
+   "t": "Ne pense surtout pas",
+   "size": 100
+  },
+  {
+   "t": "à un singe.",
+   "size": 120,
+   "gold": true
+  }
+ ],
+ "hook_fin": "Il est là n'est-ce pas",
+ "generique": "Tu viens de voir",
+ "images": [
+  {
+   "id": "singe"
+  },
+  {
+   "id": "jungle",
+   "at": "Tu viens de voir"
+  },
+  {
+   "id": "couloir",
+   "at": "Mais avec une peur"
+  },
+  {
+   "id": "table",
+   "at": "Regarde tes journées"
+  },
+  {
+   "id": "mur",
+   "at": "une lumière sur un mur"
+  },
+  {
+   "id": "banc",
+   "at": "Et il y a eu une remarque"
+  },
+  {
+   "id": "brise",
+   "at": "La joie passe"
+  },
+  {
+   "id": "epine",
+   "at": "La peine elle reste"
+  },
+  {
+   "id": "ballon",
+   "at": "Et repousser"
+  },
+  {
+   "id": "vague",
+   "at": "Et dès que tu relâches"
+  },
+  {
+   "id": "escalier",
+   "at": "Ce que tu refuses"
+  },
+  {
+   "id": "cles",
+   "at": "Tu croyais"
+  },
+  {
+   "id": "cactus",
+   "at": "Attention accueillir"
+  },
+  {
+   "id": "orage",
+   "at": "Ce que le monde"
+  },
+  {
+   "id": "porte",
+   "at": "Ce n'est pas un reproche"
+  },
+  {
+   "id": "ruisseau",
+   "at": "La liberté ne commence"
+  },
+  {
+   "id": "foret",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "cafe",
+   "at": "Puis reprends"
+  },
+  {
+   "id": "sentier",
+   "at": "Ta marche"
+  },
+  {
+   "id": "bougies",
+   "at": "Et si une douleur"
+  },
+  {
+   "id": "singe2",
+   "at": "Au fait"
+  },
+  {
+   "id": "brise",
+   "at": "Tu ne l'as pas chassé"
+  },
+  {
+   "id": "horizon",
+   "at": "Et toi qu'est-ce"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Une peur. Une humiliation. Un souvenir.",
+   "at": "Mais avec une peur"
+  },
+  {
+   "t": "Un rire. Une lumière. Une remarque.",
+   "at": "Il y a eu un repas"
+  },
+  {
+   "t": "Le soir, à quoi penses-tu ?",
+   "at": "Le soir à quoi",
+   "size": 100
+  },
+  {
+   "t": "La joie passe comme une brise.",
+   "at": "La joie passe",
+   "y": 470
+  },
+  {
+   "t": "La peine reste comme une épine.",
+   "at": "La peine elle reste",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Repousser, c'est encore tenir.",
+   "at": "Et repousser",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Un ballon sous l'eau",
+   "at": "Essaie de garder"
+  },
+  {
+   "t": "Ce que tu refuses de voir s'installe.",
+   "at": "Ce que tu refuses"
+  },
+  {
+   "t": "Tu lui as donné les clés.",
+   "at": "Tu lui as donné",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Accueillir n'est pas approuver.",
+   "at": "accueillir n'est pas",
+   "size": 100
+  },
+  {
+   "t": "Ce n'est pas ta faute si tu as mal.",
+   "at": "Et ce n'est pas ta faute"
+  },
+  {
+   "t": "Ce que le monde te lance…",
+   "at": "Ce que le monde",
+   "y": 470
+  },
+  {
+   "t": "et ce que tu en fais.",
+   "at": "Mais ce que tu en fais",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "C'est une porte.",
+   "at": "C'est une porte",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Ne la chasse pas. Ne la suis pas.",
+   "at": "ne la chasse pas"
+  },
+  {
+   "t": "« Je t'ai vue. »",
+   "at": "Je t'ai vue",
+   "gold": true,
+   "size": 120
+  },
+  {
+   "t": "Pour qu'elle cesse de commander",
+   "at": "Pour qu'elle cesse"
+  },
+  {
+   "t": "Trop lourd, seul ? Regarde-la à deux.",
+   "at": "Et si une douleur"
+  },
+  {
+   "t": "Au fait… le singe ?",
+   "at": "Au fait",
+   "size": 100
+  },
+  {
+   "t": "Tu as simplement vécu autre chose.",
+   "at": "Tu as simplement",
+   "gold": true
+  },
+  {
+   "t": "Qu'est-ce que tu repousses ?",
+   "at": "qu'est-ce que tu repousses",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · L'ÉPINE",
+   "at": "Regarde tes journées",
+   "fin": "Et repousser"
+  },
+  {
+   "label": "II · LE BALLON",
+   "at": "Et repousser",
+   "fin": "Attention accueillir"
+  },
+  {
+   "label": "III · LA PORTE",
+   "at": "Attention accueillir",
+   "fin": "Imagine une main"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine une main",
+  "fin": "La liberté ne commence",
+  "centre": "Imagine une main",
+  "anneaux": [
+   {
+    "t": "une épine",
+    "at": "sur une épine"
+   },
+   {
+    "t": "la main serre",
+    "at": "Plus elle serre"
+   },
+   {
+    "t": "la main s'ouvre",
+    "at": "Puis la main s'ouvre"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Elle commence quand tu n'as plus besoin de…",
+  "at": "fuir",
+  "t": "fuir",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui lutte en silence."
+}
