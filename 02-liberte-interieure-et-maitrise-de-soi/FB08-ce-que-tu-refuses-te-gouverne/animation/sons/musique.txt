@@ -1,4 +1,0 @@
-Son « musique » créé par ElevenLabs (Eleven Music (/v1/music, instrumental)) le 2026-12-20, via sons.yml.
-Description : Contemplative, hopeful cinematic ambient score for a reflective spoken-word film about destiny and effort: soft felt piano with sparse, warm notes over airy strings and a gentle low pad, slow tempo around 60 BPM, starting intimate and slightly melancholic, slowly gaining quiet determination and warmth in the middle, a soft luminous swell near the end, resolving peacefully, spacious reverb, steady and unobtrusive under a voice, no drums, no vocals
-Paramètres : {"music_length_ms": 232000, "force_instrumental": true}
-Licence : usage commercial couvert par la formule payante de John.

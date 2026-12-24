@@ -16,7 +16,7 @@ Conseils : miniature `FB09-miniature.jpg` ; sous-titres `FB09-ta-vie-n-est-pas-u
 
 ## YouTube (@humankind.rising)
 
-Titre : Ta vie n'est pas un calcul | La vie, ici, épisode 9
+Titre : Ta vie n'est pas un calcul | La vie, ici, épisode 10
 
 Description :
 Demain, au réveil, pense à ta vie de façon cent pour cent logique. Qu'est-ce qu'il en reste ?
