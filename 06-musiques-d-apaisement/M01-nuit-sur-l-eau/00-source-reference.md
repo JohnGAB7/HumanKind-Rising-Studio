@@ -13,3 +13,9 @@
 2. Licence : la formule Starter d'ElevenLabs autorise l'usage commercial en ligne mais interdit la distribution sur les plateformes de streaming musical ; les conditions ne citent pas YouTube. Creator lève cette interdiction.
 3. Variété : plusieurs mouvements différents, enchaînés en fondu, et non un extrait répété (règle YouTube sur le contenu répétitif).
 4. `outils/elevenlabs-sons.py` appelle encore le modèle par défaut quand « modele » n'est pas précisé. Eleven Music v1 sera retiré le 31/01/2027 : préciser `music_v2_5` partout avant cette date.
+
+## Série en pause (choix de John, 24/12/2026)
+
+- Aucune génération de musique longue sans une nouvelle demande de John.
+- Limites Eleven Music relevées le 24/12/2026 (elevenlabs.io/fr/eleven-music-model-specific-terms) : Starter 17 min générées par mois, Creator 62 min. Ce dépôt a utilisé environ 11 min du 19 au 24/12.
+- Pour reprendre : 3 h demandent environ 55 min de musique variée, donc la formule Creator (22 $ en mensuel).
