@@ -1,0 +1,256 @@
+{
+ "titre": "TA VIE N'EST PAS UN CALCUL",
+ "serie": "LA VIE, ICI · ÉPISODE 9",
+ "hook": [
+  {
+   "t": "Pense à ta vie…",
+   "size": 110
+  },
+  {
+   "t": "de façon cent pour cent logique.",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "hook_fin": "cent pour cent logique",
+ "generique": "Sur le papier",
+ "images": [
+  {
+   "id": "reveil"
+  },
+  {
+   "id": "lit",
+   "at": "Pas de lever"
+  },
+  {
+   "id": "couloir",
+   "at": "Juste les faits"
+  },
+  {
+   "id": "calcul",
+   "at": "Sur le papier"
+  },
+  {
+   "id": "pont",
+   "at": "La logique est un outil"
+  },
+  {
+   "id": "calendrier",
+   "at": "Mais elle sait compter"
+  },
+  {
+   "id": "partition",
+   "at": "Prends une chanson"
+  },
+  {
+   "id": "piano",
+   "at": "Tu peux mesurer"
+  },
+  {
+   "id": "vinyle",
+   "at": "Et tu n'auras toujours"
+  },
+  {
+   "id": "lettres",
+   "at": "Et l'amour"
+  },
+  {
+   "id": "route",
+   "at": "Les kilomètres"
+  },
+  {
+   "id": "ballons",
+   "at": "Pourtant, c'est peut-être"
+  },
+  {
+   "id": "jardin",
+   "at": "Souviens-toi"
+  },
+  {
+   "id": "etoiles",
+   "at": "Un ciel qui"
+  },
+  {
+   "id": "lampe",
+   "at": "Aucun de ces moments"
+  },
+  {
+   "id": "mur",
+   "at": "Imagine ta vie"
+  },
+  {
+   "id": "fenetre",
+   "at": "Les plus belles choses"
+  },
+  {
+   "id": "flaque",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "telephone",
+   "at": "Appelle quelqu'un"
+  },
+  {
+   "id": "pluie",
+   "at": "Et si en ce moment"
+  },
+  {
+   "id": "maison",
+   "at": "Ta logique peut"
+  },
+  {
+   "id": "oiseaux",
+   "at": "Et toi quel est"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Pas de lever de soleil. Pas d'oiseau.",
+   "at": "Pas de lever"
+  },
+  {
+   "t": "Juste les faits.",
+   "at": "Juste les faits",
+   "size": 100
+  },
+  {
+   "t": "Se lever. Manger. Travailler. Dormir.",
+   "at": "Se lever manger"
+  },
+  {
+   "t": "Il manque tout ce qui la rend vivante.",
+   "at": "Il manque tout",
+   "gold": true
+  },
+  {
+   "t": "La logique construit les ponts.",
+   "at": "Elle construit"
+  },
+  {
+   "t": "Elle sait compter les jours.",
+   "at": "Mais elle sait compter",
+   "y": 470
+  },
+  {
+   "t": "Pas dire ce qu'est un jour.",
+   "at": "Elle ne sait pas te dire",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Mesurer chaque note",
+   "at": "Tu peux mesurer"
+  },
+  {
+   "t": "…sans entendre la chanson.",
+   "at": "toujours pas entendu",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Et l'amour ?",
+   "at": "Et l'amour",
+   "size": 120
+  },
+  {
+   "t": "Aucun comptable ne signerait cela.",
+   "at": "Aucun comptable"
+  },
+  {
+   "t": "Ce que tu as vécu de plus beau",
+   "at": "ce que tu as vécu",
+   "gold": true
+  },
+  {
+   "t": "Un fou rire. Un ciel. Une petite main.",
+   "at": "Un fou rire"
+  },
+  {
+   "t": "Aucun n'était utile.",
+   "at": "Aucun de ces moments",
+   "y": 470
+  },
+  {
+   "t": "Et ce sont eux que tu gardes.",
+   "at": "Et ce sont eux",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Une chose qui ne sert à rien",
+   "at": "fais une chose qui"
+  },
+  {
+   "t": "Dix minutes. Sans but.",
+   "at": "Dix minutes",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Si tout paraît gris, parles-en.",
+   "at": "Et si en ce moment"
+  },
+  {
+   "t": "Ta logique tient la maison.",
+   "at": "Ta logique peut"
+  },
+  {
+   "t": "Toi, tu sais pourquoi il y fait bon.",
+   "at": "Toi tu le sais",
+   "gold": true
+  },
+  {
+   "t": "Ton plus beau moment inutile ?",
+   "at": "quel est le plus beau",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · L'OUTIL",
+   "at": "La logique est un outil",
+   "fin": "Prends une chanson"
+  },
+  {
+   "label": "II · LA CHANSON",
+   "at": "Prends une chanson",
+   "fin": "Et l'amour"
+  },
+  {
+   "label": "III · L'AMOUR",
+   "at": "Et l'amour",
+   "fin": "Imagine ta vie"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine ta vie comme",
+  "fin": "Les plus belles choses",
+  "centre": "Imagine ta vie comme",
+  "anneaux": [
+   {
+    "t": "ta vie",
+    "at": "Imagine ta vie comme"
+   },
+   {
+    "t": "les murs",
+    "at": "La logique en a"
+   },
+   {
+    "t": "la fenêtre",
+    "at": "Il lui faut une fenêtre"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Elles se laissent…",
+  "at": "vivre",
+  "t": "vivre",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui calcule tout."
+}
