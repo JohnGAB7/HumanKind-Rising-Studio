@@ -1,0 +1,4 @@
+Son « mer-nuit » créé par ElevenLabs (text to sound effects, modèle eleven_text_to_sound_v2) le 2026-12-24, via sons.yml.
+Description : Very calm sea at night, small slow waves lapping softly on a smooth shore, distant, dark and warm, no wind, no birds, no people, steady and soothing
+Paramètres : {"model_id": "eleven_text_to_sound_v2", "prompt_influence": 0.5, "loop": true, "duration_seconds": 30.0}
+Licence : usage commercial couvert par la formule payante de John.

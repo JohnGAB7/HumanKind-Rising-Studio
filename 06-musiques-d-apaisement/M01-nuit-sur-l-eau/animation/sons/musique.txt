@@ -1,0 +1,4 @@
+Son « musique » créé par ElevenLabs (Eleven Music (/v1/music, instrumental)) le 2026-12-24, via sons.yml.
+Description : Deep sleep ambient music, extremely calm and slow, around 50 BPM feel with no perceptible beat. Warm sustained strings and soft analog-style pads that breathe slowly like a sleeper's breath, very sparse felt piano notes with long silences between them, a faint distant wordless airy texture, deep gentle low register. Soft consonant harmony that drifts between two or three chords, no melody that asks for attention, no build-up, no climax, no sudden change, no percussion, no drums, no vocals, no bright high frequencies. Vast reverb, intimate, tender, like floating on a still sea at night under the stars. Even volume from start to end, begins and ends on the same soft sustained chord.
+Paramètres : {"music_length_ms": 180000, "force_instrumental": true, "model_id": "music_v2_5"}
+Licence : usage commercial couvert par la formule payante de John.
