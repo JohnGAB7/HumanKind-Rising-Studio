@@ -100,6 +100,7 @@ Le robot de publication du dépôt Actu-Basics dépose les vidéos prêtes **en 
 | **026 Le prix du destin (43,6 s)** — à valider par John | `04-vivre-pleinement-et-se-transformer/026-le-prix-du-destin/export/026-le-prix-du-destin-avec-voix.mp4` | `…/026-le-prix-du-destin/08-final-tiktok-caption.md` | à placer par John (proposé : sam. 26/12, 8 h, avant la 018) |
 | **027 Dedans, le feu (42,9 s)** — à valider par John | `02-liberte-interieure-et-maitrise-de-soi/027-dedans-le-feu/export/027-dedans-le-feu-avec-voix.mp4` | `…/027-dedans-le-feu/08-final-tiktok-caption.md` | à placer par John (thème d'hiver : proposé lun. 28/12, 8 h) |
 | **028 La première union (46,7 s)** — PR #29, à valider par John | `01-conscience-et-connaissance-de-soi/028-la-premiere-union/export/028-la-premiere-union-avec-voix.mp4` | `…/028-la-premiere-union/08-final-tiktok-caption.md` | à placer par John (règle du 20/12 : deux par jour) |
+| **FB08 Ce que tu refuses te gouverne (épisode long, 3 min 41)**, PR #32 | `02-liberte-interieure-et-maitrise-de-soi/FB08-ce-que-tu-refuses-te-gouverne/export/` : `…-avec-voix.mp4` (16:9) et `…-vertical.mp4` (9:16) | `texte-de-publication.md` du même dossier | proposé : dim. 27/12, après FB07 |
 
 La 015 est publiée (19/12, 9 h 37) : elle sort du tableau. Les dates des 026 et 027 décaleraient la 018 et la 017 de quelques jours : décision de John.
 

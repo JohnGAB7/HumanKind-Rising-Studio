@@ -7,7 +7,7 @@ Provenance interne : enseignements de Sadhguru transmis par John, relus dans la 
 | N° | Reçu le | Sujet | Statut doublon | Angle neuf retenu | Statut |
 |---|---|---|---|---|---|
 | S01 | 21/12/2026 | La relation se fait dans le monde, l'amour se vit en soi | Proche : FB04 « Aimer n'est pas posséder » (sortie cette semaine), amour sans attente 21/05, 13/05, 30/04, 27/09, 29/11 | Séparer relation et amour, élargi à toutes les relations (fratrie, parents, amis) : « Une relation peut échouer. Ton amour, non. » | En attente : pas avant mi-janvier |
-| S02 | 21/12/2026 | Ce que tu rejettes te gouverne (le singe), joie et souffrance sont ta fabrication, karma = responsabilité | Partiel : FB02 « Ta colère te brûle en premier », liberté intérieure face aux circonstances (7 vidéos) | Le mécanisme du rejet + expérience interactive du singe : « Ce que tu refuses te gouverne » | Texte écrit le 24/12 : FB08, format long, à valider par John |
+| S02 | 21/12/2026 | Ce que tu rejettes te gouverne (le singe), joie et souffrance sont ta fabrication, karma = responsabilité | Partiel : FB02 « Ta colère te brûle en premier », liberté intérieure face aux circonstances (7 vidéos) | Le mécanisme du rejet + expérience interactive du singe : « Ce que tu refuses te gouverne » | Utilisé : FB08 (format long), rendu le 24/12 |
 
 ## S01 — texte original (anglais, transmis par John le 21/12/2026)
 
