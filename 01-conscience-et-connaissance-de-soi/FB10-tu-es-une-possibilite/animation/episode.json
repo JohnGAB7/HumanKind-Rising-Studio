@@ -1,0 +1,241 @@
+{
+ "titre": "TU ES UNE POSSIBILITÉ",
+ "serie": "QUI SUIS-JE ? · ÉPISODE 10",
+ "hook": [
+  {
+   "t": "Une fleur de jasmin",
+   "size": 100
+  },
+  {
+   "t": "n'a jamais à se demander qui elle est.",
+   "size": 96,
+   "gold": true
+  }
+ ],
+ "hook_fin": "se demander qui elle est",
+ "generique": "La réponse est à la fois",
+ "images": [
+  {
+   "id": "jasmin"
+  },
+  {
+   "id": "bouton",
+   "at": "Elle s'ouvre"
+  },
+  {
+   "id": "fleurs",
+   "at": "Alors pourquoi chaque"
+  },
+  {
+   "id": "ciel",
+   "at": "La réponse est à la fois"
+  },
+  {
+   "id": "bouton",
+   "at": "Mais toi tu as cette"
+  },
+  {
+   "id": "mains",
+   "at": "Personne ne décide cela"
+  },
+  {
+   "id": "graine",
+   "at": "Car un être humain"
+  },
+  {
+   "id": "sentier",
+   "at": "Si tu explores"
+  },
+  {
+   "id": "forteresse",
+   "at": "On croit parfois"
+  },
+  {
+   "id": "cerfs",
+   "at": "Mais cela même les animaux"
+  },
+  {
+   "id": "horizon",
+   "at": "L'humanité commence là"
+  },
+  {
+   "id": "barbele",
+   "at": "Regarde le monde"
+  },
+  {
+   "id": "mur",
+   "at": "On cherche des solutions"
+  },
+  {
+   "id": "lumiere",
+   "at": "Pas une humanité qui se protège"
+  },
+  {
+   "id": "escalier",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "sommet",
+   "at": "Le jasmin ne décide pas"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi quel parfum"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Elle s'ouvre. Elle parfume.",
+   "at": "Elle s'ouvre"
+  },
+  {
+   "t": "Pourquoi pas ton humanité ?",
+   "at": "Alors pourquoi chaque",
+   "gold": true,
+   "size": 96
+  },
+  {
+   "t": "Un jasmin restera un jasmin.",
+   "at": "Un jasmin restera"
+  },
+  {
+   "t": "Perdre. Garder. Élever.",
+   "at": "tu peux perdre ton humanité",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Entre tes mains",
+   "at": "Tout cela est entre",
+   "size": 100
+  },
+  {
+   "t": "Une évolution en cours",
+   "at": "C'est une évolution"
+  },
+  {
+   "t": "Une possibilité.",
+   "at": "Une possibilité",
+   "gold": true,
+   "size": 104
+  },
+  {
+   "t": "Aucun jugement.",
+   "at": "Il n'y a là aucun"
+  },
+  {
+   "t": "Dans quelle direction je grandis ?",
+   "at": "dans quelle direction",
+   "gold": true
+  },
+  {
+   "t": "Se protéger. Défendre. Préserver.",
+   "at": "c'est se protéger"
+  },
+  {
+   "t": "Au-delà de sa propre personne",
+   "at": "au-delà des limites"
+  },
+  {
+   "t": "Pas une forteresse.",
+   "at": "L'humanité n'est pas une forteresse",
+   "y": 470
+  },
+  {
+   "t": "Une conscience sans frontières.",
+   "at": "C'est une conscience",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Plus de règles, plus de murs…",
+   "at": "plus de règles"
+  },
+  {
+   "t": "… ou plus d'humanité ?",
+   "at": "plus d'humanité",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Une humanité qui s'élargit",
+   "at": "Une humanité qui s'élargit"
+  },
+  {
+   "t": "La personne en face de toi",
+   "at": "Il commence dans la manière"
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Un geste au-delà de ton cercle",
+   "at": "fais un geste qui dépasse",
+   "gold": true
+  },
+  {
+   "t": "Pour quelqu'un que tu ne connais pas",
+   "at": "Pour quelqu'un que tu ne"
+  },
+  {
+   "t": "Tu peux décider du tien.",
+   "at": "Toi tu peux décider",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Une trace, comme un parfum",
+   "at": "tu laisses une trace"
+  },
+  {
+   "t": "Quel parfum veux-tu laisser ?",
+   "at": "quel parfum veux-tu",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · UNE POSSIBILITÉ",
+   "at": "Car un être humain",
+   "fin": "On croit parfois"
+  },
+  {
+   "label": "II · PLUS QU'UNE FORTERESSE",
+   "at": "On croit parfois",
+   "fin": "Regarde le monde"
+  },
+  {
+   "label": "III · LA RÉPONSE",
+   "at": "Regarde le monde",
+   "fin": "Imagine trois chemins"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine trois chemins",
+  "fin": "Tu n'es pas un destin",
+  "centre": "Imagine trois chemins",
+  "anneaux": [
+   {
+    "t": "perdre",
+    "at": "Le premier descend"
+   },
+   {
+    "t": "garder",
+    "at": "Le deuxième reste"
+   },
+   {
+    "t": "élever",
+    "at": "Le troisième monte"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Tu n'es pas un destin déjà écrit. Tu es…",
+  "at": "une possibilité",
+  "t": "une possibilité",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui rend le monde plus humain."
+}

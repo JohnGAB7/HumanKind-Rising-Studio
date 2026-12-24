@@ -1,6 +1,6 @@
 # Banque d'enseignements — matière première HumanKind Rising
 
-Règle de John (21/12/2026) : les enseignements envoyés sont la matière première des vidéos. Avant toute production, vérifier qu'il n'y a pas de doublon (docs/CATALOGUE-TIKTOK.md, épisodes longs FB01 à FB07) et avancer sur des thèmes différents. Production seulement quand le stock publiable passe sous 10 vidéos.
+Règle de John (21/12/2026) : les enseignements envoyés sont la matière première des vidéos. Avant toute production, vérifier qu'il n'y a pas de doublon (docs/CATALOGUE-TIKTOK.md, épisodes longs FB01 à FB07) et avancer sur des thèmes différents. Production seulement quand le stock publiable passe sous 10 vidéos. Format (règle de John du 24/12/2026) : chaque enseignement devient un épisode long 16:9 pour YouTube et Facebook, avec son équivalent vertical 9:16 pour TikTok et Instagram.
 
 Provenance interne : enseignements de Sadhguru transmis par John, relus dans la vision HumanKind Rising. Jamais présentés comme citations ; aucune mention de source dans les légendes.
 
@@ -8,7 +8,7 @@ Provenance interne : enseignements de Sadhguru transmis par John, relus dans la 
 |---|---|---|---|---|---|
 | S01 | 21/12/2026 | La relation se fait dans le monde, l'amour se vit en soi | Proche : FB04 « Aimer n'est pas posséder » (sortie cette semaine), amour sans attente 21/05, 13/05, 30/04, 27/09, 29/11 | Séparer relation et amour, élargi à toutes les relations (fratrie, parents, amis) : « Une relation peut échouer. Ton amour, non. » | Épisode long FB08 « Une relation peut échouer, pas ton amour » (choix de John du 24/12), à publier plusieurs semaines après FB04 |
 | S02 | 21/12/2026 | Ce que tu rejettes te gouverne (le singe), joie et souffrance sont ta fabrication, karma = responsabilité | Partiel : FB02 « Ta colère te brûle en premier », liberté intérieure face aux circonstances (7 vidéos) | Le mécanisme du rejet + expérience interactive du singe : « Ce que tu refuses te gouverne » | Épisode long FB09 « Ce que tu refuses te gouverne » (choix de John du 24/12) |
-| S03 | 24/12/2026 | Le jasmin et l'humanité : l'être humain est une possibilité (perdre, garder ou élever son humanité) ; l'humanité, conscience sans limites, réponse aux conflits | Partiel : 16/04 « plus d'humanité plutôt que plus de contrôle » ; grandir 27/03, 03/07, 01/10, 06/09 | La fleur ne choisit pas, l'humain si : « Tu es une possibilité » | Format à confirmer par John (proposé : épisode long, série Qui suis-je ?) |
+| S03 | 24/12/2026 | Le jasmin et l'humanité : l'être humain est une possibilité (perdre, garder ou élever son humanité) ; l'humanité, conscience sans limites, réponse aux conflits | Partiel : 16/04 « plus d'humanité plutôt que plus de contrôle » ; grandir 27/03, 03/07, 01/10, 06/09 | La fleur ne choisit pas, l'humain si : « Tu es une possibilité » | Épisode long FB10 « Tu es une possibilité » (série Qui suis-je ?) |
 
 ## S01 — texte original (anglais, transmis par John le 21/12/2026)
 
