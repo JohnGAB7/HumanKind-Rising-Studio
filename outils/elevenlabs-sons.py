@@ -1,7 +1,7 @@
 """Musique et bruitages ElevenLabs pour une production HumanKind Rising (repris d'Actu-Basics, outils/elevenlabs/sons.py).
 
 Entrée : <production>/animation/sons-demande.json
-  {"musique": {"nom": "musique", "texte": "...", "duree": 35},
+  {"musique": {"nom": "musique", "texte": "...", "duree": 35, "modele": "music_v2_5"},   ("modele" facultatif)
    "effets": [{"nom": "coeur", "texte": "...", "duree": 6, "boucle": false}]}
 Sortie : <production>/animation/sons/<nom>.mp3 + <nom>.txt (provenance). Un son déjà présent n'est pas recréé
 (pour ne pas dépenser deux fois les crédits) : supprimer le fichier pour le refaire.
@@ -41,8 +41,10 @@ def main(production: str) -> None:
     taches = []
     if demande.get("musique"):
         m = demande["musique"]
-        taches.append((m.get("nom", "musique"), m["texte"], "musique",
-                       {"prompt": m["texte"], "music_length_ms": int(float(m.get("duree", 30)) * 1000), "force_instrumental": True}))
+        corps = {"prompt": m["texte"], "music_length_ms": int(float(m.get("duree", 30)) * 1000), "force_instrumental": True}
+        if m.get("modele"):
+            corps["model_id"] = m["modele"]
+        taches.append((m.get("nom", "musique"), m["texte"], "musique", corps))
     for e in demande.get("effets", []):
         corps = {"text": e["texte"], "model_id": MODELE_SFX, "prompt_influence": 0.5, "loop": bool(e.get("boucle"))}
         if e.get("duree"):

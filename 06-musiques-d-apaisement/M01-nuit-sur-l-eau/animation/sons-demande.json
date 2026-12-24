@@ -1,0 +1,6 @@
+{
+  "musique": {"nom": "musique", "duree": 180, "modele": "music_v2_5", "texte": "Deep sleep ambient music, extremely calm and slow, around 50 BPM feel with no perceptible beat. Warm sustained strings and soft analog-style pads that breathe slowly like a sleeper's breath, very sparse felt piano notes with long silences between them, a faint distant wordless airy texture, deep gentle low register. Soft consonant harmony that drifts between two or three chords, no melody that asks for attention, no build-up, no climax, no sudden change, no percussion, no drums, no vocals, no bright high frequencies. Vast reverb, intimate, tender, like floating on a still sea at night under the stars. Even volume from start to end, begins and ends on the same soft sustained chord."},
+  "effets": [
+    {"nom": "mer-nuit", "duree": 30, "boucle": true, "texte": "Very calm sea at night, small slow waves lapping softly on a smooth shore, distant, dark and warm, no wind, no birds, no people, steady and soothing"}
+  ]
+}

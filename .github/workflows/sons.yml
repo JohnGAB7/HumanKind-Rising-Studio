@@ -52,4 +52,7 @@ jobs:
       - name: Relancer le rendu avec les sons
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run render-video.yml --ref ${{ github.ref_name }} -f production=${{ steps.prod.outputs.name }}
+        # Une musique longue (06-musiques-d-apaisement) n'a pas d'animation.html : rien à rendre ici.
+        run: |
+          [ -f "${{ steps.prod.outputs.dir }}/animation/animation.html" ] || { echo "Pas d'animation : pas de rendu."; exit 0; }
+          gh workflow run render-video.yml --ref ${{ github.ref_name }} -f production=${{ steps.prod.outputs.name }}
