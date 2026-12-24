@@ -1,0 +1,231 @@
+{
+ "titre": "CE QUE TU REFUSES TE GOUVERNE",
+ "serie": "LE MODE D'EMPLOI INTÉRIEUR · ÉPISODE 9",
+ "hook": [
+  {
+   "t": "Un compliment, tu l'oublies.",
+   "size": 100
+  },
+  {
+   "t": "Une critique te suit des semaines.",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "hook_fin": "pendant des semaines",
+ "generique": "Si tu fais le compte",
+ "images": [
+  {
+   "id": "brise"
+  },
+  {
+   "id": "epine",
+   "at": "La souffrance elle se plante"
+  },
+  {
+   "id": "balance",
+   "at": "Si tu fais le compte"
+  },
+  {
+   "id": "nuages",
+   "at": "Et pourtant ce sont"
+  },
+  {
+   "id": "foret",
+   "at": "Faisons une petite expérience"
+  },
+  {
+   "id": "singe",
+   "at": "ne pense pas à un singe"
+  },
+  {
+   "id": "labyrinthe",
+   "at": "C'est la nature du mental"
+  },
+  {
+   "id": "mur",
+   "at": "Et c'est ce qui se passe avec"
+  },
+  {
+   "id": "vagues",
+   "at": "Mais dans ce rejet"
+  },
+  {
+   "id": "lanterne",
+   "at": "Regarde de plus près"
+  },
+  {
+   "id": "echo",
+   "at": "Attention cela ne veut pas"
+  },
+  {
+   "id": "chemin",
+   "at": "C'est le vrai sens"
+  },
+  {
+   "id": "plage",
+   "at": "Alors, une proposition"
+  },
+  {
+   "id": "rose",
+   "at": "Tu verras ce que tu cesses"
+  },
+  {
+   "id": "pinceau",
+   "at": "Le monde ne te demande pas"
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi qu'es-tu en train"
+  }
+ ],
+ "textes": [
+  {
+   "t": "La joie passe comme une brise.",
+   "at": "La joie passe comme",
+   "y": 470
+  },
+  {
+   "t": "La souffrance reste comme une épine.",
+   "at": "La souffrance elle se plante",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Plus de joies que de peines…",
+   "at": "tes moments de joie"
+  },
+  {
+   "t": "Pourquoi ?",
+   "at": "Pourquoi",
+   "size": 120,
+   "gold": true
+  },
+  {
+   "t": "30 secondes : ne pense pas à un singe.",
+   "at": "Pendant les trente prochaines",
+   "size": 84
+  },
+  {
+   "t": "Plus tu essaies, plus il est là.",
+   "at": "Plus tu essaies",
+   "gold": true
+  },
+  {
+   "t": "« Je ne veux pas de ça. »",
+   "at": "Dès que tu lui dis"
+  },
+  {
+   "t": "On le rejette. On le repousse.",
+   "at": "on le rejette"
+  },
+  {
+   "t": "Ce que tu refuses ne disparaît pas.",
+   "at": "Ce que tu refuses",
+   "y": 470
+  },
+  {
+   "t": "Il s'installe.",
+   "at": "Il s'installe",
+   "y": 600,
+   "gold": true,
+   "size": 104
+  },
+  {
+   "t": "Pas dehors. En toi.",
+   "at": "Pas dehors",
+   "size": 100
+  },
+  {
+   "t": "Ta faute ? Non.",
+   "at": "Cela ne veut pas dire"
+  },
+  {
+   "t": "Ce que tu en fais : 100 % ton choix.",
+   "at": "Mais ce que tu en fais",
+   "gold": true
+  },
+  {
+   "t": "Le karma n'est pas une punition.",
+   "at": "Ce n'est pas une punition"
+  },
+  {
+   "t": "Ce que tu vis porte ta signature.",
+   "at": "ce que tu vis en ce moment",
+   "gold": true
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "« Je te vois. »",
+   "at": "Je te vois",
+   "gold": true,
+   "size": 110
+  },
+  {
+   "t": "Ce que tu cesses de combattre perd son pouvoir.",
+   "at": "ce que tu cesses de combattre",
+   "size": 80
+  },
+  {
+   "t": "C'est toi qui tiens le pinceau.",
+   "at": "c'est toi qui tiens",
+   "gold": true
+  },
+  {
+   "t": "L'épine, tu peux la retirer.",
+   "at": "Mais l'épine"
+  },
+  {
+   "t": "Qu'es-tu en train de refuser ?",
+   "at": "qu'es-tu en train",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · L'EXPÉRIENCE DU SINGE",
+   "at": "Faisons une petite expérience",
+   "fin": "Et c'est ce qui se passe avec"
+  },
+  {
+   "label": "II · CE QUI S'INSTALLE",
+   "at": "Et c'est ce qui se passe avec",
+   "fin": "Regarde de plus près"
+  },
+  {
+   "label": "III · TA SIGNATURE",
+   "at": "Regarde de plus près",
+   "fin": "Imagine deux mains"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine deux mains",
+  "fin": "Prendre en main ce qui",
+  "centre": "Imagine deux mains",
+  "anneaux": [
+   {
+    "t": "repousser",
+    "at": "L'une repousse"
+   },
+   {
+    "t": "accueillir",
+    "at": "L'autre accueille"
+   },
+   {
+    "t": "laisser passer",
+    "at": "peut enfin passer"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Prendre en main ce qui se passe en toi, c'est déjà marcher vers…",
+  "at": "la liberté",
+  "t": "la liberté",
+  "fin": "Alors, une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui porte une épine en ce moment."
+}
