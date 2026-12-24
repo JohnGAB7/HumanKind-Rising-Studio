@@ -135,12 +135,11 @@
   {
    "t": "Repousser, c'est encore tenir.",
    "at": "Et repousser",
-   "gold": true,
    "size": 100
   },
   {
    "t": "Un ballon sous l'eau",
-   "at": "Essaie de garder"
+   "at": "de garder un ballon"
   },
   {
    "t": "Ce que tu refuses de voir s'installe.",
@@ -207,8 +206,7 @@
   },
   {
    "t": "Tu as simplement vécu autre chose.",
-   "at": "Tu as simplement",
-   "gold": true
+   "at": "Tu as simplement"
   },
   {
    "t": "Qu'est-ce que tu repousses ?",
