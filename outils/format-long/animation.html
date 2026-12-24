@@ -196,7 +196,7 @@ function titleCard(t) {
   if (DOVE.complete && DOVE.naturalWidth) { const s = 110; ctx.save(); ctx.globalAlpha = a; ctx.shadowColor = rgba(C.gold, 0.5); ctx.shadowBlur = 30;
     ctx.drawImage(DOVE, CX - s / 2, 300 - s / 2 + Math.sin(t * 1.1) * 4, s, s); ctx.restore(); }
   let ts = 104;   // le titre tient dans 1 600 px, espacement des lettres compris
-  for (; ts > 56; ts -= 2) { ctx.save(); ctx.font = `normal 400 ${ts}px "Cormorant"`; ctx.letterSpacing = "12px"; const w = ctx.measureText(EP.titre).width; ctx.restore(); if (w <= 1600) break; }
+  for (; ts > 40; ts -= 2) { ctx.save(); ctx.font = `normal 400 ${ts}px "Cormorant"`; ctx.letterSpacing = "12px"; const w = ctx.measureText(EP.titre).width; ctx.restore(); if (w <= 1600) break; }
   text(EP.titre, CX, 470, { size: ts, spacing: 12, alpha: a * ss(a0 + 0.3, a0 + 1.3, t), rise: 14, glow: 24, backing: false });
   ctx.save(); ctx.globalAlpha = a * ss(a0 + 0.9, a0 + 1.9, t); ctx.strokeStyle = rgba(C.gold, 0.8); ctx.lineWidth = 1.5;
   ctx.beginPath(); ctx.moveTo(CX - 180, 555); ctx.lineTo(CX + 180, 555); ctx.stroke(); ctx.restore();
@@ -285,8 +285,15 @@ window.titreVertical = () => {
   const c = document.createElement("canvas"); c.width = 1080; c.height = 1920; const x = c.getContext("2d");
   x.textAlign = "center"; x.textBaseline = "middle"; x.shadowColor = "rgba(0,0,0,0.7)"; x.shadowBlur = 18;
   let s = 66; x.font = `400 ${s}px "Cormorant"`; x.letterSpacing = "8px";
-  while (x.measureText(EP.titre).width > 780 && s > 30) { s -= 2; x.font = `400 ${s}px "Cormorant"`; }
-  x.fillStyle = "rgba(248,246,240,1)"; x.fillText(EP.titre, 490, 430);
+  while (x.measureText(EP.titre).width > 780 && s > 48) { s -= 2; x.font = `400 ${s}px "Cormorant"`; }
+  x.fillStyle = "rgba(248,246,240,1)";
+  if (x.measureText(EP.titre).width <= 780) x.fillText(EP.titre, 490, 430);
+  else {   // titre long : deux lignes, coupées à la virgule ou au milieu
+    const w = EP.titre.split(" "); let k = EP.titre.includes(",") ? EP.titre.slice(0, EP.titre.indexOf(",") + 1).split(" ").length : Math.ceil(w.length / 2);
+    const l1 = w.slice(0, k).join(" "), l2 = w.slice(k).join(" ");
+    while (Math.max(x.measureText(l1).width, x.measureText(l2).width) > 780 && s > 30) { s -= 2; x.font = `400 ${s}px "Cormorant"`; }
+    x.fillText(l1, 490, 418 - s * 0.72); x.fillText(l2, 490, 418 + s * 0.58);
+  }
   x.strokeStyle = "rgba(232,200,130,0.85)"; x.lineWidth = 1.5; x.beginPath(); x.moveTo(380, 485); x.lineTo(600, 485); x.stroke();
   x.font = '300 24px "Montserrat"'; x.letterSpacing = "7px"; x.fillStyle = "rgba(232,200,130,1)"; x.fillText(EP.serie, 490, 530);
   return c.toDataURL("image/png");
