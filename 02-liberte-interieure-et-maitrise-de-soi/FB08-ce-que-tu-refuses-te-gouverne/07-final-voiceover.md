@@ -2,7 +2,7 @@
 
 Adapté de l'enseignement S02 transmis par John le 21/12/2026 (`docs/BANQUE-ENSEIGNEMENTS.md`), relu dans la vision HumanKind Rising. Ce n'est pas une citation. Structure commune des épisodes longs : accroche, constat, trois mouvements, rupture sur fond noir, mot seul, pratique de la semaine, conclusion, appel.
 
-**Statut : texte à valider par John. Voix non générée.** Le fichier `animation/voix-off-elevenlabs.txt` n'existe pas encore, exprès : le pousser lance la génération de la voix.
+**Statut : texte validé par John le 24/12/2026 (1 h 19), avec son accord pour générer la voix.**
 
 ## Texte
 
