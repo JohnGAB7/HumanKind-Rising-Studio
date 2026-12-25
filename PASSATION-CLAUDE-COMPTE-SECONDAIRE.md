@@ -8,6 +8,10 @@
 
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
 
+### Épisode long 12 « Aime celui qui est là » (25/12/2026, compte secondaire)
+
+Enseignement de John du 25/12 (« aime ton prochain », S06 de la banque). Texte et voix validés par John le 25/12 à 22 h 48. **Rendu et contrôlé** : 3 min 47, 16:9 et 9:16, dans `03-relations-humaines-et-qualite-du-lien/FB12-aime-celui-qui-est-la/export/` ; miniature, sous-titres et `texte-de-publication.md` dans le même dossier. Sortie visée : mer. 30/12, 19 h. À espacer d'au moins une semaine de « Une relation peut échouer, pas ton amour » (mi-janvier). Branche `claude/project-thread-bu4cpi`.
+
 ### 028 « La première union » (20/12/2026)
 
 Enseignement de John du 20/12 (mains jointes contre l'anxiété). Source, voix off v1, légende et 5 visuels sur la branche `claude/028-production`. Mise de côté puis **production demandée par John le 20/12 à 8 h 07** ; publication conseillée début février (2 semaines après la 023).
