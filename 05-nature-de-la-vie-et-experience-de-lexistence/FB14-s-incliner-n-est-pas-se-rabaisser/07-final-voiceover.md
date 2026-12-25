@@ -1,4 +1,4 @@
-# Voix off — FB12-s-incliner-n-est-pas-se-rabaisser (format long Facebook / YouTube, v1 du 25/12/2026)
+# Voix off — FB14-s-incliner-n-est-pas-se-rabaisser (format long Facebook / YouTube, v1 du 25/12/2026)
 
 Adapté de l'enseignement transmis par John le 18/12/2026 (source et analyse : dossier `023-namaste`, PR #13), relu dans la vision HumanKind Rising. Ce n'est pas une citation. Structure commune des épisodes longs : accroche, constat, trois mouvements, rupture sur fond noir, mot seul, pratique de la semaine, conclusion, appel.
 
