@@ -1,0 +1,302 @@
+{
+ "titre": "S'INCLINER N'EST PAS SE RABAISSER",
+ "serie": "LA VIE, ICI · ÉPISODE 14",
+ "hook": [
+  {
+   "t": "Quand le téléphone sonne,",
+   "size": 100
+  },
+  {
+   "t": "tu dis : « Allô. »",
+   "size": 110,
+   "gold": true
+  }
+ ],
+ "hook_fin": "tu dis allô",
+ "generique": "Tu l'as peut-être",
+ "images": [
+  {
+   "id": "telephone"
+  },
+  {
+   "id": "brume",
+   "at": "Ailleurs dans le monde"
+  },
+  {
+   "id": "bougies",
+   "at": "Tu l'as peut-être"
+  },
+  {
+   "id": "rayon",
+   "at": "Pourtant ce geste"
+  },
+  {
+   "id": "temple",
+   "at": "On le fait dans"
+  },
+  {
+   "id": "montagne",
+   "at": "Et devant une montagne"
+  },
+  {
+   "id": "arbre",
+   "at": "Devant un arbre"
+  },
+  {
+   "id": "pierre",
+   "at": "Même devant une pierre"
+  },
+  {
+   "id": "sentier",
+   "at": "Pourquoi saluer un arbre"
+  },
+  {
+   "id": "graine",
+   "at": "Prends une graine"
+  },
+  {
+   "id": "foret",
+   "at": "Personne ne lui a appris"
+  },
+  {
+   "id": "ecorce",
+   "at": "Un jour tu t'es"
+  },
+  {
+   "id": "pousse",
+   "at": "Dans la graine"
+  },
+  {
+   "id": "crete",
+   "at": "Donne-lui le nom"
+  },
+  {
+   "id": "eau",
+   "at": "C'est comme si"
+  },
+  {
+   "id": "epis",
+   "at": "Attention"
+  },
+  {
+   "id": "galets",
+   "at": "Tu peux dire non"
+  },
+  {
+   "id": "herbes",
+   "at": "Celui qui se rabaisse"
+  },
+  {
+   "id": "rue",
+   "at": "Car nous traversons"
+  },
+  {
+   "id": "couloir",
+   "at": "Le voisin de palier"
+  },
+  {
+   "id": "marche",
+   "at": "La personne à la caisse"
+  },
+  {
+   "id": "quai",
+   "at": "Ils sont là"
+  },
+  {
+   "id": "fleur",
+   "at": "Quand tu vois cela"
+  },
+  {
+   "id": "lumiere",
+   "at": "Alors une proposition"
+  },
+  {
+   "id": "goutte",
+   "at": "Le verre d'eau"
+  },
+  {
+   "id": "vallee",
+   "at": "Pas besoin de joindre"
+  },
+  {
+   "id": "sommet",
+   "at": "La montagne n'a pas"
+  },
+  {
+   "id": "clairiere",
+   "at": "Mais toi à force"
+  },
+  {
+   "id": "ciel",
+   "at": "Et toi devant quoi"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Quelqu'un est là ?",
+   "at": "Un petit mot"
+  },
+  {
+   "t": "« Je m'incline devant toi. »",
+   "at": "je m'incline devant toi",
+   "size": 110,
+   "gold": true
+  },
+  {
+   "t": "Bien plus qu'une politesse",
+   "at": "est bien plus"
+  },
+  {
+   "t": "Une manière de regarder",
+   "at": "C'est une manière",
+   "gold": true
+  },
+  {
+   "t": "Un homme. Une femme.",
+   "at": "Mais aussi devant"
+  },
+  {
+   "t": "Une montagne. Un arbre. Une pierre.",
+   "at": "Et devant une montagne"
+  },
+  {
+   "t": "Le geste reste le même.",
+   "at": "le geste reste",
+   "gold": true
+  },
+  {
+   "t": "Pourquoi saluer un arbre ?",
+   "at": "Pourquoi saluer",
+   "size": 100
+  },
+  {
+   "t": "Personne ne lui a appris.",
+   "at": "Personne ne lui"
+  },
+  {
+   "t": "La peau s'est refermée.",
+   "at": "La peau s'est"
+  },
+  {
+   "t": "Quelque chose est à l'œuvre.",
+   "at": "quelque chose est à"
+  },
+  {
+   "t": "Une même main a touché toute chose.",
+   "at": "une même main"
+  },
+  {
+   "t": "S'incliner n'est pas se rabaisser.",
+   "at": "S'incliner n'est pas",
+   "size": 100
+  },
+  {
+   "t": "Tu peux dire non…",
+   "at": "Tu peux dire non",
+   "y": 470
+  },
+  {
+   "t": "…et garder le respect.",
+   "at": "et garder le respect",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Celui qui s'incline ouvre les yeux.",
+   "at": "Celui qui s'incline",
+   "gold": true
+  },
+  {
+   "t": "Le monde, comme un décor",
+   "at": "comme on traverse"
+  },
+  {
+   "t": "Ils sont là.",
+   "at": "Ils sont là",
+   "y": 470
+  },
+  {
+   "t": "Notre regard ne s'arrête plus.",
+   "at": "C'est notre regard",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Plus rien n'est petit.",
+   "at": "plus rien n'est petit",
+   "gold": true
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Trois fois par jour, salue en silence.",
+   "at": "Trois fois par jour"
+  },
+  {
+   "t": "Une seconde suffit.",
+   "at": "Une seconde suffit",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Tu changes le climat où tu vis.",
+   "at": "tu changes le climat"
+  },
+  {
+   "t": "Quelque chose en toi peut grandir.",
+   "at": "quelque chose en toi",
+   "gold": true
+  },
+  {
+   "t": "Devant quoi t'incliner, aujourd'hui ?",
+   "at": "devant quoi ne",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · LE GESTE",
+   "at": "Vois à qui",
+   "fin": "Pourquoi saluer"
+  },
+  {
+   "label": "II · LA MAIN",
+   "at": "Pourquoi saluer",
+   "fin": "Attention"
+  },
+  {
+   "label": "III · LE REGARD",
+   "at": "Attention",
+   "fin": "Imagine une seule main"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine une seule main",
+  "fin": "Quand tu vois cela",
+  "centre": "Imagine une seule main",
+  "anneaux": [
+   {
+    "t": "la montagne",
+    "at": "Elle a posé"
+   },
+   {
+    "t": "la fleur",
+    "at": "Elle a ouvert"
+   },
+   {
+    "t": "l'autre, et toi",
+    "at": "Elle a dessiné"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Tout devient…",
+  "at": "sacré",
+  "t": "sacré",
+  "fin": "Alors une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un que tu salues du fond du cœur."
+}
