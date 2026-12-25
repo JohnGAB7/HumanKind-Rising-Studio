@@ -129,8 +129,22 @@
  ],
  "textes": [
   {
+   "t": "À zéro, tout le monde s'embrasse.",
+   "at": "À zéro tout le monde"
+  },
+  {
+   "t": "Regarde bien cette seconde.",
+   "at": "Pourtant regarde bien",
+   "gold": true
+  },
+  {
    "t": "Essaie de toucher hier.",
    "at": "Essaie de toucher hier",
+   "size": 100
+  },
+  {
+   "t": "Essaie de toucher demain.",
+   "at": "essaie de toucher demain",
    "size": 100
   },
   {
@@ -153,6 +167,11 @@
    "t": "…qu'on prend pour la vie elle-même.",
    "at": "on les prend pour la vie",
    "gold": true
+  },
+  {
+   "t": "À table… mais ailleurs",
+   "at": "Tu es à table",
+   "size": 100
   },
   {
    "t": "Une phrase de mardi",
@@ -184,6 +203,16 @@
    "t": "Une nuit d'inquiétude…",
    "at": "Une nuit d'inquiétude",
    "size": 100
+  },
+  {
+   "t": "3 h 12",
+   "at": "Trois heures douze",
+   "size": 140
+  },
+  {
+   "t": "3 h 14",
+   "at": "Trois heures quatorze",
+   "size": 140
   },
   {
    "t": "L'horloge n'a pas changé.",

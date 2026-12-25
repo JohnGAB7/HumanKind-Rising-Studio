@@ -221,10 +221,10 @@ function sceneRupture(t) {
   const demi = (sens, eff, col) => {
     const x1 = CX + sens * L * trace * (1 - eff); if (Math.abs(x1 - CX) < 2) return;
     const g = ctx.createLinearGradient(CX, 0, CX + sens * L, 0); g.addColorStop(0, rgba(C.white, 0.95)); g.addColorStop(1, rgba(col, 0.55));
-    ctx.strokeStyle = g; ctx.lineWidth = 3; ctx.shadowColor = rgba(col, 0.9); ctx.shadowBlur = 14;
+    ctx.strokeStyle = g; ctx.lineWidth = 5; ctx.shadowColor = rgba(col, 0.9); ctx.shadowBlur = 14;
     ctx.beginPath(); ctx.moveTo(CX, cy); ctx.lineTo(x1, cy); ctx.stroke();
     for (let i = 1; i <= 7; i++) { const x = CX + sens * i * 95; if ((x - x1) * sens > 0) break;
-      ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x, cy - 10); ctx.lineTo(x, cy + 10); ctx.stroke(); }
+      ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x, cy - 14); ctx.lineTo(x, cy + 14); ctx.stroke(); }
     ctx.shadowBlur = 0;
     if (eff > 0 && eff < 1) for (let i = 0; i < 14; i++) { const st = stars[i], d = (t * 0.7 + st.d) % 1;   // poussière au bout qui s'efface
       ctx.fillStyle = rgba(col, 0.7 * (1 - d)); ctx.beginPath(); ctx.arc(x1 + sens * d * 70 * st.r, cy + Math.sin(st.a) * d * 60, st.s, 0, 6.283); ctx.fill(); }
@@ -253,8 +253,8 @@ function sceneRupture(t) {
     ctx.fillStyle = rgba(C.white, (0.3 + 0.6 * s.d) * tout); ctx.beginPath(); ctx.arc(x, y, s.s, 0, 6.283); ctx.fill(); });
   ctx.restore();
   const mot = (s, x, y, t0, t1, col, size) => text(s, x, y, { size, style: "italic", color: col, alpha: a * env(t, t0, t1, 0.5, 0.5), backing: false });
-  mot("hier", CX - 480, cy - 70, q.gauche, q.effHier + 1.6, C.copper, 72);
-  mot("demain", CX + 480, cy - 70, q.droite, q.effDemain + 1.6, C.turqSoft, 72);
+  mot("hier", CX - 480, cy - 85, q.gauche, q.effHier + 1.6, C.copper, 100);
+  mot("demain", CX + 480, cy - 85, q.droite, q.effDemain + 1.6, C.turqSoft, 100);
   mot("Il reste un point.", CX, cy + 130, q.reste, q.approche + 0.5, C.white, 72);
   mot("ton souffle", CX, 830, q.souffle, q.bruits - 0.1, C.gold, 68);
   mot("les bruits autour de toi", CX, 830, q.bruits, q.terre - 0.1, C.turqSoft, 68);
@@ -302,7 +302,7 @@ function lessons(t) {
 function renderFrame(t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
   background();
-  ctx.save(); const s = 1 + 0.01 * Math.sin(t * 0.35); ctx.translate(CX, CY); ctx.scale(s, s); ctx.translate(-CX, -CY);
+  ctx.save(); const s = 1.014 + 0.01 * Math.sin(t * 0.35); ctx.translate(CX, CY); ctx.scale(s, s); ctx.translate(-CX, -CY);
   drawStills(t); ctx.restore();
   drawDust(t, 0.5, 0.6);
   titleCard(t); chapters(t); sceneRupture(t); sceneMot(t); lessons(t);

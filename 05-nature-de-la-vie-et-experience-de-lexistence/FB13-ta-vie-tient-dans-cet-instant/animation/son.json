@@ -2,7 +2,7 @@
  "musique": {
   "fichier": "sons/musique.mp3",
   "db": -29,
-  "fondu_fin": 4
+  "fondu_fin": 8
  },
  "effets": []
 }
