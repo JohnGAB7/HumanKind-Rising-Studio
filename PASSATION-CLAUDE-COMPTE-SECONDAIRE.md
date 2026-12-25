@@ -12,6 +12,10 @@
 
 Enseignement de John du 20/12 (mains jointes contre l'anxiété). Source, voix off v1, légende et 5 visuels sur la branche `claude/028-production`. Mise de côté puis **production demandée par John le 20/12 à 8 h 07** ; publication conseillée début février (2 semaines après la 023).
 
+### Épisode long 13 « Toute ta vie tient dans cet instant » (25/12/2026)
+
+Enseignement de John du 25/12 (S07), voix accordée par John à 22 h 48. Dossier `05-nature-de-la-vie-et-experience-de-lexistence/FB13-ta-vie-tient-dans-cet-instant`, branche `claude/project-thread-qw4e5g`. Sortie visée : 31/12. À réutiliser : la transcription avait placé « Dix » et « Neuf » jusqu'à 3 s trop tard à cause des silences du compte à rebours ; comparer les premiers mots à `silencedetect` avant le rendu.
+
 ### Chaîne YouTube (20/12/2026)
 
 - **Chaîne YouTube** (créée par John le 20/12/2026) : https://www.youtube.com/@humankind.rising — rien n'y est publié automatiquement ; John décide s'il y met les vidéos (Shorts 9:16 compatibles).

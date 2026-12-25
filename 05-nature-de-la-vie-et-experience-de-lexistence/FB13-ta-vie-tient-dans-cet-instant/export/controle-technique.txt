@@ -1,0 +1,27 @@
+codec_name=h264
+codec_type=video
+width=1920
+height=1080
+pix_fmt=yuv420p
+r_frame_rate=30/1
+duration=239.300000
+Aucune piste audio : OK
+Son : 1 piste(s) sous la voix ; volume intégré : -14.4 LUFS
+avec-voix: codec_name=h264
+avec-voix: codec_type=video
+avec-voix: codec_name=aac
+avec-voix: codec_type=audio
+avec-voix: duration=239.300000
+vertical: codec_name=h264
+vertical: width=1080
+vertical: height=1920
+vertical: codec_name=aac
+vertical: duration=239.300000
+
+CONTRÔLE QUALITÉ — FB13-ta-vie-tient-dans-cet-instant
+
+INFO        Accroche lisible dès t = 0 : Dix. Neuf. Huit. Tu connais compte à rebours.
+INFO        Durée de l'animation : 239,30 s
+INFO        Durée de la voix : 233,12 s
+
+RÉSULTAT : OK (0 avertissement(s))
