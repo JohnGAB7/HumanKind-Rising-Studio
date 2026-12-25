@@ -159,7 +159,7 @@ function scenes(t) {
     ctx.fillStyle = h; ctx.fillRect(0, 0, W, H);
     ctx.globalCompositeOperation = "source-over";   // ombre sous les textes, sur les pages du livre
     const b = ctx.createLinearGradient(0, 980, 0, 1240);
-    b.addColorStop(0, "rgba(4,6,12,0)"); b.addColorStop(1, `rgba(4,6,12,${0.72 * lit})`);
+    b.addColorStop(0, "rgba(0,0,0,0)"); b.addColorStop(1, `rgba(0,0,0,${0.72 * lit})`);
     ctx.fillStyle = b; ctx.fillRect(0, 980, W, H - 980);
   }
   ctx.restore();
