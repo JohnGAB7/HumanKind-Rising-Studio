@@ -1,0 +1,311 @@
+{
+ "titre": "AIME CELUI QUI EST LÀ",
+ "serie": "AIMER SANS ENFERMER · ÉPISODE 12",
+ "hook": [
+  {
+   "t": "Aimer quelqu'un à l'autre bout du monde,",
+   "size": 96
+  },
+  {
+   "t": "c'est facile.",
+   "size": 120,
+   "gold": true
+  }
+ ],
+ "hook_fin": "c'est facile",
+ "generique": "On les entend comme",
+ "images": [
+  {
+   "id": "terre"
+  },
+  {
+   "id": "evier",
+   "at": "Il ne te coupe"
+  },
+  {
+   "id": "table",
+   "at": "Mais celui qui est juste"
+  },
+  {
+   "id": "livre",
+   "at": "Aime ton prochain"
+  },
+  {
+   "id": "vitrail",
+   "at": "On les entend"
+  },
+  {
+   "id": "planete",
+   "at": "S'il avait demandé"
+  },
+  {
+   "id": "palier",
+   "at": "Car ton prochain"
+  },
+  {
+   "id": "train",
+   "at": "Un inconnu assis"
+  },
+  {
+   "id": "ville",
+   "at": "à la fin d'une longue"
+  },
+  {
+   "id": "miroir",
+   "at": "Et pour l'aimer"
+  },
+  {
+   "id": "galets",
+   "at": "Parce que notre esprit"
+  },
+  {
+   "id": "cloture",
+   "at": "Et tout nous y"
+  },
+  {
+   "id": "porte",
+   "at": "Et sans le vouloir"
+  },
+  {
+   "id": "brume",
+   "at": "Regarde pourtant"
+  },
+  {
+   "id": "racines",
+   "at": "L'arbre tient dans"
+  },
+  {
+   "id": "pluie",
+   "at": "La terre boit"
+  },
+  {
+   "id": "mer",
+   "at": "Et la pluie vient"
+  },
+  {
+   "id": "lumiere",
+   "at": "Inclure ce n'est pas"
+  },
+  {
+   "id": "bougies",
+   "at": "On peut fermer sa porte"
+  },
+  {
+   "id": "tasse",
+   "at": "Alors une proposition"
+  },
+  {
+   "id": "oiseaux",
+   "at": "Pas celle que tu"
+  },
+  {
+   "id": "portail",
+   "at": "Au début il faudra"
+  },
+  {
+   "id": "prairie",
+   "at": "Aimer ne sera plus"
+  },
+  {
+   "id": "terre",
+   "at": "L'humanité entière"
+  },
+  {
+   "id": "aube",
+   "at": "Et toi qui est"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Il ne te coupe pas la parole.",
+   "at": "Il ne te coupe pas",
+   "y": 470
+  },
+  {
+   "t": "Ni sa vaisselle dans l'évier.",
+   "at": "Il ne laisse pas sa",
+   "y": 600
+  },
+  {
+   "t": "Celui qui est juste à côté de toi…",
+   "at": "Mais celui qui est juste",
+   "gold": true
+  },
+  {
+   "t": "« Aime ton prochain. »",
+   "at": "Aime ton prochain",
+   "size": 120
+  },
+  {
+   "t": "La plus exigeante de toutes ?",
+   "at": "C'est peut-être la plus",
+   "gold": true
+  },
+  {
+   "t": "À l'autre bout de la planète…",
+   "at": "S'il avait demandé",
+   "y": 470
+  },
+  {
+   "t": "…tout le monde aurait dit oui.",
+   "at": "tout le monde aurait",
+   "y": 600
+  },
+  {
+   "t": "Le prochain : la personne qui est là.",
+   "at": "C'est la personne qui",
+   "gold": true
+  },
+  {
+   "t": "Un collègue. Un inconnu. Ton enfant.",
+   "at": "Un collègue"
+  },
+  {
+   "t": "Tu ne l'as pas toujours choisi.",
+   "at": "Tu ne l'as pas"
+  },
+  {
+   "t": "Quelque chose doit changer. En toi.",
+   "at": "quelque chose doit changer",
+   "gold": true
+  },
+  {
+   "t": "Pourquoi est-ce si difficile ?",
+   "at": "Pourquoi est-ce"
+  },
+  {
+   "t": "Notre esprit aime trier.",
+   "at": "Parce que notre esprit"
+  },
+  {
+   "t": "Sois unique. Distingue-toi.",
+   "at": "Sois unique"
+  },
+  {
+   "t": "« Je suis comme ça. »",
+   "at": "Je suis comme ça",
+   "y": 470
+  },
+  {
+   "t": "Et l'on ferme une porte.",
+   "at": "on ferme une porte",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "L'air que tu expires, un autre le respire.",
+   "at": "L'air que tu expires"
+  },
+  {
+   "t": "L'arbre, la terre, la pluie, la mer",
+   "at": "L'arbre tient dans"
+  },
+  {
+   "t": "Rien ne vit tout seul dans son coin.",
+   "at": "Rien ne vit tout seul",
+   "gold": true
+  },
+  {
+   "t": "Inclure n'est pas tout accepter.",
+   "at": "Inclure ce n'est pas"
+  },
+  {
+   "t": "Tu peux dire non.",
+   "at": "Tu peux dire non",
+   "size": 100
+  },
+  {
+   "t": "Fermer sa porte sans fermer son cœur",
+   "at": "On peut fermer sa porte",
+   "gold": true
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "La personne la plus proche, à cet instant",
+   "at": "regarde la personne la plus"
+  },
+  {
+   "t": "« Toi aussi, tu voudrais être heureux. »",
+   "at": "Toi aussi tu voudrais",
+   "gold": true
+  },
+  {
+   "t": "Rien de plus.",
+   "at": "Rien de plus",
+   "size": 100
+  },
+  {
+   "t": "Un jour, tu n'y penseras plus.",
+   "at": "Puis un jour"
+  },
+  {
+   "t": "Ce sera ta nature.",
+   "at": "Ce sera ta nature",
+   "gold": true,
+   "size": 110
+  },
+  {
+   "t": "L'humanité entière ? Jamais en face de toi.",
+   "at": "L'humanité entière",
+   "y": 470
+  },
+  {
+   "t": "Une personne, si.",
+   "at": "Une personne si",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Qui est à côté de toi, en ce moment ?",
+   "at": "qui est à côté de toi en",
+   "size": 100
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · LE PROCHAIN",
+   "at": "Car ton prochain",
+   "fin": "Pourquoi est-ce si"
+  },
+  {
+   "label": "II · LE TRI",
+   "at": "Pourquoi est-ce si",
+   "fin": "Regarde pourtant"
+  },
+  {
+   "label": "III · LE VIVANT",
+   "at": "Regarde pourtant",
+   "fin": "Imagine des cercles"
+  }
+ ],
+ "rupture": {
+  "at": "Imagine des cercles",
+  "fin": "Aimer c'est peut-être",
+  "centre": "Au centre il y a",
+  "anneaux": [
+   {
+    "t": "toi",
+    "at": "Au centre il y a"
+   },
+   {
+    "t": "ton prochain",
+    "at": "Autour celui qui"
+   },
+   {
+    "t": "tout ce qui vit",
+    "at": "Et plus loin"
+   }
+  ]
+ },
+ "mot": {
+  "avant": "Aimer, c'est peut-être simplement…",
+  "at": "inclure",
+  "t": "inclure",
+  "fin": "Inclure, ce n'est pas"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un tout près de toi."
+}
