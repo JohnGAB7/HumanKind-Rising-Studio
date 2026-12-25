@@ -21,9 +21,9 @@
 // Images : Pixabay (licence Pixabay), voir candidats/credits.json.
 // Rupture : écran noir, une flamme s'allume et sa lumière dévoile peu à peu la pièce.
 const T = {
-  toi: 0.95, table: 4.16, pleine: 4.85, silA: 7.92, silence: 8.95, ris: 11.28, eclats: 12.16, manA: 14.58, manque: 15.72,
-  nuit: 17.8, douce: 18.67, paix: 20.54, bruit: 22.46, sombre: 24.3, souviens: 26.5, flamme: 28.5, allume: 29.2, suffit: 30.3, piece: 31.8,
-  cette: 33.9, portes: 35.56, noel2: 38.58, envoie: 40.9, quelquun: 41.52, fin: 42.54,
+  toi: 1.5, table: 3.45, pleine: 4.3, silA: 7.3, silence: 8.65, ris: 10.97, eclats: 11.8, manA: 13.8, manque: 15.7,
+  nuit: 17.88, douce: 18.89, paix: 20.48, bruit: 23.28, sombre: 25.05, souviens: 26.36, flamme: 28.25, allume: 29.1, suffit: 30.0, piece: 31.4,
+  cette: 33.58, portes: 35.27, noel2: 37.8, envoie: 39.95, quelquun: 41.1, fin: 42.35,
 };
 const HOOK_END = T.table - 0.55;
 const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = Math.round((T.fin + 5.0) * 10) / 10;
@@ -265,15 +265,15 @@ function lessons(t) {
   hook(t);
   const it = { style: "italic" }, or = { style: "italic", color: C.gold };
   words("À toi qui as", CX, 430, t, T.table, T.silA, { ...it, size: 92 });
-  words("une table pleine ce soir.", CX, 550, t, T.pleine - 0.25, T.silA, { ...or, size: 92 });
+  words("une table pleine aujourd’hui.", CX, 550, t, T.pleine - 0.25, T.silA, { ...or, size: 92 });
   words("Et à toi qui passes", CX, 430, t, T.silA, T.ris, { ...it, size: 92 });
-  words("Noël en silence.", CX, 550, t, T.silence - 0.35, T.ris, { ...or, size: 104, step: 0.25 });
+  words("Noël dans le silence.", CX, 550, t, T.silence - 0.35, T.ris, { ...or, size: 104, step: 0.25 });
   words("À toi qui ris", CX, 430, t, T.ris, T.manA, { ...it, size: 96 });
   words("aux éclats.", CX, 550, t, T.eclats, T.manA, { ...or, size: 116 });
   words("Et à toi", CX, 430, t, T.manA, T.nuit, { ...it, size: 96 });
   words("à qui quelqu’un manque.", CX, 550, t, T.manque - 0.7, T.nuit, { ...or, size: 96, step: 0.24 });
-  words("Que cette nuit", CX, 1180, t, T.nuit, T.paix, { ...it, size: 100 });
-  words("te soit douce.", CX, 1310, t, T.douce - 0.35, T.paix, { ...or, size: 116 });
+  words("Que ce Noël", CX, 1180, t, T.nuit, T.paix, { ...it, size: 100 });
+  words("te soit doux.", CX, 1310, t, T.douce - 0.35, T.paix, { ...or, size: 116 });
   words("Que la paix entre chez toi,", CX, 380, t, T.paix, T.sombre, { ...it, size: 88 });
   words("sans faire de bruit.", CX, 1330, t, T.bruit - 0.5, T.sombre, { ...or, size: 100 });
   words("Et s’il fait sombre…", CX, 900, t, T.sombre, T.flamme - 0.1, { ...it, size: 104, backing: false });
