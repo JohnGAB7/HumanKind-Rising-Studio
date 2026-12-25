@@ -1,10 +1,10 @@
 Joyeux Noël, à toi. <break time="0.9s" />
 
-À toi qui as une table pleine ce soir. <break time="0.4s" /> Et à toi qui passes Noël en silence. <break time="0.9s" />
+À toi qui as une table pleine aujourd'hui. <break time="0.4s" /> Et à toi qui passes Noël dans le silence. <break time="0.9s" />
 
 À toi qui ris aux éclats. <break time="0.4s" /> Et à toi à qui quelqu'un manque. <break time="0.9s" />
 
-Que cette nuit te soit douce. <break time="0.9s" />
+Que ce Noël te soit doux. <break time="0.9s" />
 
 Que la paix entre chez toi, sans faire de bruit. <break time="0.9s" />
 

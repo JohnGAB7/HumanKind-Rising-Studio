@@ -1,7 +1,7 @@
 # Légende : vœux de Noël 2026
 
 Joyeux Noël, à toi. 🎄
-Que ta table soit pleine ou que ta soirée soit calme, que cette nuit te soit douce.
+Que ta table soit pleine ou que ta journée soit calme, que ce Noël te soit doux.
 
 Envoie ces vœux à quelqu'un que tu aimes. 🤍
 

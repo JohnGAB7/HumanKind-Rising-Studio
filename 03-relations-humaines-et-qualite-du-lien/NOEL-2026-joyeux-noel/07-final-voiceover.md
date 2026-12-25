@@ -32,3 +32,7 @@ Envoie ces vœux à quelqu'un que tu aimes.
 | Religion | Aucune référence religieuse | Ton universel de la marque. |
 | Nom de la chaîne | À l'écran seulement | Nom anglais, risque de mauvaise prononciation. |
 | Appel | « Envoie ces vœux à quelqu'un que tu aimes. » | Une seule action, le partage. |
+
+## Version 2 (choix de John, 25/12/2026, 16 h 33)
+
+Voix refaite : la v1 prononçait « science » au lieu de « silence ». Trois changements : « une table pleine aujourd'hui », « Noël dans le silence », « Que ce Noël te soit doux ». Le reste ne change pas.
