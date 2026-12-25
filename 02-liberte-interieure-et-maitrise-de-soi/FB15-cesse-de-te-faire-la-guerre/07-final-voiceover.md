@@ -71,3 +71,7 @@ Si cet épisode t'a parlé, partage-le à quelqu'un qui est trop dur avec lui-m�
 | FB02 « Ta colère te brûle en premier » | Réaction aux autres ; ici, ce qui continue sans eux. Pas de « trois respirations » |
 | 027 « Dedans, le feu » (court) | Joie intérieure, hiver et feu. La boule à neige partage le thème d'hiver : espacer les deux d'au moins deux semaines |
 | 019 « À pleine foulée » (14/12) | Peur de souffrir ; pas de recoupement direct |
+
+## État du montage (25/12/2026)
+
+Images choisies et recadrées, `episode.json` et rupture « boule à neige » écrits, aperçus vérifiés avec un minutage simulé. Après l'accord de John : déposer le texte balisé dans `animation/voix-off-elevenlabs.txt` avec [skip ci], lancer `generate-voice.yml` à la main, vérifier la voix par une seconde transcription, contrôler les repères, rendre, puis livrer.

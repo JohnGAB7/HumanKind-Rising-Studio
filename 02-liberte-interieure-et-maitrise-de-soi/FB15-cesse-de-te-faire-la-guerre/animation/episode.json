@@ -1,0 +1,408 @@
+{
+ "titre": "CESSE DE TE FAIRE LA GUERRE",
+ "serie": "LA VIE, ICI · ÉPISODE 15",
+ "hook": [
+  {
+   "t": "Une remarque.",
+   "size": 140
+  },
+  {
+   "t": "Elle a duré quatre secondes.",
+   "size": 96,
+   "gold": true
+  }
+ ],
+ "hook_fin": "quatre secondes",
+ "generique": "Fais le compte",
+ "images": [
+  {
+   "id": "cafe"
+  },
+  {
+   "id": "lampe",
+   "at": "Ce soir tu te la"
+  },
+  {
+   "id": "barbele",
+   "at": "Eux ils t'ont piqué"
+  },
+  {
+   "id": "horloge",
+   "at": "Fais le compte"
+  },
+  {
+   "id": "ville",
+   "at": "Un regard"
+  },
+  {
+   "id": "banc",
+   "at": "Le reste du temps"
+  },
+  {
+   "id": "porte",
+   "at": "Contre ce qui vient"
+  },
+  {
+   "id": "cles",
+   "at": "Mais comment fermer"
+  },
+  {
+   "id": "ombre",
+   "at": "Il connaît tes points"
+  },
+  {
+   "id": "lampebleue",
+   "at": "Et il parle avec"
+  },
+  {
+   "id": "orage",
+   "at": "Tu aurais dû"
+  },
+  {
+   "id": "phare",
+   "at": "Ce n'est pas un monstre"
+  },
+  {
+   "id": "pluie",
+   "at": "Un jour tu as eu"
+  },
+  {
+   "id": "muraille",
+   "at": "Depuis elle monte"
+  },
+  {
+   "id": "vague",
+   "at": "Mais tant qu'elle est"
+  },
+  {
+   "id": "fleurs",
+   "at": "On te fait un"
+  },
+  {
+   "id": "the",
+   "at": "On te propose"
+  },
+  {
+   "id": "cadeau",
+   "at": "On t'aime ça ne"
+  },
+  {
+   "id": "gouttes",
+   "at": "Même le bien"
+  },
+  {
+   "id": "brume",
+   "at": "Entends-moi bien"
+  },
+  {
+   "id": "phare2",
+   "at": "Et si quelqu'un te"
+  },
+  {
+   "id": "maison",
+   "at": "Si c'est la voix"
+  },
+  {
+   "id": "oiseaux",
+   "at": "Et avec elle quelque"
+  },
+  {
+   "id": "source",
+   "at": "Toute cette force"
+  },
+  {
+   "id": "graine",
+   "at": "Une idée arrive"
+  },
+  {
+   "id": "piano",
+   "at": "Un geste que tu"
+  },
+  {
+   "id": "pinceaux",
+   "at": "Tu n'étais pas incapable"
+  },
+  {
+   "id": "sentier",
+   "at": "Alors une proposition"
+  },
+  {
+   "id": "chambre",
+   "at": "Quand quelque chose te"
+  },
+  {
+   "id": "lac",
+   "at": "Si c'est dedans pose"
+  },
+  {
+   "id": "tasse",
+   "at": "Pas un grand discours"
+  },
+  {
+   "id": "route",
+   "at": "Les autres continueront"
+  },
+  {
+   "id": "montagne",
+   "at": "Le jour où le"
+  },
+  {
+   "id": "aube",
+   "at": "Et toi comment te"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Trente fois.",
+   "at": "Ce soir tu te la",
+   "size": 120
+  },
+  {
+   "t": "Et les vingt-neuf autres ?",
+   "at": "Et les vingt-neuf",
+   "size": 110,
+   "gold": true
+  },
+  {
+   "t": "Vingt-quatre heures",
+   "at": "Sur vingt-quatre heures",
+   "size": 110
+  },
+  {
+   "t": "Quelques minutes, peut-être",
+   "at": "Quelques minutes",
+   "size": 100
+  },
+  {
+   "t": "Mais en toi, ça continue.",
+   "at": "Mais en toi ça",
+   "size": 100,
+   "gold": true
+  },
+  {
+   "t": "Du dehors, on peut se défendre.",
+   "at": "Contre ce qui vient"
+  },
+  {
+   "t": "Et s'il est déjà à l'intérieur ?",
+   "at": "Mais comment fermer",
+   "gold": true
+  },
+  {
+   "t": "Il connaît tes points faibles.",
+   "at": "Il connaît tes points"
+  },
+  {
+   "t": "Il parle avec ta propre voix.",
+   "at": "Et il parle avec",
+   "gold": true
+  },
+  {
+   "t": "« Tu aurais dû. »",
+   "at": "Tu aurais dû",
+   "y": 390,
+   "size": 80
+  },
+  {
+   "t": "« Tu n'es pas à la hauteur. »",
+   "at": "Tu n'es pas à la",
+   "y": 520,
+   "size": 80
+  },
+  {
+   "t": "« Tu vas encore tout gâcher. »",
+   "at": "Tu vas encore",
+   "y": 650,
+   "size": 80
+  },
+  {
+   "t": "Une vieille sentinelle",
+   "at": "C'est peut-être une",
+   "size": 110,
+   "gold": true
+  },
+  {
+   "t": "Un jour, tu as eu mal.",
+   "at": "Un jour tu as eu",
+   "size": 100
+  },
+  {
+   "t": "Elle croit te protéger.",
+   "at": "Elle croit te",
+   "size": 100,
+   "gold": true
+  },
+  {
+   "t": "Elle voit des ennemis partout.",
+   "at": "elle voit des ennemis"
+  },
+  {
+   "t": "Un compliment…",
+   "at": "On te fait un",
+   "y": 470,
+   "size": 90
+  },
+  {
+   "t": "« Qu'est-ce qu'il me veut ? »",
+   "at": "Qu'est-ce qu'il me",
+   "y": 600,
+   "size": 80,
+   "gold": true
+  },
+  {
+   "t": "Une main tendue…",
+   "at": "On te propose",
+   "y": 470,
+   "size": 90
+  },
+  {
+   "t": "« On me croit incapable. »",
+   "at": "On me croit",
+   "y": 600,
+   "size": 80,
+   "gold": true
+  },
+  {
+   "t": "Une preuve d'amour…",
+   "at": "On t'aime ça ne",
+   "y": 470,
+   "size": 90
+  },
+  {
+   "t": "« Ça ne durera pas. »",
+   "at": "Ça ne durera",
+   "y": 600,
+   "size": 80,
+   "gold": true
+  },
+  {
+   "t": "Même le bien ressemble à une menace.",
+   "at": "Même le bien"
+  },
+  {
+   "t": "Rien de tout cela n'est ta faute.",
+   "at": "Rien de tout cela",
+   "gold": true
+  },
+  {
+   "t": "On te fait du mal ? Protège-toi.",
+   "at": "Et si quelqu'un te",
+   "y": 470
+  },
+  {
+   "t": "Demande de l'aide.",
+   "at": "Demande de l'aide",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "La voix est trop dure ? Parles-en.",
+   "at": "Si c'est la voix"
+  },
+  {
+   "t": "Ta force te revient.",
+   "at": "Toute cette force",
+   "size": 100,
+   "gold": true
+  },
+  {
+   "t": "Une idée arrive.",
+   "at": "Une idée arrive",
+   "size": 100
+  },
+  {
+   "t": "Tu n'étais pas incapable.",
+   "at": "Tu n'étais pas incapable",
+   "y": 470
+  },
+  {
+   "t": "Tu étais occupé à te défendre.",
+   "at": "Tu étais occupé",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Dehors, ou dedans ?",
+   "at": "Dehors ou dedans",
+   "size": 120,
+   "gold": true
+  },
+  {
+   "t": "Dehors : réponds, ou éloigne-toi.",
+   "at": "Si c'est dehors",
+   "y": 470
+  },
+  {
+   "t": "Dedans : parle-toi comme à un ami.",
+   "at": "Si c'est dedans pose",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "« Tu as fait de ton mieux, aujourd'hui. »",
+   "at": "Tu as fait de",
+   "gold": true
+  },
+  {
+   "t": "Tu n'es pas obligé de finir leur travail.",
+   "at": "Mais tu n'es pas obligé"
+  },
+  {
+   "t": "Tu es libre.",
+   "at": "tu es libre",
+   "size": 120,
+   "gold": true
+  },
+  {
+   "t": "Comment te parles-tu ?",
+   "at": "comment te parles-tu",
+   "size": 110,
+   "gold": true
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · DEHORS, DEDANS",
+   "at": "Contre ce qui vient",
+   "fin": "Ce n'est pas un monstre"
+  },
+  {
+   "label": "II · LA SENTINELLE",
+   "at": "Ce n'est pas un monstre",
+   "fin": "Entends-moi bien"
+  },
+  {
+   "label": "III · LA FORCE RENDUE",
+   "at": "Et avec elle quelque",
+   "fin": "Alors une proposition"
+  }
+ ],
+ "rupture": {
+  "fin": "Ce qui reste quand",
+  "reperes": {
+   "ligne": "Imagine une boule",
+   "dehors": "Dehors tout est calme",
+   "tempete": "C'est à l'intérieur que",
+   "main": "Et la main qui",
+   "pose": "Pose-la",
+   "rien": "N'enlève rien",
+   "attends": "Attends",
+   "flocons": "Les flocons descendent",
+   "maison": "Et au milieu il",
+   "lumiere": "avec une lumière",
+   "depuis": "Elle était là depuis"
+  }
+ },
+ "mot": {
+  "avant": "Ce qui reste, quand tu cesses de secouer, c'est…",
+  "at": "la paix",
+  "t": "la paix",
+  "fin": "Et avec elle quelque"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un de trop dur avec lui-même."
+}
