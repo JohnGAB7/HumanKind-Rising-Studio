@@ -21,12 +21,12 @@
 // Images : Pixabay (licence Pixabay), voir candidats/credits.json.
 // Rupture : écran noir, une flamme s'allume et sa lumière dévoile peu à peu la pièce.
 const T = {
-  toi: 0.9, table: 2.6, pleine: 3.4, silA: 5.0, silence: 6.2, ris: 8.0, eclats: 8.6, manA: 10.2, manque: 11.2,
-  nuit: 13.0, douce: 14.0, paix: 15.8, bruit: 17.2, sombre: 19.4, souviens: 20.6, flamme: 21.8, suffit: 23.2, piece: 24.2,
-  cette: 26.4, portes: 27.4, noel2: 29.4, envoie: 31.2, quelquun: 32.0, fin: 33.4,
+  toi: 0.95, table: 4.16, pleine: 4.85, silA: 7.92, silence: 8.95, ris: 11.28, eclats: 12.16, manA: 14.58, manque: 15.72,
+  nuit: 17.8, douce: 18.67, paix: 20.54, bruit: 22.46, sombre: 24.3, souviens: 26.5, flamme: 28.5, allume: 29.2, suffit: 30.3, piece: 31.8,
+  cette: 33.9, portes: 35.56, noel2: 38.58, envoie: 40.9, quelquun: 41.52, fin: 42.54,
 };
 const HOOK_END = T.table - 0.55;
-const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = Math.round((T.fin + 4.4) * 10) / 10;
+const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = Math.round((T.fin + 5.0) * 10) / 10;
 // Zone sûre TikTok / Reels / Shorts (charte Actu-Basics, 19/12/2026) : textes dans x 90–890, y 250–1440.
 // TX = centre des textes (décalé à gauche, loin des boutons TikTok) ; MAXW = largeur maximale d'une ligne.
 const SAFE = { x0: 90, x1: 890, y0: 250, y1: 1440 }, TX = 490, MAXW = 790;
@@ -139,11 +139,11 @@ function scenes(t) {
   if (a <= 0) return;
   ctx.save(); ctx.globalAlpha = a;
   ctx.fillStyle = rgba(C.black, 1); ctx.fillRect(0, 0, W, H);
-  const lit = ss(T.flamme - 0.15, T.flamme + 0.5, t), im = IMG.bougie;
+  const lit = ss(T.allume - 0.1, T.allume + 0.6, t), im = IMG.bougie;
   if (lit > 0 && im) {
     const flick = 1 + 0.03 * Math.sin(t * 11) * Math.sin(t * 3.7) + 0.02 * Math.sin(t * 17.3);
     const r = (170 * lit + 1650 * ss(T.suffit - 0.2, T.piece + 1.0, t)) * flick;
-    const z = lerp(1.0, 1.09, ss(T.flamme, T.noel2, t));
+    const z = lerp(1.0, 1.09, ss(T.allume, T.noel2, t));
     rctx.setTransform(1, 0, 0, 1, 0, 0);
     rctx.globalCompositeOperation = "source-over"; rctx.clearRect(0, 0, W, H);
     rctx.translate(FL.x, FL.y); rctx.scale(z, z); rctx.translate(-FL.x, -FL.y);
@@ -191,7 +191,7 @@ function drawStills(t) {
 
 
 // Pictogrammes de l'appel (cœur, partage, abonnement), comme dans la 003
-const CTA = [T.envoie, T.envoie + 0.4, T.envoie + 0.8], CTA_OUT = [T.fin + 0.5, T.fin + 1.0];
+const CTA = [T.envoie, T.envoie + 0.4, T.envoie + 0.8], CTA_OUT = [T.fin + 0.9, T.fin + 1.4];
 function ctaIcons(t, y) {
   const items = [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]];
   items.forEach(([kind, label], i) => {
@@ -213,7 +213,7 @@ function ctaIcons(t, y) {
 // Signature finale : colombe 🕊️ (image de l'émoji, comme dans la 003) + HUMANKIND RISING + POUR LA BEAUTÉ DE LA VIE
 const DOVE = new Image();
 const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
-const SIG = T.fin + 0.8;
+const SIG = T.fin + 1.2;
 function signature(t) {
   const da = ss(SIG, SIG + 1.2, t);
   if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
