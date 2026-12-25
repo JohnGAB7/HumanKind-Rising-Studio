@@ -1,0 +1,329 @@
+{
+ "titre": "TOUTE TA VIE TIENT DANS CET INSTANT",
+ "serie": "LA VIE, ICI · ÉPISODE 13",
+ "hook": [
+  {
+   "t": "Dix. Neuf. Huit.",
+   "size": 150
+  },
+  {
+   "t": "Tu connais ce compte à rebours.",
+   "size": 92,
+   "gold": true
+  }
+ ],
+ "hook_fin": "compte à rebours",
+ "generique": "Comme celle-ci",
+ "images": [
+  {
+   "id": "feux"
+  },
+  {
+   "id": "etincelles",
+   "at": "À zéro tout le monde"
+  },
+  {
+   "id": "montre",
+   "at": "Pourtant regarde bien"
+  },
+  {
+   "id": "photos",
+   "at": "Pas une photo"
+  },
+  {
+   "id": "brouillard",
+   "at": "Maintenant essaie de toucher"
+  },
+  {
+   "id": "horizon",
+   "at": "Tu ne trouves rien"
+  },
+  {
+   "id": "carte",
+   "at": "L'autre te laisse"
+  },
+  {
+   "id": "rideau",
+   "at": "Le trouble commence"
+  },
+  {
+   "id": "soupe",
+   "at": "Tu es à table"
+  },
+  {
+   "id": "chaise",
+   "at": "Et ta chaise est"
+  },
+  {
+   "id": "goutte",
+   "at": "Le temps lui-même"
+  },
+  {
+   "id": "guirlande",
+   "at": "Une soirée avec"
+  },
+  {
+   "id": "insomnie",
+   "at": "Une nuit d'inquiétude"
+  },
+  {
+   "id": "montre2",
+   "at": "L'horloge n'a pas"
+  },
+  {
+   "id": "dandelion",
+   "at": "Dans la joie le temps"
+  },
+  {
+   "id": "givre",
+   "at": "Dans la peine il ne"
+  },
+  {
+   "id": "bougie",
+   "at": "Regarde une bougie"
+  },
+  {
+   "id": "fenetre",
+   "at": "Et toi essaie de respirer"
+  },
+  {
+   "id": "herbes",
+   "at": "Tout ce qui est vivant"
+  },
+  {
+   "id": "boussole",
+   "at": "Cela ne veut pas dire"
+  },
+  {
+   "id": "lanterne",
+   "at": "Et si un souvenir te"
+  },
+  {
+   "id": "carnet",
+   "at": "Alors une proposition"
+  },
+  {
+   "id": "voilage",
+   "at": "Ce que tu vois"
+  },
+  {
+   "id": "photos2",
+   "at": "Si hier revient"
+  },
+  {
+   "id": "route",
+   "at": "Si demain s'invite"
+  },
+  {
+   "id": "lac",
+   "at": "Tu n'as pas toute une vie"
+  },
+  {
+   "id": "galaxie",
+   "at": "Si tu sais prendre soin"
+  },
+  {
+   "id": "aube",
+   "at": "Et toi où étais-tu"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Essaie de toucher hier.",
+   "at": "Essaie de toucher hier",
+   "size": 100
+  },
+  {
+   "t": "Hier, c'est ta mémoire.",
+   "at": "Hier c'est ta mémoire",
+   "y": 470
+  },
+  {
+   "t": "Demain, c'est ton imagination.",
+   "at": "Demain c'est ton imagination",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Deux cadeaux",
+   "at": "Ce sont deux cadeaux",
+   "size": 110
+  },
+  {
+   "t": "…qu'on prend pour la vie elle-même.",
+   "at": "on les prend pour la vie",
+   "gold": true
+  },
+  {
+   "t": "Une phrase de mardi",
+   "at": "une phrase de mardi",
+   "y": 470
+  },
+  {
+   "t": "L'entretien de lundi",
+   "at": "entretien de lundi",
+   "y": 600
+  },
+  {
+   "t": "Ta chaise est presque vide.",
+   "at": "Et ta chaise est",
+   "gold": true
+  },
+  {
+   "t": "Le temps est étrange.",
+   "at": "Le temps lui-même",
+   "size": 100
+  },
+  {
+   "t": "Une belle soirée. Déjà ?",
+   "at": "Tu regardes l'heure déjà",
+   "size": 100,
+   "gold": true
+  },
+  {
+   "t": "Une nuit d'inquiétude…",
+   "at": "Une nuit d'inquiétude",
+   "size": 100
+  },
+  {
+   "t": "L'horloge n'a pas changé.",
+   "at": "L'horloge n'a pas changé"
+  },
+  {
+   "t": "Dans la joie, il file.",
+   "at": "Dans la joie le temps",
+   "y": 470,
+   "gold": true
+  },
+  {
+   "t": "Dans la peine, il ne passe plus.",
+   "at": "Dans la peine il ne",
+   "y": 600
+  },
+  {
+   "t": "Ni hier. Ni demain.",
+   "at": "Sa flamme ne brûle",
+   "size": 100
+  },
+  {
+   "t": "Elle brûle maintenant.",
+   "at": "Elle brûle maintenant",
+   "size": 110,
+   "gold": true
+  },
+  {
+   "t": "Essaie de respirer pour demain.",
+   "at": "essaie de respirer"
+  },
+  {
+   "t": "Ce qui vit, vit maintenant.",
+   "at": "Tout ce qui est vivant",
+   "gold": true
+  },
+  {
+   "t": "Tu peux préparer demain.",
+   "at": "Tu peux préparer demain",
+   "y": 470
+  },
+  {
+   "t": "Mais tu le prépares aujourd'hui.",
+   "at": "Mais c'est aujourd'hui",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Un souvenir trop lourd ? Parles-en.",
+   "at": "Et si un souvenir te"
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Une seule respiration",
+   "at": "le temps d'une seule",
+   "size": 110
+  },
+  {
+   "t": "Qu'est-ce qui est vraiment là ?",
+   "at": "Qu'est-ce qui est vraiment",
+   "size": 100,
+   "gold": true
+  },
+  {
+   "t": "Voir. Entendre. Respirer.",
+   "at": "Ce que tu vois"
+  },
+  {
+   "t": "« souvenir »",
+   "at": "Si hier revient",
+   "y": 470,
+   "size": 100
+  },
+  {
+   "t": "« imagination »",
+   "at": "Si demain s'invite",
+   "y": 600,
+   "size": 100,
+   "gold": true
+  },
+  {
+   "t": "Tu as un instant à vivre.",
+   "at": "Tu as un instant",
+   "size": 100
+  },
+  {
+   "t": "Prends soin de celui-ci.",
+   "at": "Si tu sais prendre soin",
+   "size": 100,
+   "gold": true
+  },
+  {
+   "t": "Où étais-tu, pendant que tu écoutais ?",
+   "at": "où étais-tu",
+   "size": 100,
+   "gold": true
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · HIER, DEMAIN",
+   "at": "Ce sont deux cadeaux",
+   "fin": "Le temps lui-même"
+  },
+  {
+   "label": "II · L'HORLOGE",
+   "at": "Le temps lui-même",
+   "fin": "Regarde une bougie"
+  },
+  {
+   "label": "III · LA FLAMME",
+   "at": "Regarde une bougie",
+   "fin": "Imagine ta vie"
+  }
+ ],
+ "rupture": {
+  "fin": "Même l'éternité",
+  "reperes": {
+   "ligne": "Imagine ta vie comme",
+   "gauche": "À gauche tout ce",
+   "droite": "À droite tout ce",
+   "effHier": "Efface ce qui n'est plus",
+   "effDemain": "Efface ce qui n'est pas",
+   "reste": "Il reste un point",
+   "approche": "Approche-toi",
+   "souffle": "il y a ton souffle",
+   "bruits": "Les bruits autour",
+   "terre": "La terre entière",
+   "tout": "Tout ce qui existe"
+  }
+ },
+ "mot": {
+  "avant": "Même l'éternité se vit…",
+  "at": "ici",
+  "t": "ici",
+  "fin": "Cela ne veut pas dire"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui vit un peu plus tard."
+}
