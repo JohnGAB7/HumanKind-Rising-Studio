@@ -1,0 +1,9 @@
+{
+  "musique": {"nom": "musique", "duree": 48, "texte": "Warm intimate original Christmas ambient piece: soft felt piano and delicate celesta, tender and slow, around 60 BPM, a gentle string pad joins in the middle and lifts with quiet hope, then resolves on one long warm chord with a faint glockenspiel sparkle, spacious reverb, cozy winter night feeling, original melody, no existing carol, no drums, no vocals"},
+  "effets": [
+    {"nom": "neige", "duree": 10, "texte": "Very quiet snowy winter night outdoors, soft light wind, hushed and peaceful, no footsteps"},
+    {"nom": "foyer", "duree": 10, "texte": "Cozy fireplace gently crackling in a quiet living room, warm and soft"},
+    {"nom": "allumette", "duree": 2, "texte": "A single match being struck softly and lighting a candle, close and delicate"},
+    {"nom": "clochettes", "duree": 5, "texte": "Soft distant tiny sleigh bells and one warm chime with a long gentle shimmering decay, magical and tender"}
+  ]
+}
