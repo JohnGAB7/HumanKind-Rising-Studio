@@ -16,7 +16,8 @@ Version du 06/12/2026, après la remarque de John : les vidéos animées, malgr�
 
 ## 2. Quand publier
 
-- **Heure** : ouvrir TikTok → Profil → menu → Outils pour créateurs → Analytics → **Abonnés** → « Activité des abonnés ». Publier **environ 1 h avant le pic** indiqué. À défaut, pour un public francophone européen, les créneaux habituels sont **12 h – 13 h** et **19 h – 21 h** en semaine, **10 h – 12 h** le week-end.
+- **Heure (règle de John, 26/12/2026)** : HumanKind Rising publie **le matin, avant 8 h 30** (heure de Bruxelles), sur toutes les plateformes. Les conseils ci-dessous ne servent plus qu'à choisir l'heure dans ce créneau.
+- **Ancien conseil** : ouvrir TikTok → Profil → menu → Outils pour créateurs → Analytics → **Abonnés** → « Activité des abonnés ». Publier **environ 1 h avant le pic** indiqué. À défaut, pour un public francophone européen, les créneaux habituels sont **12 h – 13 h** et **19 h – 21 h** en semaine, **10 h – 12 h** le week-end.
 - **Rythme** : régulier plutôt que massif. Le compte a publié presque chaque jour ; mieux vaut **3 à 4 vidéos par semaine, toujours aux mêmes heures**, et laisser chaque vidéo vivre 24 à 48 h avant la suivante.
 - **Espacement des thèmes** : deux sujets proches (ex. colère 010 et 007) au moins à 2 semaines d'écart.
 

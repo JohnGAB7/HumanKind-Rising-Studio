@@ -4,6 +4,7 @@ Liste déposée par Claude (compte principal, fil « Produire les vidéos HumanK
 
 ## Règles en vigueur (rappel)
 
+- **Horaire (John, 26/12, 12 h 32)** : toutes les publications HumanKind Rising sortent **le matin, avant 8 h 30** (heure de Bruxelles), sur toutes les plateformes, aux mêmes dates. Heures proposées : YouTube, Facebook et brouillon TikTok à 7 h, Instagram à 8 h. Plus de créneau à 19 h (Actu-Basics DEC-127).
 - **Format (John, 24/12, 15 h 15)** : pour l'instant, on fait **toujours des épisodes longs** pour YouTube (16:9), avec leur équivalent vertical (9:16) pour TikTok et Instagram, au modèle de FB01 à FB09. Plus de nouveau court isolé.
 - **Stock** (John, 20/12) : deux publications par jour. On ne produit que si le stock de vidéos prêtes (rendues, non publiées) descend à 10 ou moins. **Compter le stock avant de produire.**
 - **Doublons** (John, 21/12) : avant toute production, vérifier `docs/CATALOGUE-TIKTOK.md` et les épisodes longs FB01 à FB07.
@@ -15,7 +16,7 @@ Liste déposée par Claude (compte principal, fil « Produire les vidéos HumanK
 
 ## Tâches, par ordre de priorité
 
-1. **Ne PAS programmer les épisodes longs sur YouTube.** John (23/12) : c'est déjà fait par le robot d'Actu-Basics. Traces : lots quotidiens `lot-2026-12-2N-youtube-hkr-anglais` du dépôt Actu-Basics. FB02 https://youtu.be/_5i0-o-SX0E (21/12), FB03 https://youtu.be/7FTJK5yX5yI (22/12), FB04 https://youtu.be/b0XF0feMfN4 (23/12), tous à 19 h. Facebook : lot `2026-12-20-humankind-longues` (FB01 à FB07, 19 h, du 20 au 26/12). Pour éviter les doublons, ne toucher à rien côté robot.
+1. **Ne PAS programmer les épisodes longs sur YouTube.** John (23/12) : c'est déjà fait par le robot d'Actu-Basics. Traces : lots quotidiens `lot-2026-12-2N-youtube-hkr-anglais` du dépôt Actu-Basics. FB02 https://youtu.be/_5i0-o-SX0E (21/12), FB03 https://youtu.be/7FTJK5yX5yI (22/12), FB04 https://youtu.be/b0XF0feMfN4 (23/12), tous à 19 h (avant la règle du matin du 26/12). Facebook : lot `2026-12-20-humankind-longues` (FB01 à FB07, 19 h, du 20 au 26/12). Pour éviter les doublons, ne toucher à rien côté robot.
 2. **PR #27** (épisodes longs FB01 à FB07, `docs/BANQUE-ENSEIGNEMENTS.md`, provenance de la 026) : la garder fusionnable (fusionner `master` dedans en cas de conflit), puis demander à John son « fusionne ». Elle porte la banque d'enseignements S01 et S02, indispensable pour la suite.
 3. **Mettre à jour `docs/CATALOGUE-TIKTOK.md` et `ETAT-DU-PROJET.md`** avec ce qui est réellement publié depuis le 19/12 : 020 v2.2 (TikTok le 20/12 au matin, publiée par John), épisodes longs FB01 à FB07, et les courts 021, 026, 027 et 028 s'ils sont sortis. Source : l'inventaire du robot Actu-Basics (`publication.yml` avec `verifier=true`, lu par le fil Diffusion) ou John. Ne jamais deviner une date.
 4. **Compter le stock HumanKind.** Le 24/12, le stock prêt est très bas : courts 021, 026, 027, 028 (moins ceux déjà publiés) et épisodes longs FB05 à FB07, programmés jusqu'au 26/12. Il est sous 10, donc la production reprend.
