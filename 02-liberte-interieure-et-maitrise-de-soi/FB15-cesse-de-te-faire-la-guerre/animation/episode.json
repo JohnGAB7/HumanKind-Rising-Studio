@@ -13,7 +13,7 @@
   }
  ],
  "hook_fin": "quatre secondes",
- "generique": "Fais le compte",
+ "generique": "Sur vingt-quatre heures",
  "images": [
   {
    "id": "cafe"
@@ -162,11 +162,6 @@
    "at": "Et les vingt-neuf",
    "size": 110,
    "gold": true
-  },
-  {
-   "t": "Vingt-quatre heures",
-   "at": "Sur vingt-quatre heures",
-   "size": 110
   },
   {
    "t": "Quelques minutes, peut-être",
