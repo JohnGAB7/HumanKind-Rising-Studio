@@ -1,0 +1,45 @@
+Ce matin, quelqu'un t'a fait une remarque. <break time="0.3s" /> Elle a duré quatre secondes. <break time="0.9s" />
+Ce soir, tu te la répètes pour la trentième fois. <break time="0.9s" />
+Eux, ils t'ont piqué une fois. <break time="0.3s" /> Et les vingt-neuf autres ? <break time="1.2s" />
+
+Fais le compte d'une journée ordinaire. <break time="0.3s" /> Sur vingt-quatre heures, combien de temps les autres t'ont-ils vraiment blessé ? <break time="0.9s" />
+Un regard. <break time="0.3s" /> Un mot de travers. <break time="0.3s" /> Un klaxon. <break time="0.3s" /> Quelques minutes, peut-être. <break time="0.9s" />
+Le reste du temps, ils sont passés à autre chose. <break time="0.3s" /> Mais en toi, ça continue. <break time="1.2s" />
+
+Contre ce qui vient du dehors, on peut se défendre. <break time="0.3s" /> On répond. <break time="0.3s" /> On s'éloigne. <break time="0.3s" /> On ferme la porte. <break time="0.9s" />
+Mais comment fermer la porte à celui qui est déjà à l'intérieur ? <break time="0.9s" />
+Il connaît tes points faibles. <break time="0.3s" /> Il sait à quelle heure tu ne dors pas. <break time="0.3s" /> Et il parle avec ta propre voix. <break time="0.9s" />
+« Tu aurais dû. » <break time="0.3s" /> « Tu n'es pas à la hauteur. » <break time="0.3s" /> « Tu vas encore tout gâcher. » <break time="1.2s" />
+
+Ce n'est pas un monstre. <break time="0.3s" /> C'est peut-être une vieille sentinelle. <break time="0.9s" />
+Un jour, tu as eu mal. <break time="0.3s" /> Et une part de toi s'est promis que cela n'arriverait plus. <break time="0.9s" />
+Depuis, elle monte la garde. <break time="0.3s" /> Elle te gronde, avant que les autres ne le fassent. <break time="0.3s" /> Elle croit te protéger. <break time="1.2s" />
+
+Mais tant qu'elle est en alerte, elle voit des ennemis partout. <break time="0.9s" />
+On te fait un compliment. <break time="0.3s" /> « Qu'est-ce qu'il me veut ? » <break time="0.3s" /> On te propose de l'aide. <break time="0.3s" /> « On me croit incapable. » <break time="0.3s" /> On t'aime. <break time="0.3s" /> « Ça ne durera pas. » <break time="0.9s" />
+Même le bien qu'on te fait finit par ressembler à une menace. <break time="1.2s" />
+
+Entends-moi bien. <break time="0.3s" /> Rien de tout cela n'est ta faute. <break time="0.9s" />
+Et si quelqu'un te fait du mal, jour après jour, ce n'est pas dans ta tête. <break time="0.3s" /> Protège-toi. <break time="0.3s" /> Demande de l'aide. <break time="0.9s" />
+Si c'est la voix du dedans qui devient trop dure, ne reste pas seul avec elle. <break time="0.3s" /> Parles-en à quelqu'un. <break time="1.2s" />
+
+Imagine une boule de verre, avec de la neige dedans. <break time="0.9s" />
+Dehors, tout est calme. <break time="0.3s" /> C'est à l'intérieur que souffle la tempête. <break time="0.3s" /> Et la main qui la secoue, sans le vouloir, c'est souvent la tienne. <break time="0.9s" />
+Pose-la. <break time="0.3s" /> N'enlève rien. <break time="0.3s" /> Ne force rien. <break time="0.3s" /> Attends. <break time="0.9s" />
+Les flocons descendent, un à un. <break time="0.3s" /> Et au milieu, il y avait une petite maison, avec une lumière. <break time="0.3s" /> Elle était là depuis le début. <break time="0.9s" />
+Ce qui reste, quand tu cesses de secouer, c'est… la paix. <break time="1.2s" />
+
+Et avec elle, quelque chose se libère. <break time="0.3s" /> Toute cette force que tu dépensais à te battre contre toi, elle te revient. <break time="0.9s" />
+Une idée arrive. <break time="0.3s" /> Un geste que tu croyais trop difficile devient plus simple. <break time="0.9s" />
+Tu n'étais pas incapable. <break time="0.3s" /> Tu étais occupé à te défendre. <break time="1.2s" />
+
+Alors, une proposition pour cette semaine. <break time="0.9s" />
+Quand quelque chose te pique, pose-toi une seule question : « Dehors, ou dedans ? » <break time="0.9s" />
+Si c'est dehors, réponds, ou éloigne-toi. <break time="0.3s" /> Si c'est dedans, pose la main sur ta poitrine. <break time="0.3s" /> Et dis-toi ce que tu dirais à un ami. <break time="0.9s" />
+Pas un grand discours. <break time="0.3s" /> Une phrase. <break time="0.3s" /> « Tu as fait de ton mieux, aujourd'hui. » <break time="1.2s" />
+
+Les autres continueront de passer. <break time="0.3s" /> Certains te piqueront encore. <break time="0.3s" /> Mais tu n'es pas obligé de finir leur travail. <break time="0.9s" />
+Le jour où le dehors ne décide plus de ce qui se passe en toi, tu es libre. <break time="0.9s" />
+Et toi… comment te parles-tu, quand personne n'écoute ? <break time="1.2s" />
+
+Si cet épisode t'a parlé, partage-le à quelqu'un qui est trop dur avec lui-même.
