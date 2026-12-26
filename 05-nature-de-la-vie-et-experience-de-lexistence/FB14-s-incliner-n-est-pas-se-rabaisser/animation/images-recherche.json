@@ -1,0 +1,112 @@
+[
+ {
+  "id": "telephone",
+  "q": "vintage telephone table",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "bougies",
+  "q": "meditation candles calm",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "temple",
+  "q": "temple misty morning",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "montagne",
+  "q": "mountain lake reflection sunrise",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "arbre",
+  "q": "lone old tree field",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "pierre",
+  "q": "stacked stones zen water",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "graine",
+  "q": "seedling soil sprout",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "foret",
+  "q": "forest sunbeams",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ecorce",
+  "q": "tree bark texture",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "eau",
+  "q": "water drop ripple",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "herbe",
+  "q": "grass bending wind",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "horizon",
+  "q": "horizon sea dawn",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "rue",
+  "q": "city street tree autumn",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "porte",
+  "q": "old doors hallway",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "marche",
+  "q": "market fruit stall",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "fleur",
+  "q": "flower opening dew",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "verre",
+  "q": "glass of water light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "sentier",
+  "q": "forest path morning",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "brume",
+  "q": "mountain fog layers",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ciel",
+  "q": "sunrise clouds",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "vallee",
+  "q": "valley sunrise winter",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "epis",
+  "q": "wheat field sunset",
+  "orientation": "horizontal"
+ }
+]
