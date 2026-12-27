@@ -29,11 +29,17 @@ jobs:
       noms: ${{ steps.l.outputs.noms }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
       - id: l
         env:
           UNE: ${{ github.event.inputs.recette }}
+          AVANT: ${{ github.event.before }}
         run: |
-          if [ -n "$UNE" ]; then N=$(jq -cn --arg n "$UNE" '[$n]'); else N=$(ls outils/extraits/recettes/*.json | xargs -n1 basename | sed 's/\.json$//' | jq -Rnc '[inputs]'); fi
+          # Si seules des recettes ont changé, ne rendre que celles-là ; si l'outil a changé, tout rendre
+          F=$(git diff --name-only --diff-filter=d "$AVANT" HEAD -- outils/extraits 2>/dev/null || true)
+          if [ -z "$F" ] || echo "$F" | grep -qv '^outils/extraits/recettes/'; then F=$(ls outils/extraits/recettes/*.json); fi
+          if [ -n "$UNE" ]; then N=$(jq -cn --arg n "$UNE" '[$n]'); else N=$(echo "$F" | xargs -n1 basename | sed 's/\.json$//' | jq -Rnc '[inputs]'); fi
           echo "noms=$N" >> "$GITHUB_OUTPUT"
 
   rendu:
