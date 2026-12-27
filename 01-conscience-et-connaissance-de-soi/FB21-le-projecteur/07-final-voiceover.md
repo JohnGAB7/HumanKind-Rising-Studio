@@ -6,7 +6,7 @@ Adapté d'anciennes publications HumanKind Rising, à la demande de John (27/12/
 
 - Titre YouTube proposé : Confiance en soi : et si personne ne te regardait ?
 - Recherche visée : « confiance en soi » : 6 600 recherches par mois en France ; « syndrome de l'imposteur » : 14 800 (Google, relevé du 27/12/2026)
-- Longueur : 518 mots
+- Longueur : 519 mots
 - Extrait vertical prévu : L'entrée dans la pièce jusqu'à « ce que tu pensais d'eux », puis le théâtre.
 
 ## Publications d'origine
@@ -50,7 +50,7 @@ On l'attend comme un feu vert. « Quand j'aurai confiance, je me lancerai. » C'
 Elle ne tombe pas du ciel. Elle se construit. Un petit pas, avec la peur dans la poche. Puis un autre.
 Ceux qui ont l'air sûrs d'eux ont peut-être peur, eux aussi. Ils ont simplement cessé d'attendre qu'elle parte.
 
-Imagine un théâtre vide. Une scène. Et ce projecteur, braqué sur toi, qui t'aveugle.
+Imagine un théâtre, le soir. Une scène. Et ce projecteur, braqué sur toi, qui t'aveugle.
 Tu mets la main devant les yeux. Tu cherches qui le tient. Tu montes l'escalier, tout en haut, dans le noir.
 Il n'y a personne. Juste une chaise. Et sur la chaise… ta veste.
 Alors tu poses les mains sur la lampe. Et doucement, tu la tournes. Vers la salle.
