@@ -8,6 +8,28 @@
 
 ## 0. À LIRE EN PREMIER — fin du relais, 19/12/2026 (compte secondaire → compte principal)
 
+### ▶ 27/12/2026, 2 h 50 : passation du second compte au compte principal
+
+**Mots de JG (27/12, 2 h 42) :** « Passe le traval à l'autre tu n'as plus assez de crédits ». Ce projet (second compte) transmet donc le suivi des épisodes longs HumanKind Rising au compte principal.
+
+**1. Urgent, aujourd'hui 27/12 : envois YouTube des épisodes 6 et 7** (JG les veut aujourd'hui)
+- Lots validés : `2026-12-27-1-youtube-humankind-fb06` (« Tu n'es pas tes pensées », 11 h) et `2026-12-27-2-youtube-humankind-fb07` (« Ton passé n'écrit pas ton avenir », 15 h). Le lot `2026-12-27-youtube-humankind-rattrapage` est annulé, ne pas le relancer.
+- Le quota YouTube revient à 9 h. **Vers 9 h 10** : si le robot n'est pas passé depuis 9 h 05, lancer `publication.yml` sur `main` avec `essai=false`. Aucun autre envoi ni inventaire YouTube avant.
+- Vérifier que les deux vidéos sont « programmee » et donner les liens à JG. Après 13 h, l'épisode 6 serait « manquee » ; après 17 h, l'épisode 7.
+- Au même passage : épisodes 10 et 11 à 7 h (28 et 29/12), et copie `EjKWspXF10g` en privé.
+
+**2. À suivre**
+- **Copie Facebook de « Ta vie n'est pas un calcul »** (`1184516227881260`) : l'empêcher de sortir le 20/01 (doublon, DEC-130). Pas encore fait. JG n'a pas demandé de suppression.
+- **Épisode 15 « Cesse de te faire la guerre »** : repoussé à février par JG. Lot `2027-02-07-humankind-fb15` validé (YouTube, TikTok, Instagram). Facebook : 25/01 au prochain passage du robot, puis 07/02 à partir du 15/01 (`planifiees.yaml`). Vérifier les deux étapes. Le jour est notre proposition.
+- **Dates libres** : 2, 3 et 4/01. L'épisode 17 « Joue, même sans gagner » est envisagé le 2/01 ; son fil transmet lui-même, comme celui sur la liberté de répondre.
+- **Veille des sorties** (Actu-Basics, PR #437) : elle écrit sur #88 quand un épisode manque. Garder des identifiants du type `youtube-humankind-fb16`.
+
+**3. PR en attente du « fusionne » de JG** (rendues et livrées ; JG n'a encore accordé aucune de ces fusions ; `[skip ci]` obligatoire dans le titre)
+- #32 : épisodes 11 et 14 (dossiers `FB09-ta-vie-n-est-pas-un-calcul` et `FB14-…`). « Namasté » vers 0:15 de l'épisode 14 est à écouter, la transcription hésite.
+- #41 : épisode 12. #42 : épisode 13. #47 : épisode 15.
+
+**4. Règles de JG** : accord avant chaque voix ElevenLabs ; sorties à 7 h, Instagram à 8 h (DEC-127) ; épisodes longs seulement pour l'instant ; comparer la leçon, pas seulement le titre, avant de programmer ; ne produire que si le stock est à 10 ou moins.
+
 ### 028 « La première union » (20/12/2026)
 
 Enseignement de John du 20/12 (mains jointes contre l'anxiété). Source, voix off v1, légende et 5 visuels sur la branche `claude/028-production`. Mise de côté puis **production demandée par John le 20/12 à 8 h 07** ; publication conseillée début février (2 semaines après la 023).
