@@ -1,0 +1,139 @@
+{
+ "episode": "FB09-ce-que-tu-refuses-te-gouverne",
+ "segments": [
+  [
+   "Un compliment",
+   "comme une épine"
+  ],
+  [
+   "Pourquoi",
+   "Il s'installe"
+  ],
+  [
+   "Et toi",
+   "qui te gouverne encore"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Un compliment,",
+   "size": 104
+  },
+  {
+   "t": "et tu l'oublies.",
+   "size": 104
+  },
+  {
+   "t": "Une critique…",
+   "size": 118,
+   "gold": true
+  }
+ ],
+ "hook_fin": "pendant des semaines",
+ "images": [
+  {
+   "id": "brise",
+   "x": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "id": "epine",
+   "at": "La souffrance",
+   "x": [
+    0.45,
+    0.62
+   ]
+  },
+  {
+   "id": "foret",
+   "at": "Faisons une petite",
+   "x": [
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "ne pense pas à un singe"
+  },
+  {
+   "id": "singe",
+   "at": "Alors",
+   "x": [
+    0.52,
+    0.48
+   ]
+  },
+  {
+   "id": "labyrinthe",
+   "at": "C'est la nature du mental",
+   "x": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "mur",
+   "at": "Et c'est ce qui se passe",
+   "x": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "vagues",
+   "at": "Mais dans ce rejet",
+   "x": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "id": "ocean",
+   "at": "Et toi",
+   "x": [
+    0.3,
+    0.42
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Pourquoi ?",
+   "at": "Pourquoi",
+   "size": 150,
+   "gold": true
+  },
+  {
+   "t": "Ne pense pas à un singe.",
+   "at": "ne pense pas à un singe",
+   "fin": "Aucun singe",
+   "size": 112
+  },
+  {
+   "t": "Plus tu essaies, plus il est là.",
+   "at": "Plus tu essaies",
+   "size": 104
+  },
+  {
+   "t": "Ce que tu refuses ne disparaît pas.",
+   "at": "Ce que tu refuses",
+   "size": 100
+  },
+  {
+   "t": "Il s'installe.",
+   "at": "Il s'installe",
+   "size": 140,
+   "gold": true
+  },
+  {
+   "t": "Que refuses-tu encore ?",
+   "at": "qui es-tu en train",
+   "fin": "gouverne encore",
+   "size": 110
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un qui rumine."
+}

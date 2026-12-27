@@ -1,0 +1,79 @@
+name: Extraits verticaux plein écran
+
+# Rend chaque recette de outils/extraits/recettes/ : passage d'un épisode long, voix et musique existantes, 9:16.
+# Ne publie rien et ne dépose rien dans le dépôt : les MP4 restent dans l'artefact « extraits-<nom> » du run.
+on:
+  workflow_dispatch:
+    inputs:
+      recette:
+        description: "Nom d'une recette (ex. E09-ne-pense-pas-a-un-singe) ; vide = toutes"
+        required: false
+        default: ""
+  push:
+    branches-ignore: [master]
+    paths:
+      - "outils/extraits/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: extraits-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      noms: ${{ steps.l.outputs.noms }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        env:
+          UNE: ${{ github.event.inputs.recette }}
+        run: |
+          if [ -n "$UNE" ]; then N=$(jq -cn --arg n "$UNE" '[$n]'); else N=$(ls outils/extraits/recettes/*.json | xargs -n1 basename | sed 's/\.json$//' | jq -Rnc '[inputs]'); fi
+          echo "noms=$N" >> "$GITHUB_OUTPUT"
+
+  rendu:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        nom: ${{ fromJson(needs.liste.outputs.noms) }}
+    env:
+      NOM: ${{ matrix.nom }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Installer Playwright, Chromium et ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm init -y >/dev/null
+          npm install playwright@1.48.2
+          npx playwright install --with-deps chromium
+      - name: Préparer le montage et le son
+        run: python3 outils/extraits/preparer.py "outils/extraits/recettes/$NOM.json" "$RUNNER_TEMP/x"
+      - name: Rendre
+        run: node outils/extraits/rendre.js "$RUNNER_TEMP/x" "$PWD/$NOM.mp4" --workers 4
+      - name: Contrôle technique
+        run: |
+          F="$NOM.mp4"
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,pix_fmt -of default=nw=1 "$F" | tee "$NOM-controle.txt"
+          [ "$(ffprobe -v error -select_streams v -show_entries stream=codec_name,width,height,pix_fmt -of csv=p=0 "$F")" = "h264,1080,1920,yuv420p" ]
+          ffprobe -v error -select_streams a -show_entries stream=codec_name -of csv=p=0 "$F" | grep -q aac
+          # Au-delà de 3 minutes, Instagram ne recommande plus le Reel et YouTube n'en fait plus un Short
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "$F" | awk '{ exit !($1 <= 90) }'
+          ffmpeg -v error -xerror -i "$F" -f null -
+          ffmpeg -hide_banner -i "$F" -vn -af ebur128=peak=true -f null - 2>&1 | grep -E "^ +(I|Peak):" | tail -2 | tee -a "$NOM-controle.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extraits-${{ matrix.nom }}
+          path: |
+            ${{ matrix.nom }}.mp4
+            ${{ matrix.nom }}-controle.txt
+          retention-days: 30

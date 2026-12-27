@@ -1,0 +1,155 @@
+{
+ "episode": "FB02-ta-colere-te-brule-en-premier",
+ "segments": [
+  [
+   "Combien de fois",
+   "en colère"
+  ],
+  [
+   "La colère ne t'arrive pas",
+   "Elle se fabrique en toi"
+  ],
+  [
+   "Quand tu réagis",
+   "avant même que tu aies pu voir"
+  ],
+  [
+   "Entre l'étincelle",
+   "un espace"
+  ],
+  [
+   "La prochaine fois que la chaleur",
+   "Pour choisir"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Combien de fois as-tu regretté",
+   "size": 80
+  },
+  {
+   "t": "une phrase dite",
+   "size": 112
+  },
+  {
+   "t": "en trois secondes ?",
+   "size": 112,
+   "gold": true
+  }
+ ],
+ "hook_fin": "en trois secondes",
+ "images": [
+  {
+   "id": "allumette",
+   "x": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "vagues",
+   "at": "Une porte qui claque",
+   "x": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "id": "flamme",
+   "at": "On dit",
+   "x": [
+    0.52,
+    0.46
+   ]
+  },
+  {
+   "id": "engrenages",
+   "at": "La colère ne t'arrive pas",
+   "x": [
+    0.6,
+    0.76
+   ]
+  },
+  {
+   "id": "racines",
+   "at": "Quand tu réagis",
+   "x": [
+    0.55,
+    0.65
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "Entre l'étincelle"
+  },
+  {
+   "id": "eau",
+   "at": "La prochaine fois",
+   "x": [
+    0.44,
+    0.44
+   ]
+  },
+  {
+   "id": "lac",
+   "at": "Trois respirations",
+   "x": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "id": "sentier",
+   "at": "Pas pour te retenir",
+   "x": [
+    0.45,
+    0.5
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "« Il m'a mis en colère. »",
+   "at": "Il m'a mis en colère",
+   "size": 108
+  },
+  {
+   "t": "Elle se fabrique en toi.",
+   "at": "Elle se fabrique",
+   "fin": "en toi",
+   "size": 112,
+   "gold": true
+  },
+  {
+   "t": "C'est ta mémoire qui répond.",
+   "at": "C'est ta mémoire",
+   "size": 104
+  },
+  {
+   "t": "Entre l'étincelle et l'incendie",
+   "at": "Entre l'étincelle",
+   "fin": "l'incendie",
+   "size": 78
+  },
+  {
+   "t": "un espace.",
+   "at": "un espace",
+   "size": 170,
+   "gold": true
+  },
+  {
+   "t": "Respire. Trois fois.",
+   "at": "respire",
+   "fin": "Lentement",
+   "size": 124,
+   "gold": true
+  },
+  {
+   "t": "Pour choisir.",
+   "at": "Pour choisir",
+   "size": 140,
+   "gold": true
+  }
+ ],
+ "envoi": "Garde-le pour la prochaine colère."
+}

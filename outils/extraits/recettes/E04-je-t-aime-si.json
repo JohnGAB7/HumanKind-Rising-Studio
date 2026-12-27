@@ -1,0 +1,147 @@
+{
+ "episode": "FB04-aimer-n-est-pas-posseder",
+ "segments": [
+  [
+   "Et si ce que tu appelles amour",
+   "ainsi"
+  ],
+  [
+   "Mais on le vit",
+   "souvent ainsi"
+  ],
+  [
+   "Le problème n'est pas l'amour",
+   "l'étouffer"
+  ],
+  [
+   "Un amour qui retient",
+   "Il libère"
+  ],
+  [
+   "Et toi",
+   "sans rien attendre"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Et si ce que tu appelles",
+   "size": 86
+  },
+  {
+   "t": "amour",
+   "size": 170,
+   "gold": true
+  },
+  {
+   "t": "était une négociation ?",
+   "size": 90
+  }
+ ],
+ "hook_fin": "une négociation",
+ "images": [
+  {
+   "id": "rose",
+   "x": [
+    0.62,
+    0.7
+   ]
+  },
+  {
+   "id": "lettre",
+   "at": "Je t'aime si tu restes",
+   "x": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "id": "enlaces",
+   "at": "Mais on le vit",
+   "x": [
+    0.42,
+    0.55
+   ]
+  },
+  {
+   "id": "cage",
+   "at": "Le problème n'est pas",
+   "x": [
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "id": "sable",
+   "at": "trop fort on finit",
+   "x": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "id": "oiseau",
+   "at": "Un amour qui retient",
+   "x": [
+    0.32,
+    0.45
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "L'amour véritable"
+  },
+  {
+   "id": "rayons",
+   "at": "Et toi",
+   "x": [
+    0.42,
+    0.5
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "« Je t'aime, si… »",
+   "at": "Je t'aime si tu restes",
+   "fin": "rends heureux",
+   "size": 130
+  },
+  {
+   "t": "Le problème, c'est le contrôle.",
+   "at": "C'est le contrôle",
+   "size": 104,
+   "gold": true
+  },
+  {
+   "t": "Des clauses. Des comptes. Des dettes.",
+   "at": "avec des clauses",
+   "fin": "des dettes",
+   "size": 100
+  },
+  {
+   "t": "Serrer trop fort, c'est étouffer.",
+   "at": "trop fort on finit",
+   "fin": "l'étouffer",
+   "size": 100
+  },
+  {
+   "t": "L'amour véritable",
+   "at": "L'amour véritable",
+   "fin": "retient pas",
+   "size": 100
+  },
+  {
+   "t": "libère.",
+   "at": "Il libère",
+   "size": 190,
+   "gold": true
+  },
+  {
+   "t": "Qui aimer, sans rien attendre ?",
+   "at": "qui pourrais-tu",
+   "fin": "rien attendre",
+   "size": 100
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un que tu aimes."
+}

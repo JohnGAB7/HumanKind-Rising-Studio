@@ -1,0 +1,144 @@
+{
+ "episode": "FB10-tu-es-une-possibilite",
+ "segments": [
+  [
+   "Une fleur de jasmin",
+   "son humanité"
+  ],
+  [
+   "Un jasmin restera",
+   "entre tes mains"
+  ],
+  [
+   "Tu n'es pas un destin",
+   "une possibilité"
+  ],
+  [
+   "Et toi",
+   "dans le monde"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Une fleur de jasmin",
+   "size": 92
+  },
+  {
+   "t": "n'a jamais à se demander",
+   "size": 80
+  },
+  {
+   "t": "qui elle est.",
+   "size": 118,
+   "gold": true
+  }
+ ],
+ "hook_fin": "qui elle est",
+ "images": [
+  {
+   "id": "jasmin",
+   "x": [
+    0.62,
+    0.68
+   ]
+  },
+  {
+   "id": "bouton",
+   "at": "Elle s'ouvre",
+   "x": [
+    0.4,
+    0.48
+   ]
+  },
+  {
+   "id": "fleurs",
+   "at": "Alors pourquoi",
+   "x": [
+    0.55,
+    0.48
+   ]
+  },
+  {
+   "id": "graine",
+   "at": "Un jasmin restera",
+   "x": [
+    0.55,
+    0.6
+   ]
+  },
+  {
+   "id": "horizon",
+   "at": "Mais toi",
+   "x": [
+    0.42,
+    0.55
+   ]
+  },
+  {
+   "id": "mains",
+   "at": "Personne ne décide",
+   "x": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "Tu n'es pas un destin"
+  },
+  {
+   "id": "sommet",
+   "at": "Et toi",
+   "x": [
+    0.55,
+    0.72
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Pourquoi pas nous ?",
+   "at": "Alors pourquoi",
+   "fin": "son humanité",
+   "size": 110
+  },
+  {
+   "t": "Perdre.",
+   "at": "tu peux perdre",
+   "fin": "perdre ton humanité",
+   "size": 130
+  },
+  {
+   "t": "Garder.",
+   "at": "Tu peux la garder",
+   "size": 130
+  },
+  {
+   "t": "Élever.",
+   "at": "Ou tu peux l'élever",
+   "fin": "le divin",
+   "size": 150,
+   "gold": true
+  },
+  {
+   "t": "Tout est entre tes mains.",
+   "at": "Tout cela est entre",
+   "fin": "tes mains",
+   "size": 108
+  },
+  {
+   "t": "Tu es une possibilité.",
+   "at": "Tu es",
+   "fin": "une possibilité",
+   "size": 130,
+   "gold": true
+  },
+  {
+   "t": "Quel parfum veux-tu laisser ?",
+   "at": "quel parfum",
+   "fin": "dans le monde",
+   "size": 104
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un qui se cherche."
+}
