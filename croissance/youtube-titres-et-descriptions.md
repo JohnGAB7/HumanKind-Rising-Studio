@@ -2,7 +2,7 @@
 
 Pourquoi changer : les épisodes en ligne ont le texte de Facebook, sans les chapitres. Les titres sont beaux, mais personne ne les tape dans la recherche. Chaque nouveau titre commence par la question que l'on se pose ; le titre d'origine reste sur la miniature et dans la description.
 
-Le volume de recherche de ces expressions n'a pas été mesuré : elles suivent les titres qui marchent dans la niche en français.
+Les mots de tête viennent des recherches Google en France (moyenne mensuelle relevée le 27/12/2026) : bonheur 33 100, dépendance affective 12 100, lâcher prise 9 900, destin 5 400, overthinking 3 600, tourner la page 1 600, trouver sa voie 1 300, gestion des émotions 1 300, rumination mentale 1 000, rupture amoureuse 1 000. « Comment arrêter de trop penser » n'en fait que 70 et « karma » renvoie surtout à des chansons et des films : écartés.
 
 À faire dans YouTube Studio › Contenu › la vidéo › Détails. Le commentaire est à écrire puis à épingler.
 
@@ -12,7 +12,7 @@ Le volume de recherche de ces expressions n'a pas été mesuré : elles suivent 
 **Titre**
 
 ```
-Comment changer son destin quand on croit que tout est écrit
+Peut-on changer son destin ? Ce qu'il coûte vraiment
 ```
 
 **Description**
@@ -52,13 +52,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Comment calmer sa colère avant de le regretter
+Calmer sa colère : trois respirations pour gérer ses émotions
 ```
 
 **Description**
 
 ```
-Comment calmer sa colère sur le moment, sans la retenir et sans exploser : trois respirations, avant de répondre.
+La gestion des émotions commence dans une fraction de seconde : comment calmer sa colère, sans la retenir et sans exploser.
 
 Combien de fois as-tu regretté une phrase dite en trois secondes ?
 
@@ -92,13 +92,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Qui es-tu, sans tout ce que tu possèdes ?
+Lâcher prise : qui es-tu, sans ce que tu possèdes ?
 ```
 
 **Description**
 
 ```
-Apprendre à lâcher prise commence par une question simple : qui suis-je, sans ce que j'ai ?
+Lâcher prise commence par une question simple : qui suis-je, sans ce que j'ai ?
 
 Si l'on t'enlevait tout ce que tu possèdes… que resterait-il de toi ?
 
@@ -132,13 +132,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Aimer sans contrôler : quand l'amour devient une négociation
+Aimer sans dépendance affective : l'amour n'est pas un contrat
 ```
 
 **Description**
 
 ```
-Comment aimer quelqu'un sans le contrôler, sans tout attendre, et sans se perdre ?
+Comment aimer sans contrôler, sans tout attendre de l'autre, et sortir de la dépendance affective ?
 
 Et si ce que tu appelles amour… était parfois une négociation ?
 
@@ -172,13 +172,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Comment vivre l'instant présent, même les jours ordinaires
+Le bonheur n'est pas ailleurs : vivre l'instant présent
 ```
 
 **Description**
 
 ```
-Comment vivre l'instant présent quand on attend toujours que ça aille mieux ?
+Et si le bonheur ne dépendait pas du lieu ? Vivre l'instant présent, quand on attend toujours que ça aille mieux.
 
 Et si le plus beau des lieux… était celui où tu te trouves déjà ?
 
@@ -212,13 +212,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Comment arrêter de trop penser : tu n'es pas tes pensées
+Overthinking : tu n'es pas tes pensées
 ```
 
 **Description**
 
 ```
-Comment arrêter de trop penser ? Pas en luttant contre tes pensées, mais en retrouvant la distance entre elles et toi.
+Overthinking, pensées qui tournent en boucle : comment arrêter de trop penser en retrouvant la distance entre ta tête et toi.
 
 Il y a une voix dans ta tête qui ne s'arrête presque jamais… et tu l'appelles « moi ».
 
@@ -252,13 +252,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Se libérer du passé : « je suis comme ça » n'est pas une fatalité
+Tourner la page : ton passé n'écrit pas ton avenir
 ```
 
 **Description**
 
 ```
-Comment se libérer du passé sans l'effacer ? En cessant de lui laisser écrire la suite.
+Comment tourner la page sans effacer son passé ? En cessant de lui laisser écrire la suite.
 
 « Je suis comme ça. Je n'y peux rien. » Et si c'était seulement ton passé qui parlait ?
 
@@ -292,13 +292,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Après une rupture : non, tu n'as pas échoué à aimer
+Rupture amoureuse ou familiale : tu n'as pas échoué à aimer
 ```
 
 **Description**
 
 ```
-Se reconstruire après une rupture commence par une distinction : la relation a pu échouer, pas ton amour.
+Se remettre d'une rupture commence par une distinction : la relation a pu échouer, pas ton amour.
 
 Il y a des relations qui se brisent sans bruit… et une petite voix qui murmure : « J'ai échoué à aimer. »
 
@@ -332,13 +332,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Pourquoi une critique te hante : comment arrêter de ruminer
+Rumination mentale : pourquoi une critique te hante
 ```
 
 **Description**
 
 ```
-Comment arrêter de ruminer une critique ou une blessure ? D'abord en comprenant pourquoi ce que tu refuses reste.
+Rumination mentale : pourquoi une critique reste des semaines, et comment lâcher prise sans se battre contre elle.
 
 Un compliment, tu l'oublies le soir même. Une critique te suit pendant des semaines. Pourquoi ?
 
@@ -372,13 +372,13 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Titre**
 
 ```
-Que faire de ta vie ? Tu n'es pas un destin déjà écrit
+Trouver sa voie : tu n'es pas un destin déjà écrit
 ```
 
 **Description**
 
 ```
-Que faire de sa vie quand on doute de sa place ? Une fleur n'a pas le choix. Toi, si.
+Comment trouver sa voie quand on doute de sa place ? Une fleur n'a pas le choix. Toi, si.
 
 Une fleur de jasmin répand toujours son parfum. Alors pourquoi chaque être humain ne répand-il pas son humanité ?
 
