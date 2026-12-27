@@ -30,7 +30,7 @@ const loadImg = src => new Promise(r => { const i = new Image(); i.onload = () =
 function layers() {
   VOILE = new OffscreenCanvas(W, H); let x = VOILE.getContext("2d");
   let g = x.createLinearGradient(0, 0, 0, H);
-  [[0, .34], [.16, .12], [.32, .36], [.52, .36], [.64, .54], [.76, .52], [1, .74]].forEach(([p, a]) => g.addColorStop(p, rgba(C.night, a)));
+  [[0, .34], [.16, .12], [.32, .36], [.5, .4], [.62, .62], [.72, .64], [1, .76]].forEach(([p, a]) => g.addColorStop(p, rgba(C.night, a)));
   x.fillStyle = g; x.fillRect(0, 0, W, H);
   // grain discret : unifie les photos agrandies
   for (let k = 0; k < 4; k++) {
@@ -102,13 +102,12 @@ function accroche(t) {
     y += hs[li];
   });
 }
-// ombre douce derrière le texte fort : lisible même sur une photo claire ou chargée
-function ombre(a) {
+// voile en bande pleine largeur derrière un texte : lisible sur une photo claire ou chargée, sans tache visible
+function bande(y, h, a) {
   if (a <= 0) return;
-  ctx.save(); ctx.translate(TX, 800); ctx.scale(1, 0.55);
-  const g = ctx.createRadialGradient(0, 0, 60, 0, 0, 640);
-  g.addColorStop(0, rgba(C.night, 0.6 * a)); g.addColorStop(0.5, rgba(C.night, 0.42 * a)); g.addColorStop(1, rgba(C.night, 0));
-  ctx.fillStyle = g; ctx.fillRect(-640, -640, 1280, 1280); ctx.restore();
+  const g = ctx.createLinearGradient(0, y - h, 0, y + h);
+  for (let i = 0; i <= 12; i++) g.addColorStop(i / 12, rgba(C.night, a * Math.pow(Math.sin(Math.PI * i / 12), 2)));
+  ctx.fillStyle = g; ctx.fillRect(0, y - h, W, 2 * h);
 }
 let actif = 0;
 function textes(t) {
@@ -149,7 +148,7 @@ window.renderFrame = t => {
     ctx.beginPath(); ctx.arc(d.x + Math.sin(t * .4 + d.ph) * 14, y, d.s, 0, 6.283); ctx.fill(); });
   ctx.globalAlpha = 1 - n; ctx.globalCompositeOperation = "overlay"; ctx.drawImage(GRAIN[Math.floor(t * 12) % 4], 0, 0, W, H); ctx.globalCompositeOperation = "source-over"; ctx.globalAlpha = 1;
   const n0 = P.textes.reduce((m, x) => Math.max(m, ss(x.a - 0.3, x.a + 0.2, t) * (1 - ss(x.b - 0.3, x.b + 0.2, t))), 1 - ss(P.hook_fin, P.hook_fin + 0.5, t));
-  ombre(n0 * (1 - n));
+  bande(800, 520, 0.5 * n0 * (1 - n));
   accroche(t); textes(t); if (t < P.fin_voix + 0.4) sousTitres(t); fin(t);
 };
 window.ready = (async () => {
