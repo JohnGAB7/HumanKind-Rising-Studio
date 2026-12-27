@@ -64,13 +64,16 @@ jobs:
         run: |
           F="$NOM.mp4"
           ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,pix_fmt -of default=nw=1 "$F" | tee "$NOM-controle.txt"
-          [ "$(ffprobe -v error -select_streams v -show_entries stream=codec_name,width,height,pix_fmt -of csv=p=0 "$F")" = "h264,1080,1920,yuv420p" ]
-          ffprobe -v error -select_streams a -show_entries stream=codec_name -of csv=p=0 "$F" | grep -q aac
-          # Au-delà de 3 minutes, Instagram ne recommande plus le Reel et YouTube n'en fait plus un Short
-          ffprobe -v error -show_entries format=duration -of csv=p=0 "$F" | awk '{ exit !($1 <= 90) }'
+          # Au-delà de 3 minutes, Instagram ne recommande plus le Reel et YouTube n'en fait plus un Short : 90 s au plus
+          ffprobe -v error -show_streams -show_format -of json "$F" | jq -e '
+            (.streams[] | select(.codec_type == "video")) as $v |
+            if $v.codec_name != "h264" or $v.width != 1080 or $v.height != 1920 or $v.pix_fmt != "yuv420p" then error("format vidéo inattendu")
+            elif ([.streams[] | select(.codec_type == "audio" and .codec_name == "aac")] | length) != 1 then error("piste AAC absente")
+            elif (.format.duration | tonumber) > 90 then error("plus de 90 secondes") else "Format : OK" end'
           ffmpeg -v error -xerror -i "$F" -f null -
           ffmpeg -hide_banner -i "$F" -vn -af ebur128=peak=true -f null - 2>&1 | grep -E "^ +(I|Peak):" | tail -2 | tee -a "$NOM-controle.txt"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: extraits-${{ matrix.nom }}
           path: |
