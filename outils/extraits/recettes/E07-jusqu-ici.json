@@ -1,0 +1,141 @@
+{
+ "episode": "FB07-ton-passe-n-ecrit-pas-ton-avenir",
+ "segments": [
+  [
+   "Combien de fois",
+   "jamais déposé"
+  ],
+  [
+   "Une parole d'il y a dix ans",
+   "tu la portes"
+  ],
+  [
+   "Quand tu te surprends",
+   "continue de l'écrire"
+  ],
+  [
+   "Et toi",
+   "maintenant"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "« Je suis comme ça.",
+   "size": 110
+  },
+  {
+   "t": "C'est mon caractère.",
+   "size": 96
+  },
+  {
+   "t": "Je n'y peux rien. »",
+   "size": 112,
+   "gold": true
+  }
+ ],
+ "hook_fin": "Je n'y peux rien",
+ "images": [
+  {
+   "id": "miroir",
+   "x": [
+    0.49,
+    0.49
+   ]
+  },
+  {
+   "id": "photos",
+   "at": "Derrière cette phrase",
+   "x": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "valise",
+   "at": "Une parole d'il y a dix ans",
+   "x": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "rearview",
+   "at": "Quand tu te surprends",
+   "x": [
+    0.55,
+    0.68
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "Jusqu'ici j'ai été"
+  },
+  {
+   "id": "terre",
+   "at": "Et toute la suite",
+   "x": [
+    0.38,
+    0.32
+   ]
+  },
+  {
+   "id": "plume",
+   "at": "Tu es la main",
+   "x": [
+    0.45,
+    0.58
+   ]
+  },
+  {
+   "id": "sentier",
+   "at": "Et toi",
+   "x": [
+    0.5,
+    0.52
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Une blessure. Un échec.",
+   "at": "Une blessure",
+   "fin": "Un échec",
+   "size": 108
+  },
+  {
+   "t": "Tu la portes encore.",
+   "at": "Parce que tu la portes",
+   "size": 116
+  },
+  {
+   "t": "« Jusqu'ici, j'ai été comme ça. »",
+   "at": "Jusqu'ici j'ai été comme ça",
+   "size": 100
+  },
+  {
+   "t": "Jusqu'ici.",
+   "at": "Jusqu'ici et toute",
+   "size": 180,
+   "gold": true
+  },
+  {
+   "t": "Tu n'es pas ton histoire.",
+   "at": "Tu n'es pas ton histoire",
+   "size": 108
+  },
+  {
+   "t": "Tu es la main qui l'écrit.",
+   "at": "Tu es la main",
+   "fin": "l'écrire",
+   "size": 108,
+   "gold": true
+  },
+  {
+   "t": "Quelle page, maintenant ?",
+   "at": "quelle page",
+   "fin": "maintenant",
+   "size": 108
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un qui porte son passé."
+}

@@ -1,0 +1,150 @@
+{
+ "episode": "FB06-tu-n-es-pas-tes-pensees",
+ "segments": [
+  [
+   "Il y a une voix",
+   "tu l'appelles moi"
+  ],
+  [
+   "Une pensée c'est comme",
+   "la vérité sur toi"
+  ],
+  [
+   "Alors où es-tu",
+   "le ciel"
+  ],
+  [
+   "Et toi",
+   "la voix dans ta tête"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Il y a une voix",
+   "size": 112
+  },
+  {
+   "t": "dans ta tête",
+   "size": 112
+  },
+  {
+   "t": "qui ne s'arrête jamais.",
+   "size": 94,
+   "gold": true
+  }
+ ],
+ "hook_fin": "presque jamais",
+ "images": [
+  {
+   "id": "brume",
+   "x": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "bruit",
+   "at": "Elle commente",
+   "x": [
+    0.3,
+    0.55
+   ]
+  },
+  {
+   "id": "labyrinthe",
+   "at": "Et sans même y penser",
+   "x": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "id": "nuage",
+   "at": "Une pensée c'est comme",
+   "x": [
+    0.32,
+    0.24
+   ]
+  },
+  {
+   "id": "tempete",
+   "at": "Le problème n'est pas",
+   "x": [
+    0.45,
+    0.62
+   ]
+  },
+  {
+   "id": "vitre",
+   "at": "Alors où es-tu",
+   "x": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "ciel",
+   "at": "D'un côté",
+   "x": [
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "Tu n'es pas les nuages"
+  },
+  {
+   "id": "etoiles",
+   "at": "Et toi",
+   "x": [
+    0.36,
+    0.46
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Tu l'appelles « moi ».",
+   "at": "tu l'appelles moi",
+   "size": 116,
+   "gold": true
+  },
+  {
+   "t": "Une pensée passe.",
+   "at": "Elle apparaît",
+   "fin": "Elle passe",
+   "size": 116
+  },
+  {
+   "t": "Dit-elle la vérité sur toi ?",
+   "at": "Le problème c'est de croire",
+   "fin": "la vérité sur toi",
+   "size": 104
+  },
+  {
+   "t": "Où es-tu, toi ?",
+   "at": "Alors où es-tu",
+   "fin": "dans tout cela",
+   "size": 124
+  },
+  {
+   "t": "Tu n'es pas les nuages.",
+   "at": "Tu n'es pas les nuages",
+   "size": 108
+  },
+  {
+   "t": "Tu es le ciel.",
+   "at": "Tu es le ciel",
+   "size": 150,
+   "gold": true
+  },
+  {
+   "t": "Qui écoute, en ce moment ?",
+   "at": "en ce moment la voix",
+   "fin": "dans ta tête",
+   "size": 104
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un qui pense trop."
+}
