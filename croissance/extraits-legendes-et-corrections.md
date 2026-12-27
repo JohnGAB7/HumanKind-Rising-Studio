@@ -107,6 +107,103 @@ Quel parfum veux-tu laisser dans le monde ?
 ```
 
 
+## E08-relation-sans-bruit (épisode 8)
+
+**Titre du Short** : Tu n'as pas échoué à aimer
+
+```
+Il y a des relations qui se brisent sans bruit.
+
+Une relation peut finir. Pas ton amour.
+
+Quelle douceur attends-tu encore de quelqu'un d'autre ?
+
+Épisode complet sur YouTube : HumanKind Rising 🕊️
+
+#rupture #relation #amour #guérison
+```
+
+## E11-cent-pour-cent-logique (épisode 11)
+
+**Titre du Short** : Ton plus beau moment inutile ?
+
+```
+Pense à ta vie de façon 100 % logique. Il manque quelque chose, non ?
+
+Aucun de tes plus beaux moments n'était utile. Et ce sont eux que tu gardes.
+
+Raconte ton plus beau moment inutile en commentaire.
+
+Épisode complet sur YouTube : HumanKind Rising 🕊️
+
+#bonheur #sensdelavie #instantprésent #conscience
+```
+
+## E12-celui-d-a-cote (épisode 12)
+
+**Titre du Short** : Mais celui d'à côté ?
+
+```
+Aimer quelqu'un à l'autre bout du monde, c'est facile. Mais celui d'à côté ?
+
+On peut fermer sa porte sans fermer son cœur.
+
+Qui est à côté de toi, en ce moment ?
+
+Épisode complet sur YouTube : HumanKind Rising 🕊️
+
+#relations #famille #amour #bienveillance
+```
+
+## E13-essaie-de-toucher-hier (épisode 13)
+
+**Titre du Short** : Essaie de toucher hier
+
+```
+Essaie de toucher hier. Vas-y.
+
+Hier, c'est ta mémoire. Demain, c'est ton imagination. Et ta chaise, là, est presque vide.
+
+Où étais-tu pendant cette vidéo ?
+
+Épisode complet sur YouTube : HumanKind Rising 🕊️
+
+#instantprésent #pleineconscience #stress #troppenser
+```
+
+## E14-pourquoi-saluer-un-arbre (épisode 14)
+
+**Titre du Short** : Pourquoi saluer un arbre ?
+
+```
+Pourquoi saluer un arbre ?
+
+S'incliner n'est pas se rabaisser. L'un baisse les yeux, l'autre les ouvre.
+
+Trois fois aujourd'hui, salue en silence. Dis-nous qui, ou quoi.
+
+Épisode complet sur YouTube : HumanKind Rising 🕊️
+
+#gratitude #respect #nature #conscience
+```
+
+## E15-trente-fois (épisode 15)
+
+**Titre du Short** : 4 secondes, répétées 30 fois
+
+```
+On t'a fait une remarque de quatre secondes. Tu te l'es répétée trente fois.
+
+Dehors, ou dedans ? Pose-toi la question avant de te juger.
+
+Comment te parles-tu, quand personne n'écoute ?
+
+Épisode complet sur YouTube : HumanKind Rising 🕊️
+
+#estimedesoi #confianceensoi #ruminer #bienveillance
+```
+
+
 # Corrections à faire à la main
 
 **Instagram, lien de la bio** : le lien actuel mène à une page TikTok qui n'existe pas (`tiktok.com/@humankindrising`). Les bons liens :

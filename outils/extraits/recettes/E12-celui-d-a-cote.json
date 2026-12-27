@@ -1,0 +1,167 @@
+{
+ "episode": "FB12-aime-celui-qui-est-la",
+ "branche": "claude/project-thread-bu4cpi",
+ "segments": [
+  [
+   "Aimer quelqu'un",
+   "une autre histoire"
+  ],
+  [
+   "C'est la personne",
+   "En toi"
+  ],
+  [
+   "Aimer c'est peut",
+   "son cœur"
+  ],
+  [
+   "Et toi",
+   "en ce moment"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Aimer quelqu'un",
+   "size": 112
+  },
+  {
+   "t": "à l'autre bout du monde,",
+   "size": 80
+  },
+  {
+   "t": "c'est facile.",
+   "size": 130,
+   "gold": true
+  }
+ ],
+ "hook_fin": "c'est facile",
+ "images": [
+  {
+   "id": "planete",
+   "x": [
+    0.62,
+    0.58
+   ]
+  },
+  {
+   "id": "evier",
+   "at": "Il ne laisse",
+   "x": [
+    0.45,
+    0.6
+   ]
+  },
+  {
+   "id": "palier",
+   "at": "Mais celui qui",
+   "x": [
+    0.35,
+    0.55
+   ]
+  },
+  {
+   "id": "train",
+   "at": "C'est la personne",
+   "x": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "tasse",
+   "at": "Ton frère",
+   "x": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "Pas en lui"
+  },
+  {
+   "id": "racines",
+   "at": "Aimer c'est peut",
+   "x": [
+    0.68,
+    0.6
+   ]
+  },
+  {
+   "id": "portail",
+   "at": "Tu peux dire",
+   "x": [
+    0.48,
+    0.54
+   ]
+  },
+  {
+   "id": "lumiere",
+   "at": "On peut fermer",
+   "x": [
+    0.62,
+    0.72
+   ]
+  },
+  {
+   "id": "oiseaux",
+   "at": "Et toi",
+   "x": [
+    0.42,
+    0.38
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Mais celui d'à côté ?",
+   "at": "Mais celui qui",
+   "fin": "autre histoire",
+   "size": 116,
+   "gold": true
+  },
+  {
+   "t": "Tu ne l'as pas choisi.",
+   "at": "Tu ne l'as",
+   "fin": "choisi",
+   "size": 112
+  },
+  {
+   "t": "Pas en lui.",
+   "at": "Pas en lui",
+   "size": 120
+  },
+  {
+   "t": "En toi.",
+   "at": "En toi",
+   "size": 170,
+   "gold": true
+  },
+  {
+   "t": "Aimer, c'est inclure.",
+   "at": "simplement",
+   "fin": "inclure",
+   "size": 118,
+   "gold": true
+  },
+  {
+   "t": "Tu peux dire non.",
+   "at": "Tu peux dire",
+   "fin": "dire non",
+   "size": 116
+  },
+  {
+   "t": "Fermer sa porte, pas son cœur.",
+   "at": "On peut fermer",
+   "fin": "son cœur",
+   "size": 106
+  },
+  {
+   "t": "Qui est à côté de toi ?",
+   "at": "qui est à côté",
+   "fin": "en ce moment",
+   "size": 112
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un tout près de toi."
+}

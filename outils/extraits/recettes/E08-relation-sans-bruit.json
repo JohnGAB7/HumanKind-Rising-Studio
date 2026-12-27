@@ -1,0 +1,149 @@
+{
+ "episode": "FB08-une-relation-peut-echouer-pas-ton-amour",
+ "segments": [
+  [
+   "Il y a des relations",
+   "tout à fait vrai"
+  ],
+  [
+   "L'amour lui est",
+   "à ta place"
+  ],
+  [
+   "Ce n'est pas l'amour qui",
+   "ses épaules"
+  ],
+  [
+   "Que l'autre soit",
+   "reste à toi"
+  ],
+  [
+   "Et toi",
+   "quelqu'un d'autre"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Il y a des relations",
+   "size": 96
+  },
+  {
+   "t": "qui se brisent",
+   "size": 96
+  },
+  {
+   "t": "sans bruit.",
+   "size": 140,
+   "gold": true
+  }
+ ],
+ "hook_fin": "sans bruit",
+ "images": [
+  {
+   "id": "fissure",
+   "x": [
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "id": "table",
+   "at": "Un parent avec",
+   "x": [
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "id": "tempete",
+   "at": "une petite voix",
+   "x": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "id": "fleur",
+   "at": "L'amour lui",
+   "x": [
+    0.72,
+    0.62
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "Une relation peut"
+  },
+  {
+   "id": "sac",
+   "at": "Ce n'est pas l'amour qui",
+   "x": [
+    0.36,
+    0.28
+   ]
+  },
+  {
+   "id": "ocean",
+   "at": "Que l'autre soit",
+   "x": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "id": "aube",
+   "at": "Et toi",
+   "x": [
+    0.36,
+    0.44
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "« J'ai échoué à aimer. »",
+   "at": "J'ai échoué",
+   "fin": "à aimer",
+   "size": 112
+  },
+  {
+   "t": "L'amour se vit en toi.",
+   "at": "C'est quelque chose que tu vis",
+   "fin": "de toi",
+   "size": 112
+  },
+  {
+   "t": "Une relation peut finir.",
+   "at": "Une relation peut",
+   "fin": "se terminer",
+   "size": 108
+  },
+  {
+   "t": "Pas ton amour.",
+   "at": "Mais l'amour",
+   "fin": "à ta place",
+   "size": 140,
+   "gold": true
+  },
+  {
+   "t": "Trop lourd à porter.",
+   "at": "C'est le fardeau",
+   "fin": "ses épaules",
+   "size": 110
+  },
+  {
+   "t": "Ton amour reste à toi.",
+   "at": "ton amour reste",
+   "fin": "à toi",
+   "size": 116,
+   "gold": true
+  },
+  {
+   "t": "Quelle douceur attends-tu ?",
+   "at": "quelle douceur",
+   "fin": "quelqu'un d'autre",
+   "size": 110
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un qui a le cœur lourd."
+}

@@ -1,0 +1,158 @@
+{
+ "episode": "FB13-ta-vie-tient-dans-cet-instant",
+ "branche": "claude/project-thread-qw4e5g",
+ "segments": [
+  [
+   "Essaie de toucher hier",
+   "les deux travaillent maintenant"
+  ],
+  [
+   "Tu es à table",
+   "presque vide"
+  ],
+  [
+   "Regarde une bougie",
+   "Tu ne peux pas"
+  ],
+  [
+   "Tu n'as pas toute",
+   "Celui-ci"
+  ],
+  [
+   "Et toi",
+   "tu écoutais"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Essaie de toucher",
+   "size": 108
+  },
+  {
+   "t": "hier.",
+   "size": 190,
+   "gold": true
+  }
+ ],
+ "hook_fin": "Hier lui-même",
+ "images": [
+  {
+   "id": "montre2",
+   "x": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "id": "brouillard",
+   "at": "Maintenant essaie",
+   "x": [
+    0.5,
+    0.56
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "Hier c'est ta"
+  },
+  {
+   "id": "soupe",
+   "at": "Tu es à table",
+   "x": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "id": "chaise",
+   "at": "Et ta chaise",
+   "x": [
+    0.7,
+    0.76
+   ]
+  },
+  {
+   "id": "bougie",
+   "at": "Regarde une bougie",
+   "x": [
+    0.46,
+    0.5
+   ]
+  },
+  {
+   "id": "dandelion",
+   "at": "Et toi essaie",
+   "x": [
+    0.3,
+    0.42
+   ]
+  },
+  {
+   "id": "lac",
+   "at": "Tu n'as pas toute",
+   "x": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "id": "aube",
+   "at": "Et toi où",
+   "x": [
+    0.55,
+    0.5
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Et demain ?",
+   "at": "de toucher demain",
+   "fin": "trouves rien",
+   "size": 130
+  },
+  {
+   "t": "Hier : ta mémoire.",
+   "at": "Hier c'est ta",
+   "fin": "mémoire",
+   "size": 116
+  },
+  {
+   "t": "Demain : ton imagination.",
+   "at": "Demain c'est ton",
+   "fin": "imagination",
+   "size": 112
+  },
+  {
+   "t": "Ta chaise est presque vide.",
+   "at": "Et ta chaise",
+   "fin": "vide",
+   "size": 108
+  },
+  {
+   "t": "Elle brûle maintenant.",
+   "at": "Elle brûle maintenant",
+   "size": 116
+  },
+  {
+   "t": "Respire… pour demain.",
+   "at": "essaie de respirer",
+   "fin": "ne peux pas",
+   "size": 112
+  },
+  {
+   "t": "Un instant à vivre.",
+   "at": "Tu as un instant",
+   "fin": "Celui-ci",
+   "size": 118,
+   "gold": true
+  },
+  {
+   "t": "Où étais-tu ?",
+   "at": "où étais-tu",
+   "fin": "écoutais",
+   "size": 130
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un qui vit toujours plus tard."
+}

@@ -1,0 +1,166 @@
+{
+ "episode": "FB15-cesse-de-te-faire-la-guerre",
+ "branche": "claude/project-thread-7nrka6",
+ "segments": [
+  [
+   "Ce matin quelqu'un",
+   "neuf autres"
+  ],
+  [
+   "Mais comment fermer",
+   "tout gâcher"
+  ],
+  [
+   "Quand quelque chose te",
+   "ton mieux aujourd'hui"
+  ],
+  [
+   "Et toi",
+   "personne n'écoute"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Ce matin, quelqu'un",
+   "size": 100
+  },
+  {
+   "t": "t'a fait",
+   "size": 100
+  },
+  {
+   "t": "une remarque.",
+   "size": 134,
+   "gold": true
+  }
+ ],
+ "hook_fin": "une remarque",
+ "images": [
+  {
+   "id": "gouttes",
+   "x": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "id": "horloge",
+   "at": "Elle a duré",
+   "x": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "lampebleue",
+   "at": "Ce soir",
+   "x": [
+    0.52,
+    0.46
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "Et les"
+  },
+  {
+   "id": "porte",
+   "at": "Mais comment fermer",
+   "x": [
+    0.6,
+    0.72
+   ]
+  },
+  {
+   "id": "ombre",
+   "at": "Il connaît",
+   "x": [
+    0.72,
+    0.8
+   ]
+  },
+  {
+   "id": "orage",
+   "at": "Tu aurais dû",
+   "x": [
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "id": "phare",
+   "at": "Quand quelque chose te",
+   "x": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "id": "lac",
+   "at": "Si c'est dedans",
+   "x": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "id": "aube",
+   "at": "Et toi",
+   "x": [
+    0.56,
+    0.5
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Quatre secondes.",
+   "at": "quatre secondes",
+   "size": 124
+  },
+  {
+   "t": "Répétée trente fois.",
+   "at": "répètes pour la",
+   "fin": "fois",
+   "size": 116
+  },
+  {
+   "t": "Et les 29 autres ?",
+   "at": "Et les",
+   "fin": "autres",
+   "size": 124,
+   "gold": true
+  },
+  {
+   "t": "Il parle avec ta voix.",
+   "at": "Et il parle",
+   "fin": "propre voix",
+   "size": 112
+  },
+  {
+   "t": "« Tu aurais dû. »",
+   "at": "Tu aurais dû",
+   "size": 130
+  },
+  {
+   "t": "Dehors, ou dedans ?",
+   "at": "Dehors ou dedans",
+   "size": 122,
+   "gold": true
+  },
+  {
+   "t": "« Tu as fait de ton mieux. »",
+   "at": "Tu as fait de",
+   "fin": "aujourd'hui",
+   "size": 112,
+   "gold": true
+  },
+  {
+   "t": "Comment te parles-tu ?",
+   "at": "comment te parles",
+   "fin": "n'écoute",
+   "size": 112
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un qui se juge trop."
+}

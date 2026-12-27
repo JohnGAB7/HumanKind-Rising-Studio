@@ -1,0 +1,162 @@
+{
+ "episode": "FB14-s-incliner-n-est-pas-se-rabaisser",
+ "branche": "claude/project-thread-7k44r6",
+ "segments": [
+  [
+   "Pourquoi saluer",
+   "elle sait"
+  ],
+  [
+   "S'incliner n'est pas",
+   "les ouvre"
+  ],
+  [
+   "Car nous traversons",
+   "s'arrête plus"
+  ],
+  [
+   "Trois fois par jour",
+   "vas boire"
+  ],
+  [
+   "Et toi",
+   "depuis longtemps"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Pourquoi saluer",
+   "size": 112
+  },
+  {
+   "t": "un arbre ?",
+   "size": 150,
+   "gold": true
+  }
+ ],
+ "hook_fin": "un arbre",
+ "images": [
+  {
+   "id": "arbre",
+   "x": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "id": "graine",
+   "at": "Prends une graine",
+   "x": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "id": "foret",
+   "at": "Et pourtant elle",
+   "x": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "S'incliner n'est pas"
+  },
+  {
+   "id": "montagne",
+   "at": "Tu peux dire",
+   "x": [
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "id": "rayon",
+   "at": "Celui qui s'incline",
+   "x": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "rue",
+   "at": "Car nous traversons",
+   "x": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "id": "clairiere",
+   "at": "C'est notre regard",
+   "x": [
+    0.36,
+    0.46
+   ]
+  },
+  {
+   "id": "goutte",
+   "at": "Trois fois par",
+   "x": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "id": "ciel",
+   "at": "Et toi",
+   "x": [
+    0.38,
+    0.5
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Elle sait.",
+   "at": "elle sait",
+   "size": 150,
+   "gold": true
+  },
+  {
+   "t": "S'incliner n'est pas se rabaisser.",
+   "at": "S'incliner n'est pas",
+   "fin": "rabaisser",
+   "size": 106
+  },
+  {
+   "t": "L'un baisse les yeux.",
+   "at": "Celui qui se rabaisse",
+   "fin": "les yeux",
+   "size": 110
+  },
+  {
+   "t": "L'autre les ouvre.",
+   "at": "Celui qui s'incline",
+   "fin": "les ouvre",
+   "size": 120,
+   "gold": true
+  },
+  {
+   "t": "Notre regard ne s'arrête plus.",
+   "at": "C'est notre regard",
+   "fin": "arrête plus",
+   "size": 106
+  },
+  {
+   "t": "Trois fois par jour, salue.",
+   "at": "Trois fois par",
+   "fin": "en silence",
+   "size": 108,
+   "gold": true
+  },
+  {
+   "t": "Devant quoi t'incliner ?",
+   "at": "devant quoi",
+   "fin": "longtemps",
+   "size": 112
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un que tu respectes."
+}

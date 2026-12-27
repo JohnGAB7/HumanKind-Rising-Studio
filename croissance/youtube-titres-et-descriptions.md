@@ -327,7 +327,7 @@ Abonne-toi pour recevoir les prochains épisodes.
 **Playlist** : Aimer sans enfermer
 
 
-## Épisode 9 : Ce que tu refuses te gouverne
+## Épisode 9 : Ta vie n'est pas un calcul
 
 **Titre**
 
@@ -340,26 +340,26 @@ Pourquoi une critique te hante : comment arrêter de ruminer
 ```
 Comment arrêter de ruminer une critique ou une blessure ? D'abord en comprenant pourquoi ce que tu refuses reste.
 
-Un compliment, tu l'oublies le soir même. Une critique te suit pendant des semaines. Pourquoi ?
+Demain, au réveil, pense à ta vie de façon cent pour cent logique. Qu'est-ce qu'il en reste ?
 
-Essaie : pendant 30 secondes, ne pense pas à un singe. Dans cet épisode : pourquoi ce que tu refuses te gouverne, et ce que veut vraiment dire le mot karma.
+La logique tient la maison. Mais dans cet épisode : pourquoi les moments que tu gardes sont souvent ceux qui ne servaient à rien.
 
-00:00 La brise et l'épine
-00:29 L'expérience du singe
-00:56 Ce qui s'installe
-01:33 Ta signature
-02:31 Deux mains
-02:50 Je te vois
-03:20 Le pinceau
+00:00 Cent pour cent logique
+00:37 L'outil
+00:57 La chanson
+01:10 L'amour
+01:45 Les murs et la fenêtre
+02:10 Une chose qui ne sert à rien
+02:48 La maison
 
 Alors, le singe : combien de secondes as-tu tenu ? Réponds en commentaire 👇
 
-Épisode 9 : « Ce que tu refuses te gouverne »
+Épisode 9 : « Ta vie n'est pas un calcul »
 Abonne-toi pour recevoir les prochains épisodes.
 
 🕊️ HumanKind Rising — Pour la beauté de la Vie
 
-#mental #liberté #conscience
+#émerveillement #présence #conscience
 ```
 
 **Commentaire à épingler** : Alors, le singe : combien de secondes as-tu tenu ?

@@ -1,0 +1,155 @@
+{
+ "episode": "FB09-ta-vie-n-est-pas-un-calcul",
+ "branche": "claude/project-thread-7k44r6",
+ "segments": [
+  [
+   "Pense à ta vie",
+   "la rend vivante"
+  ],
+  [
+   "Prends une chanson",
+   "entendu la chanson"
+  ],
+  [
+   "Souviens-toi",
+   "que tu gardes"
+  ],
+  [
+   "Et toi",
+   "de ta vie"
+  ]
+ ],
+ "hook": [
+  {
+   "t": "Pense à ta vie",
+   "size": 110
+  },
+  {
+   "t": "de façon cent pour cent",
+   "size": 84
+  },
+  {
+   "t": "logique.",
+   "size": 150,
+   "gold": true
+  }
+ ],
+ "hook_fin": "cent logique",
+ "images": [
+  {
+   "id": "calcul",
+   "x": [
+    0.75,
+    0.62
+   ]
+  },
+  {
+   "id": "reveil",
+   "at": "Se lever",
+   "x": [
+    0.42,
+    0.36
+   ]
+  },
+  {
+   "id": "couloir",
+   "at": "Sur le papier",
+   "x": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "noir",
+   "at": "ce n'est pas ta vie"
+  },
+  {
+   "id": "partition",
+   "at": "Prends une chanson",
+   "x": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "id": "vinyle",
+   "at": "Tu auras tout",
+   "x": [
+    0.4,
+    0.32
+   ]
+  },
+  {
+   "id": "ballons",
+   "at": "Souviens-toi",
+   "x": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "id": "etoiles",
+   "at": "Un ciel",
+   "x": [
+    0.55,
+    0.7
+   ]
+  },
+  {
+   "id": "jardin",
+   "at": "Aucun de ces",
+   "x": [
+    0.62,
+    0.7
+   ]
+  },
+  {
+   "id": "fenetre",
+   "at": "Et toi",
+   "x": [
+    0.6,
+    0.5
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "t": "Travailler. Dormir. Recommencer.",
+   "at": "Travailler",
+   "fin": "recommencer",
+   "size": 110
+  },
+  {
+   "t": "Ce n'est pas ta vie.",
+   "at": "ce n'est pas ta vie",
+   "size": 122,
+   "gold": true
+  },
+  {
+   "t": "Tout noter… sans l'entendre.",
+   "at": "Tu auras tout",
+   "fin": "la chanson",
+   "size": 106
+  },
+  {
+   "t": "Aucun n'était utile.",
+   "at": "Aucun de ces",
+   "fin": "utile",
+   "size": 112
+  },
+  {
+   "t": "Ce sont eux que tu gardes.",
+   "at": "Et ce sont",
+   "fin": "tu gardes",
+   "size": 112,
+   "gold": true
+  },
+  {
+   "t": "Ton plus beau moment inutile ?",
+   "at": "quel est le",
+   "fin": "de ta vie",
+   "size": 108
+  }
+ ],
+ "envoi": "Envoie-le à quelqu'un qui calcule tout."
+}

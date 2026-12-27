@@ -57,6 +57,14 @@ jobs:
           npm init -y >/dev/null
           npm install playwright@1.48.2
           npx playwright install --with-deps chromium
+      - name: Récupérer l'épisode s'il est encore sur une autre branche
+        run: |
+          R="outils/extraits/recettes/$NOM.json"; B=$(jq -r '.branche // empty' "$R"); E=$(jq -r .episode "$R")
+          if [ -n "$B" ] && ! ls -d 0*/"$E" >/dev/null 2>&1; then
+            git fetch -q --depth 1 origin "$B"
+            D=$(git ls-tree -d --name-only -r FETCH_HEAD | grep -E "^0[^/]*/$E$")
+            git archive FETCH_HEAD "$D" | tar x
+          fi
       - name: Préparer le montage et le son
         run: python3 outils/extraits/preparer.py "outils/extraits/recettes/$NOM.json" "$RUNNER_TEMP/x"
       - name: Rendre

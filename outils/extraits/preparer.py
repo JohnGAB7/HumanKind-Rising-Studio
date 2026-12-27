@@ -3,6 +3,7 @@
 Usage : python3 outils/extraits/preparer.py outils/extraits/recettes/E09-….json <dossier de travail>
 Recette (les repères sont des phrases de la voix de l'épisode, jamais des secondes) :
   episode   : nom du dossier de l'épisode (ex. FB09-ce-que-tu-refuses-te-gouverne)
+  branche   : facultatif, branche où se trouve l'épisode tant qu'il n'est pas sur master (lue par le workflow)
   segments  : [[premiers mots, derniers mots], …] passages gardés, dans l'ordre de l'épisode
   hook      : [{t, size?, gold?}] accroche visible dès la première image ; hook_fin : derniers mots de l'accroche
   images    : [{id, at?, x: [départ, arrivée]}] ; id « noir » = rupture sur fond noir ; x = point visé (0 gauche, 1 droite)
@@ -66,7 +67,7 @@ for debut, fin in recette["segments"]:
     _, j = repere(source, fin, i)
     depuis = j + 1
     a, b = source[i]["s"], source[j]["e"]
-    ca, cb = caler(a, fins, 1.1, 0.6), caler(b, debuts, 1.4, 0.8)
+    ca, cb = caler(a, fins, 1.1, 0.8), caler(b, debuts, 1.4, 0.8)
     if a > 0.3 and ca is None or cb is None and j < len(source) - 1:
         print(f"ATTENTION : pas de silence net autour de « {debut} » ({a:.2f}) ou « {fin} » ({b:.2f})")
     a = 0.0 if a <= 0.3 else max(0.0, (ca if ca is not None else a) - 0.06)
