@@ -1,0 +1,4 @@
+Son « musique » créé par ElevenLabs (Eleven Music (/v1/music, instrumental)) le 2026-12-25, via sons.yml.
+Description : Warm intimate original Christmas ambient piece: soft felt piano and delicate celesta, tender and slow, around 60 BPM, a gentle string pad joins in the middle and lifts with quiet hope, then resolves on one long warm chord with a faint glockenspiel sparkle, spacious reverb, cozy winter night feeling, original melody, no existing carol, no drums, no vocals
+Paramètres : {"music_length_ms": 48000, "force_instrumental": true}
+Licence : usage commercial couvert par la formule payante de John.

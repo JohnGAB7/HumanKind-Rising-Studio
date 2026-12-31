@@ -1,0 +1,22 @@
+codec_name=h264
+codec_type=video
+width=1080
+height=1920
+pix_fmt=yuv420p
+r_frame_rate=30/1
+duration=47.400000
+Aucune piste audio : OK
+Son : 8 piste(s) sous la voix ; volume intégré : -14.8 LUFS
+avec-voix: codec_name=h264
+avec-voix: codec_type=video
+avec-voix: codec_name=aac
+avec-voix: codec_type=audio
+avec-voix: duration=47.400000
+
+CONTRÔLE QUALITÉ — NOEL-2026-joyeux-noel
+
+INFO        Accroche lisible dès t = 0 : Joyeux Noël, à toi.
+INFO        Durée de l'animation : 47,40 s
+INFO        Durée de la voix : 42,40 s
+
+RÉSULTAT : OK (0 avertissement(s))
