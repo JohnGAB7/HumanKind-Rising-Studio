@@ -1,0 +1,122 @@
+[
+ {
+  "id": "reveil",
+  "q": "alarm clock dark night",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "fenetre",
+  "q": "window before dawn blue",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "lit",
+  "q": "bed morning light empty",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ancre",
+  "q": "anchor chain sea",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "coquillage",
+  "q": "shell beach closed",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "ciel",
+  "q": "sky opening light clouds blue",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "galaxie",
+  "q": "milky way stars night",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "voilier",
+  "q": "sailboat sailing wind",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "voile",
+  "q": "white sail wind blue sky",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "port",
+  "q": "harbor boats dawn",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "tempete",
+  "q": "stormy sea waves dark",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "boussole",
+  "q": "compass old map",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "calme",
+  "q": "calm sea sunset",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "maison",
+  "q": "house light window evening",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "pain",
+  "q": "bread table rustic",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "atelier",
+  "q": "wood workshop tools",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "jouets",
+  "q": "wooden toys",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "sillage",
+  "q": "boat wake aerial sea",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "carnet",
+  "q": "notebook pen empty",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "porte",
+  "q": "old door light",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "assiette",
+  "q": "plate sink water",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "barre",
+  "q": "ship wheel",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "etoile",
+  "q": "bright star night sky sea",
+  "orientation": "horizontal"
+ },
+ {
+  "id": "horizon",
+  "q": "sailboat horizon sunrise",
+  "orientation": "horizontal"
+ }
+]
