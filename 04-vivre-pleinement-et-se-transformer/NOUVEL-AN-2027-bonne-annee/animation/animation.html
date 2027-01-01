@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Bonne année 2027</title>
+<style>
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Regular.woff2) format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Montserrat"; src: url(fonts/Montserrat-Light.woff2) format("woff2"); font-weight: 300; }
+  html, body { margin: 0; background: #050b16; }
+  canvas { display: block; width: 360px; height: 640px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// HumanKind Rising — vœux de Nouvel An 2027
+// Animation déterministe : renderFrame(t) dessine l'image à l'instant t (secondes).
+// Gabarit : vœux de Noël 2026 (zone sûre TikTok, accroche lisible à t = 0, fin courte).
+// T = repères de la voix (premier mot de chaque groupe), lus dans voix-off-mots.json.
+// Images : Pixabay (licence Pixabay), voir candidats/credits.json.
+// Rupture : le brouillard s'éteint, une ligne d'or paraît à l'horizon, puis l'aube se lève peu à peu.
+const T = { toi: 1.32, leger: 3.53, cLeger: 5.38, lourd: 7.23, cLourd: 9.32, reves: 12.15, mille: 13.02, souffle: 15.69, retrouver: 18.88, sais: 25.09, ouvas: 25.88, avances: 27.59, savoir: 29.7, annee: 34.06, douce: 35.34, sante: 37.68, paix: 39.44, force: 41.57, epreuves: 42.46, moments: 44.26, aupres: 45.12, sourire: 48.36, meme: 50.93, surprises: 53.64, parfois: 56.91, etsi: 60.41, lechemin: 63.36, aube: 67.73, coup: 69.1, commence: 71.25, lueur: 74.08, avant: 76.73, place: 78.28, presse: 81.2, rythme: 84.16, accueille: 86.75, jour: 89.22, chaque: 91.86, possib: 93.86, doucement: 97.28, confiance: 100.76, bonne2: 103.82, envoie: 106.63, partage: 108.53, fin: 111.76 };
+const HOOK_END = T.leger - 0.55;
+const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = Math.round((T.fin + 5.0) * 10) / 10;
+// Zone sûre TikTok / Reels / Shorts (charte Actu-Basics, 19/12/2026) : textes dans x 90–890, y 250–1440.
+// TX = centre des textes (décalé à gauche, loin des boutons TikTok) ; MAXW = largeur maximale d'une ligne.
+const SAFE = { x0: 90, x1: 890, y0: 250, y1: 1440 }, TX = 490, MAXW = 790;
+const C = {
+  deep: [8, 24, 48], night: [4, 10, 22], black: [0, 0, 0],
+  turq: [64, 200, 196], turqSoft: [120, 220, 214],
+  gold: [232, 200, 130], copper: [214, 138, 84], white: [248, 246, 240],
+};
+const cv = document.getElementById("c");
+const ctx = cv.getContext("2d");
+
+// ---------- outils ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const ss = (a, b, t) => { const k = clamp((t - a) / (b - a)); return k * k * (3 - 2 * k); };
+const easeIO = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const env = (t, a, b, fi = 0.8, fo = 0.8) => ss(a, a + fi, t) * (1 - ss(b - fo, b, t));
+const rgba = (c, a) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${clamp(a)})`;
+const mix = (c1, c2, k) => [lerp(c1[0], c2[0], k), lerp(c1[1], c2[1], k), lerp(c1[2], c2[2], k)];
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+
+
+// ---------- données fixes ----------
+const R = rng(20);
+const dust = Array.from({ length: 140 }, () => ({ x: R() * W, y: R() * H, s: 0.6 + R() * 2.2, v: 6 + R() * 18, ph: R() * 6.28, a: 0.08 + R() * 0.3 }));
+
+// ---------- texte ----------
+function text(str, x, y, { font = "Cormorant", size = 88, style = "normal", weight = 400, color = C.white, alpha = 1, spacing = 0, rise = 0, glow = 18, backing = true } = {}) {
+  if (alpha <= 0.001) return;
+  ctx.save();
+  ctx.font = `${style} ${weight} ${size}px "${font}"`;
+  ctx.letterSpacing = spacing + "px";
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  if (backing) {   // voile sombre derrière le texte pour la lisibilité sur image
+    const w = ctx.measureText(str).width * 0.75 + size;
+    ctx.save(); ctx.translate(x, y); ctx.scale(w / size, 1.1);
+    const vg = ctx.createRadialGradient(0, 0, 0, 0, 0, size);
+    vg.addColorStop(0, `rgba(4,10,22,${0.68 * alpha})`); vg.addColorStop(1, "rgba(4,10,22,0)");
+    ctx.fillStyle = vg; ctx.fillRect(-size, -size, size * 2, size * 2); ctx.restore();
+  }
+  ctx.shadowColor = "rgba(0,0,0,0.6)"; ctx.shadowBlur = glow;
+  ctx.fillStyle = rgba(color, alpha);
+  ctx.fillText(str, x + spacing / 2, y + (1 - alpha) * rise);
+  ctx.restore();
+}
+// Texte qui apparaît mot par mot (t0 = début du premier mot dans la voix)
+function words(str, x, y, t, t0, t1, opts = {}) {
+  x = TX;   // toujours centré dans la zone sûre
+  const parts = str.split(" ");
+  let size = opts.size || 88;
+  const measure = () => {
+    ctx.save();
+    ctx.font = `${opts.style || "normal"} 400 ${size}px "${opts.font || "Cormorant"}"`;
+    ctx.letterSpacing = (opts.spacing || 0) + "px";
+    const w = parts.map(p => ctx.measureText(p).width), s = ctx.measureText(" ").width;
+    ctx.restore();
+    return [w, s, w.reduce((a, b) => a + b, 0) + s * (parts.length - 1)];
+  };
+  let [widths, sp, total] = measure();
+  if (total > MAXW) { size = Math.floor(size * MAXW / total); [widths, sp, total] = measure(); opts = { ...opts, size }; }
+  let xx = x - total / 2;
+  const out = 1 - ss(t1 - 0.6, t1, t);
+  const step = opts.step ?? 0.16;
+  parts.forEach((p, i) => {
+    const a = ss(t0 + i * step, t0 + i * step + 0.5, t) * out;
+    text(p, xx + widths[i] / 2, y, { ...opts, alpha: a * (opts.alpha ?? 1), rise: 18 });
+    xx += widths[i] + sp;
+  });
+}
+
+
+
+// ---------- images fixes animées (zoom, dérive) ----------
+const STILLS = [
+  { id: "feux", a: -0.6, b: T.leger + 0.1, fi: 0.01, fo: 0.6, z: [1.4, 1.08], dx: [0, 0], dy: [0, -60], rot: [0, 0], ease: "out" },
+  { id: "leger", a: T.leger - 0.5, b: T.lourd + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [-30, 40], rot: [0, 0] },
+  { id: "lourd", a: T.lourd - 0.5, b: T.reves + 0.1, fi: 0.6, fo: 0.6, z: [1.16, 1.05], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "projets", a: T.reves - 0.5, b: T.souffle + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.17], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "souffler", a: T.souffle - 0.5, b: T.sais + 0.1, fi: 0.6, fo: 0.6, z: [1.17, 1.05], dx: [0, 0], dy: [10, -20], rot: [0, 0] },
+  { id: "phare", a: T.sais - 0.5, b: T.avances + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [0, -20], rot: [0, 0] },
+  { id: "chemin", a: T.avances - 0.5, b: T.annee + 0.1, fi: 0.6, fo: 0.6, z: [1.04, 1.2], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "douce", a: T.annee - 0.5, b: T.force + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [20, -10], rot: [0, 0] },
+  { id: "force", a: T.force - 0.5, b: T.moments + 0.1, fi: 0.6, fo: 0.6, z: [1.15, 1.05], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "ensemble", a: T.moments - 0.5, b: T.sourire + 0.1, fi: 0.6, fo: 0.6, z: [1.18, 1.05], dx: [0, 0], dy: [0, 10], rot: [0, 0] },
+  { id: "sourire", a: T.sourire - 0.5, b: T.surprises + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.16], dx: [0, 0], dy: [10, -10], rot: [0, 0] },
+  { id: "surprises", a: T.surprises - 0.5, b: T.etsi + 0.1, fi: 0.6, fo: 0.6, z: [1.16, 1.05], dx: [0, 0], dy: [-20, 20], rot: [0, 0] },
+  { id: "brume", a: T.etsi - 0.5, b: T.aube + 0.1, fi: 0.6, fo: 0.6, z: [1.04, 1.22], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "rythme", a: T.presse - 0.5, b: T.jour + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [0, -20], rot: [0, 0] },
+  { id: "jour", a: T.jour - 0.5, b: T.bonne2 + 0.1, fi: 0.6, fo: 0.6, z: [1.16, 1.04], dx: [0, 0], dy: [-20, 20], rot: [0, 0] },
+  { id: "feux", a: T.bonne2 - 0.5, b: 999, fi: 0.9, fo: 0.01, z: [1.04, 1.14], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+];
+
+// ---------- éléments ----------
+function background() {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, rgba(C.deep, 1)); g.addColorStop(1, rgba(C.night, 1));
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+}
+function drawDust(t, amount) {
+  if (amount <= 0) return;
+  dust.forEach(d => {   // poussière d'or : monte lentement
+    const y = H - ((H - d.y + t * d.v * 2.4) % H), x = d.x + Math.sin(t * 0.4 + d.ph) * 14;
+    const a = d.a * 1.8 * (0.6 + 0.4 * Math.sin(t * 1.3 + d.ph)) * amount;
+    ctx.fillStyle = rgba(mix(C.white, C.gold, 0.75), a);
+    ctx.beginPath(); ctx.arc(x, y, d.s * 1.8, 0, 6.283); ctx.fill();
+  });
+}
+// Gerbe d'étincelles d'or (feu d'artifice dessiné) qui s'ouvre, ralentit et retombe
+function burst(t, t0, x, y, size, seed) {
+  const k = (t - t0) / 2.4;
+  if (k <= 0 || k >= 1) return;
+  const r = rng(seed), n = 64;
+  ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.lineCap = "round";
+  for (let i = 0; i < n; i++) {
+    const an = i / n * 6.283 + r() * 0.2, v = size * (0.55 + 0.45 * r()), col = mix(C.gold, C.white, r() * 0.7);
+    const pos = q => { const e = 1 - Math.pow(1 - clamp(q), 3); return [x + Math.cos(an) * v * e, y + Math.sin(an) * v * e + 130 * q * q]; };
+    const [x1, y1] = pos(k), [x0, y0] = pos(k - 0.07);
+    ctx.strokeStyle = rgba(col, 0.8 * Math.pow(1 - k, 1.4)); ctx.lineWidth = 3.4 * (1 - k) + 0.8;
+    ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+  }
+  ctx.restore();
+}
+
+// Rupture — nuit, une ligne d'or à l'horizon, puis la photo « aube » se dévoile depuis le soleil.
+const RUP = [T.aube - 0.7, T.presse + 0.2];
+const SUN = { x: 540, y: 1010 };   // position de la lumière dans visuels/aube.jpg
+const room = document.createElement("canvas"); room.width = W; room.height = H;
+const rctx = room.getContext("2d");
+function scenes(t) {
+  const a = env(t, RUP[0], RUP[1], 0.7, 0.8);
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.fillStyle = rgba([3, 6, 14], 1); ctx.fillRect(0, 0, W, H);
+  const im = IMG.aube, line = ss(T.aube + 0.2, T.aube + 1.8, t);
+  const rise = 0.14 * ss(T.aube + 0.6, T.commence, t) + 0.18 * ss(T.commence, T.avant, t) + 0.68 * ss(T.avant - 0.1, T.presse - 0.5, t);
+  if (im) {
+    const z = lerp(1.0, 1.08, ss(T.aube, T.presse, t)), rx = 380 + 1700 * rise, ry = 60 + 1900 * rise;
+    rctx.setTransform(1, 0, 0, 1, 0, 0);
+    rctx.globalCompositeOperation = "source-over"; rctx.clearRect(0, 0, W, H);
+    rctx.translate(SUN.x, SUN.y); rctx.scale(z, z); rctx.translate(-SUN.x, -SUN.y);
+    rctx.drawImage(im, 0, 0, W, H);
+    rctx.setTransform(1, 0, 0, 1, 0, 0); rctx.globalCompositeOperation = "destination-in";
+    rctx.translate(SUN.x, SUN.y); rctx.scale(rx, ry);
+    const g = rctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+    g.addColorStop(0, `rgba(0,0,0,${line})`); g.addColorStop(0.45, `rgba(0,0,0,${0.75 * line})`); g.addColorStop(1, "rgba(0,0,0,0)");
+    rctx.fillStyle = g; rctx.fillRect(-40, -40, 80, 80);
+    ctx.drawImage(room, 0, 0);
+  }
+  const v = ctx.createLinearGradient(0, 200, 0, 860);   // ombre douce du ciel, pour lire les textes
+  v.addColorStop(0, `rgba(10,12,26,${0.72 * line})`); v.addColorStop(0.6, `rgba(10,12,26,${0.55 * line})`); v.addColorStop(1, "rgba(10,12,26,0)");
+  ctx.fillStyle = v; ctx.fillRect(0, 0, W, 860);
+  // ligne d'or, qui s'efface quand le jour est là
+  const la = line * (1 - 0.85 * ss(0.45, 0.95, rise));
+  ctx.globalCompositeOperation = "lighter"; ctx.translate(SUN.x, SUN.y);
+  ctx.save(); ctx.scale(120 + 460 * line, 5); let h = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+  h.addColorStop(0, rgba([255, 226, 160], 0.95 * la)); h.addColorStop(1, rgba(C.gold, 0)); ctx.fillStyle = h; ctx.fillRect(-1, -1, 2, 2); ctx.restore();
+  ctx.save(); ctx.scale(560 * line + 1, 150); h = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+  h.addColorStop(0, rgba(C.gold, 0.32 * la)); h.addColorStop(1, rgba(C.gold, 0)); ctx.fillStyle = h; ctx.fillRect(-1, -1, 2, 2); ctx.restore();
+  ctx.restore();
+}
+
+const IMG = {};
+function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
+const kOf = (s, t) => { const k = clamp((t - s.a) / (Math.min(s.b, DURATION) - s.a)); return s.ease === "out" ? 1 - Math.pow(1 - clamp(k * 2.2), 3) : easeIO(k); };
+function drawStills(t) {
+  let cover = 0;
+  STILLS.forEach(s => {
+    const al = env(t, s.a, s.b, s.fi, s.fo), im = IMG[s.id];
+    if (al <= 0 || !im) return;
+    const k = kOf(s, t);
+    ctx.save(); ctx.globalAlpha = al;
+    ctx.translate(CX + lerp(s.dx[0], s.dx[1], k), CY + lerp(s.dy[0], s.dy[1], k));
+    ctx.rotate(lerp(s.rot[0], s.rot[1], k));
+    const z = lerp(s.z[0], s.z[1], k); ctx.scale(z, z);
+    const bl = s.blur ? s.blur(t) : 0;
+    if (bl > 0.05) ctx.filter = `blur(${bl.toFixed(2)}px)`;
+    ctx.drawImage(im, -W / 2, -H / 2, W, H);
+    ctx.filter = "none";
+    ctx.restore();
+    cover = Math.max(cover, al);
+  });
+  ctx.fillStyle = rgba(C.night, 0.30 * cover); ctx.fillRect(-40, -40, W + 80, H + 80);   // marge : la respiration de caméra descend sous 1
+  return cover;
+}
+
+
+// Pictogrammes de l'appel (cœur, partage, abonnement), comme dans la 003
+const CTA = [T.partage, T.partage + 0.4, T.partage + 0.8], CTA_OUT = [T.fin + 0.9, T.fin + 1.4];
+function ctaIcons(t, y) {
+  const items = [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]];
+  items.forEach(([kind, label], i) => {
+    const t0 = CTA[i];
+    const al = ss(t0, t0 + 0.7, t) * (1 - ss(CTA_OUT[0], CTA_OUT[1], t));
+    if (al <= 0) return;
+    const x = TX + (i - 1) * 260, yy = y + (1 - al) * 16;
+    ctx.save(); ctx.translate(x, yy); ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.shadowColor = rgba(C.gold, al); ctx.shadowBlur = 16; ctx.strokeStyle = rgba(C.white, al);
+    ctx.beginPath();
+    if (kind === "heart") { ctx.moveTo(0, 26); ctx.bezierCurveTo(-46, -6, -26, -40, 0, -16); ctx.bezierCurveTo(26, -40, 46, -6, 0, 26); }
+    else if (kind === "share") { ctx.moveTo(-24, 24); ctx.quadraticCurveTo(-20, -12, 20, -12); ctx.moveTo(8, -26); ctx.lineTo(24, -12); ctx.lineTo(8, 2); }
+    else { ctx.arc(0, 0, 30, 0, 6.283); ctx.moveTo(-14, 0); ctx.lineTo(14, 0); ctx.moveTo(0, -14); ctx.lineTo(0, 14); }
+    ctx.stroke(); ctx.restore();
+    text(label, x, yy + 72, { font: "Montserrat", weight: 300, size: 26, spacing: 6, color: C.gold, alpha: al });
+  });
+}
+
+// Signature finale : colombe 🕊️ (image de l'émoji, comme dans la 003) + HUMANKIND RISING + POUR LA BEAUTÉ DE LA VIE
+const DOVE = new Image();
+const doveReady = new Promise(r => { DOVE.onload = r; DOVE.onerror = r; DOVE.src = "colombe.png"; });
+const SIG = T.fin + 1.2;
+function signature(t) {
+  const da = ss(SIG, SIG + 1.2, t);
+  if (da > 0 && DOVE.complete && DOVE.naturalWidth) {
+    const s = 128 * lerp(0.9, 1, easeIO(da)), y = 1110 + (1 - easeIO(da)) * 24 + Math.sin(t * 1.1) * 4;
+    ctx.save(); ctx.globalAlpha = da; ctx.shadowColor = rgba(C.gold, 0.55 * da); ctx.shadowBlur = 30;
+    ctx.drawImage(DOVE, TX - s / 2, y - s / 2, s, s); ctx.restore();
+  }
+  text("HUMANKIND RISING", TX, 1250, { font: "Montserrat", weight: 300, size: 46, spacing: 12, alpha: ss(SIG + 0.4, SIG + 1.3, t), rise: 14, glow: 20 });
+  text("POUR LA BEAUTÉ DE LA VIE", TX, 1320, { font: "Montserrat", weight: 300, size: 28, spacing: 9, color: C.gold, alpha: ss(SIG + 0.8, SIG + 1.7, t), rise: 10 });
+}
+
+
+
+// ---------- textes à l'écran (une idée par texte, calés sur la voix) ----------
+// Accroche : toute la question est lisible dès t = 0 (miniature, défilement), chaque mot s'allume quand il est dit.
+function hookLine(parts, y, t, opts) {
+  let size = opts.size;
+  const measure = () => {
+    ctx.save();
+    ctx.font = `${opts.style || "normal"} 400 ${size}px "Cormorant"`;
+    const w = parts.map(p => ctx.measureText(p[0]).width), s = ctx.measureText(" ").width;
+    ctx.restore();
+    return [w, s, w.reduce((a, b) => a + b, 0) + s * (parts.length - 1)];
+  };
+  let [widths, sp, total] = measure();
+  if (total > MAXW) { size = Math.floor(size * MAXW / total); [widths, sp, total] = measure(); opts = { ...opts, size }; }
+  let xx = TX - total / 2;
+  const out = 1 - ss(HOOK_END, HOOK_END + 0.55, t);
+  parts.forEach(([w, t0], i) => {
+    const on = ss(t0 - 0.05, t0 + 0.25, t);
+    const col = mix(C.white, opts.color || C.white, on);
+    text(w, xx + widths[i] / 2, y, { ...opts, color: col, alpha: (0.72 + 0.28 * on) * out, backing: false, glow: 24 });
+    xx += widths[i] + sp;
+  });
+}
+function hook(t) {
+  const a = 1 - ss(HOOK_END, HOOK_END + 0.55, t);
+  if (a <= 0) return;
+  const g = ctx.createLinearGradient(0, 560, 0, 1360);   // voile sombre central pour la lisibilité
+  g.addColorStop(0, "rgba(4,10,22,0)"); g.addColorStop(0.3, `rgba(4,10,22,${0.62 * a})`);
+  g.addColorStop(0.7, `rgba(4,10,22,${0.62 * a})`); g.addColorStop(1, "rgba(4,10,22,0)");
+  ctx.fillStyle = g; ctx.fillRect(0, 560, W, 800);
+  hookLine([["Bonne", 0.0], ["année,", 0.4]], 860, t, { size: 180, color: C.gold });
+  hookLine([["à toi.", T.toi]], 1050, t, { size: 130, style: "italic" });
+}
+
+// ---------- textes à l'écran (une idée par texte, calés sur la voix) ----------
+function lessons(t) {
+  hook(t);
+  const it = { style: "italic" }, or = { style: "italic", color: C.gold };
+  words("À toi qui commences", CX, 430, t, T.leger, T.lourd, { ...it, size: 92 });
+  words("le cœur léger.", CX, 550, t, T.cLeger - 0.2, T.lourd, { ...or, size: 116 });
+  words("Et à toi qui la commences", CX, 430, t, T.lourd, T.reves, { ...it, size: 88 });
+  words("le cœur un peu lourd.", CX, 550, t, T.cLourd - 0.2, T.reves, { ...or, size: 112 });
+  words("À toi qui portes", CX, 430, t, T.reves, T.souffle, { ...it, size: 92 });
+  words("mille rêves, mille projets.", CX, 550, t, T.mille - 0.2, T.souffle, { ...or, size: 112 });
+  words("Et à toi qui souhaites", CX, 430, t, T.souffle, T.sais, { ...it, size: 92 });
+  words("retrouver ton souffle,", CX, 550, t, T.retrouver - 0.2, T.sais, { ...or, size: 112 });
+  words("un peu de calme, de sérénité.", CX, 660, t, T.retrouver + 2.1, T.sais, { ...it, size: 84 });
+  words("À toi qui sais", CX, 430, t, T.sais, T.avances, { ...it, size: 96 });
+  words("où tu vas.", CX, 550, t, T.ouvas - 0.2, T.avances, { ...or, size: 120 });
+  words("Et à toi qui cherches", CX, 430, t, T.avances, T.annee, { ...it, size: 92 });
+  words("encore ton chemin.", CX, 550, t, T.savoir - 0.2, T.annee, { ...or, size: 112 });
+  words("Que cette nouvelle année", CX, 430, t, T.annee, T.sante, { ...it, size: 92 });
+  words("te soit douce.", CX, 550, t, T.douce - 0.2, T.sante, { ...or, size: 120 });
+  words("La santé.", CX, 430, t, T.sante, T.force, { ...it, size: 104 });
+  words("La paix intérieure.", CX, 550, t, T.paix, T.force, { ...or, size: 112 });
+  words("La force", CX, 430, t, T.force, T.moments, { ...it, size: 104 });
+  words("dans les épreuves.", CX, 550, t, T.epreuves - 0.2, T.moments, { ...or, size: 112 });
+  words("De précieux moments", CX, 430, t, T.moments, T.sourire, { ...it, size: 96 });
+  words("avec ceux que tu aimes.", CX, 550, t, T.aupres - 0.2, T.sourire, { ...or, size: 112 });
+  words("Des raisons de sourire,", CX, 430, t, T.sourire, T.surprises, { ...it, size: 92 });
+  words("même les jours ordinaires.", CX, 550, t, T.meme - 0.2, T.surprises, { ...or, size: 112 });
+  words("Et de belles surprises,", CX, 800, t, T.surprises, T.etsi, { ...it, size: 92 });
+  words("là où tu ne les attends pas.", CX, 920, t, T.parfois - 0.2, T.etsi, { ...or, size: 112 });
+  words("Et si tu ne vois pas encore", CX, 430, t, T.etsi, T.aube, { ...it, size: 88 });
+  words("le chemin…", CX, 550, t, T.lechemin - 0.2, T.aube, { ...or, size: 120 });
+  words("L’aube ne se lève jamais", CX, 430, t, T.aube, T.commence, { ...it, size: 92, backing: false });
+  words("d’un seul coup.", CX, 550, t, T.coup - 0.2, T.commence, { ...or, size: 112, backing: false });
+  words("Elle commence par", CX, 430, t, T.commence, T.avant, { ...it, size: 96, backing: false });
+  words("une lueur.", CX, 550, t, T.lueur - 0.2, T.avant, { ...or, size: 124, backing: false });
+  words("Puis le jour", CX, 430, t, T.avant, T.presse, { ...it, size: 96, backing: false });
+  words("prend toute sa place.", CX, 550, t, T.place - 0.2, T.presse, { ...or, size: 112, backing: false });
+  words("Ne te presse pas.", CX, 400, t, T.presse, T.jour, { ...it, size: 100 });
+  words("Avance à ton rythme.", CX, 520, t, T.rythme, T.jour, { ...it, size: 100 });
+  words("Accueille ce qui vient.", CX, 640, t, T.accueille, T.jour, { ...or, size: 100 });
+  words("Chaque nouveau jour", CX, 430, t, T.chaque, T.doucement, { ...it, size: 96 });
+  words("est une nouvelle possibilité.", CX, 550, t, T.possib - 0.2, T.doucement, { ...or, size: 112 });
+  words("Commence doucement,", CX, 430, t, T.doucement, T.bonne2, { ...it, size: 100 });
+  words("mais avec confiance.", CX, 550, t, T.confiance - 0.2, T.bonne2, { ...or, size: 112 });
+  words("Bonne année à toi", CX, 500, t, T.bonne2, 999, { color: C.gold, size: 130, step: 0.3 });
+  words("2027", CX, 650, t, T.bonne2 + 0.7, 999, { size: 130 });
+  words("Si ces mots te parlent,", CX, 830, t, T.envoie, T.fin + 1.0, { ...it, size: 84 });
+  words("partage-les.", CX, 940, t, T.partage, T.fin + 1.0, { ...or, size: 104 });
+}
+
+// ---------- rendu ----------
+function renderFrame(t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 1;
+  background();
+  ctx.save();
+  // respiration de caméra permanente
+  const s = 1 + 0.012 * Math.sin(t * 0.4);
+  ctx.translate(CX, CY); ctx.scale(s, s); ctx.translate(-CX, -CY);
+  drawStills(t);
+  ctx.restore();
+  scenes(t);
+  drawDust(t, 1.0 * (1 - env(t, RUP[0], RUP[1], 0.5, 0.9)));
+  burst(t, 0.15, 300, 470, 330, 7); burst(t, 1.1, 800, 400, 280, 11);
+  burst(t, T.bonne2 + 0.1, 330, 380, 360, 21); burst(t, T.bonne2 + 0.9, 780, 330, 310, 33); burst(t, T.fin + 1.0, 540, 360, 380, 45);
+  lessons(t);
+  // bandeau sombre en bas pour lire l'appel et la signature
+  const band = ctx.createLinearGradient(0, 900, 0, H), bk = ss(T.bonne2, T.bonne2 + 0.8, t);
+  band.addColorStop(0, "rgba(4,10,22,0)"); band.addColorStop(0.35, rgba(C.night, 0.6 * bk)); band.addColorStop(1, rgba(C.night, 0.75 * bk));
+  ctx.fillStyle = band; ctx.fillRect(0, 900, W, H - 900);
+  ctaIcons(t, 1150);
+  signature(t);
+  const vg = ctx.createRadialGradient(CX, CY, 500, CX, CY, 1250);
+  vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.45)");
+  ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+}
+
+window.DURATION = DURATION;
+window.renderFrame = renderFrame;
+window.prepare = async () => {};
+window.ready = doveReady.then(() => Promise.all([...new Set([...STILLS.map(s => s.id), "aube"])].map(async id => { IMG[id] = await loadImg(`visuels/${id}.jpg`); }))).then(() => Promise.all([
+  document.fonts.load('400 80px "Cormorant"'),
+  document.fonts.load('italic 400 80px "Cormorant"'),
+  document.fonts.load('300 40px "Montserrat"'),
+])).then(() => { renderFrame(0); return true; });
+
+if (!location.search.includes("render")) {
+  const t0 = performance.now();
+  window.ready.then(() => { const loop = () => { renderFrame(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); }; loop(); });
+}
+</script>
+</body>
+</html>

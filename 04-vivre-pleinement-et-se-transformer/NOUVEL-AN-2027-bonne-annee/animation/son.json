@@ -1,0 +1,81 @@
+{
+ "musique": {
+  "fichier": "sons/musique.mp3",
+  "db": -29,
+  "fondu_fin": 3
+ },
+ "effets": [
+  {
+   "fichier": "sons/lumieres.mp3",
+   "debut": 0.1,
+   "duree": 3,
+   "db": -31,
+   "fondu": 1,
+   "fondu_debut": 0.1
+  },
+  {
+   "fichier": "sons/lac.mp3",
+   "debut": 15.39,
+   "duree": 9.9,
+   "db": -36,
+   "fondu": 1.0,
+   "fondu_debut": 0.6
+  },
+  {
+   "fichier": "sons/nuit.mp3",
+   "debut": 60.11,
+   "duree": 6.9,
+   "db": -36,
+   "fondu": 1.0,
+   "fondu_debut": 0.6
+  },
+  {
+   "fichier": "sons/lumiere.mp3",
+   "debut": 71.25,
+   "duree": 3,
+   "db": -32,
+   "fondu": 1,
+   "fondu_debut": 0.2
+  },
+  {
+   "fichier": "sons/aube.mp3",
+   "debut": 76.43,
+   "duree": 10.5,
+   "db": -34,
+   "fondu": 2,
+   "fondu_debut": 0.6
+  },
+  {
+   "fichier": "sons/lac.mp3",
+   "debut": 85.9,
+   "duree": 6,
+   "db": -37,
+   "fondu": 1.0,
+   "fondu_debut": 0.6
+  },
+  {
+   "fichier": "sons/aube.mp3",
+   "debut": 88.92,
+   "duree": 10.5,
+   "db": -35,
+   "fondu": 2,
+   "fondu_debut": 0.6
+  },
+  {
+   "fichier": "sons/lumieres.mp3",
+   "debut": 103.92,
+   "duree": 3,
+   "db": -30,
+   "fondu": 1,
+   "fondu_debut": 0.1
+  },
+  {
+   "fichier": "sons/cloche.mp3",
+   "debut": 112.96,
+   "duree": 3.7,
+   "db": -29,
+   "fondu": 1.5,
+   "fondu_debut": 0.1
+  }
+ ]
+}
