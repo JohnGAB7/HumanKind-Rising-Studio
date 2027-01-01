@@ -1,6 +1,6 @@
 # Voix off — FB24 « Garde le cap » (format long, v1 du 01/01/2027)
 
-Statut : **à valider par John. Aucune voix générée.** Adaptation originale HumanKind Rising, pas une citation.
+Statut : texte et voix accordés par John le 01/01/2027, vidéo rendue. Adaptation originale HumanKind Rising, pas une citation.
 
 ## Texte
 
