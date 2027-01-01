@@ -1,6 +1,6 @@
-# Voix off : vœux de Nouvel An 2027 (v1 du 01/01/2027)
+# Voix off : vœux de Nouvel An 2027 
 
-Vœux de la chaîne, demandés par John pour ses contacts et ses pages. Texte original, sans enseignement source. Format court vertical. Texte et voix validés par John le 01/01/2027 à 2 h 14.
+Vœux de la chaîne, demandés par John pour ses contacts et ses pages. Texte original, sans enseignement source. Format court vertical. Texte définitif : la version 2, écrite par John.
 
 ## Texte v1
 
@@ -33,24 +33,37 @@ Envoie ces vœux à quelqu'un que tu aimes.
 | Année | « 2027 » à l'écran seulement | Évite une lecture de nombre par la voix. |
 | Appel | « Envoie ces vœux à quelqu'un que tu aimes. » | Une seule action, le partage. |
 
-## Version balisée pour ElevenLabs
+## Version 2 : texte écrit par John (01/01/2027, 2 h 16), texte définitif
 
-```
-Bonne année, à toi. <break time="0.9s" />
+Remplace la v1, dont la voix n'a jamais été générée. Repris mot pour mot, sans l'émoji ni la mise en forme.
 
-À toi qui commences l'année le cœur léger. <break time="0.4s" /> Et à toi qui la commences le cœur lourd. <break time="0.9s" />
+Bonne année, à toi.
 
-À toi qui as mille projets. <break time="0.4s" /> Et à toi qui veux seulement souffler un peu. <break time="0.9s" />
+À toi qui commences cette année le cœur léger.
+Et à toi qui la commences avec le cœur un peu lourd.
 
-Que cette année te soit douce. <break time="0.9s" />
+À toi qui portes mille rêves et mille projets.
+Et à toi qui, pour l'instant, souhaites simplement retrouver ton souffle, un peu de calme et de sérénité.
 
-Qu'elle t'apporte la santé, la paix, et du temps avec ceux que tu aimes. <break time="0.9s" />
+À toi qui sais où tu vas.
+Et à toi qui avances encore sans trop savoir quel chemin emprunter.
 
-Et si tu ne vois pas encore le chemin, souviens-toi : l'aube ne se lève jamais d'un seul coup. <break time="0.4s" /> Elle commence par un peu de lumière. <break time="0.9s" />
+Que cette nouvelle année te soit douce.
+Qu'elle t'apporte la santé, la paix intérieure, la force dans les épreuves et de précieux moments auprès de ceux que tu aimes.
 
-Commence doucement, toi aussi. <break time="0.9s" />
+Que tu trouves des raisons de sourire, même dans les jours ordinaires, et que la vie te réserve de belles surprises, parfois là où tu ne les attends pas.
 
-Bonne année. <break time="0.9s" />
+Et si, aujourd'hui, tu ne vois pas encore le chemin, souviens-toi d'une chose : l'aube ne se lève jamais d'un seul coup. Elle commence discrètement, par une lueur à peine perceptible, avant de laisser le jour prendre toute sa place.
 
-Envoie ces vœux à quelqu'un que tu aimes.
-```
+Alors, ne te presse pas.
+Avance à ton rythme.
+Accueille ce qui vient.
+Et surtout, n'oublie pas que chaque nouveau jour est une nouvelle possibilité.
+
+Commence doucement, mais commence avec confiance.
+
+Bonne année à toi.
+
+Si ces mots te parlent, partage-les avec quelqu'un à qui tu souhaites une belle année.
+
+La version balisée est dans `animation/voix-off-elevenlabs.txt`.
