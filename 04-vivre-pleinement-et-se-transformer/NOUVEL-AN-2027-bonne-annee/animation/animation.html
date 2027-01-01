@@ -20,11 +20,7 @@
 // T = repères de la voix (premier mot de chaque groupe), lus dans voix-off-mots.json.
 // Images : Pixabay (licence Pixabay), voir candidats/credits.json.
 // Rupture : le brouillard s'éteint, une ligne d'or paraît à l'horizon, puis l'aube se lève peu à peu.
-const T = {
-  toi: 1.5, leger: 3.45, cLeger: 5.4, lourd: 6.9, cLourd: 9.2, projets: 11.0, mille: 12.0, souffler: 13.6, sPeu: 15.6,
-  annee: 17.9, douce: 19.2, sante: 21.0, paix: 23.0, temps: 24.0, chemin: 27.6, souviens: 30.0, aube: 31.4, coup: 33.6,
-  lumiere: 35.0, peu: 36.2, doucement: 38.8, aussi: 40.0, bonne2: 41.8, envoie: 43.9, quelquun: 45.0, fin: 46.3,
-};
+const T = { toi: 1.32, leger: 3.53, cLeger: 5.38, lourd: 7.23, cLourd: 9.32, reves: 12.15, mille: 13.02, souffle: 15.69, retrouver: 18.88, sais: 25.09, ouvas: 25.88, avances: 27.59, savoir: 29.7, annee: 34.06, douce: 35.34, sante: 37.68, paix: 39.44, force: 41.57, epreuves: 42.46, moments: 44.26, aupres: 45.12, sourire: 48.36, meme: 50.93, surprises: 53.64, parfois: 56.91, etsi: 60.41, lechemin: 63.36, aube: 67.73, coup: 69.1, commence: 71.25, lueur: 74.08, avant: 76.73, place: 78.28, presse: 81.2, rythme: 84.16, accueille: 86.75, jour: 89.22, chaque: 91.86, possib: 93.86, doucement: 97.28, confiance: 100.76, bonne2: 103.82, envoie: 106.63, partage: 108.53, fin: 111.76 };
 const HOOK_END = T.leger - 0.55;
 const W = 1080, H = 1920, CX = 540, CY = 960, DURATION = Math.round((T.fin + 5.0) * 10) / 10;
 // Zone sûre TikTok / Reels / Shorts (charte Actu-Basics, 19/12/2026) : textes dans x 90–890, y 250–1440.
@@ -101,15 +97,22 @@ function words(str, x, y, t, t0, t1, opts = {}) {
 
 // ---------- images fixes animées (zoom, dérive) ----------
 const STILLS = [
-  { id: "feux",     a: -0.6, b: T.leger + 0.1, fi: 0.01, fo: 0.6, z: [1.40, 1.08], dx: [0, 0], dy: [-60, 0], rot: [0.02, 0], ease: "out" },
-  { id: "leger",    a: T.leger - 0.5, b: T.lourd + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [-30, 40], rot: [0, 0] },
-  { id: "lourd",    a: T.lourd - 0.5, b: T.projets + 0.1, fi: 0.6, fo: 0.6, z: [1.16, 1.05], dx: [15, -10], dy: [0, 0], rot: [0, 0] },
-  { id: "projets",  a: T.projets - 0.5, b: T.souffler + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.17], dx: [-20, 10], dy: [0, 0], rot: [-0.01, 0.008] },
-  { id: "souffler", a: T.souffler - 0.5, b: T.annee + 0.1, fi: 0.6, fo: 0.6, z: [1.17, 1.05], dx: [0, 0], dy: [10, -20], rot: [0, 0] },
-  { id: "douce",    a: T.annee - 0.5, b: T.sante + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.15], dx: [0, 0], dy: [20, -10], rot: [0, 0] },
-  { id: "ensemble", a: T.sante - 0.5, b: T.chemin + 0.1, fi: 0.6, fo: 0.6, z: [1.18, 1.04], dx: [0, 0], dy: [0, 10], rot: [0.01, 0] },
-  { id: "chemin",   a: T.chemin - 0.5, b: T.aube + 0.1, fi: 0.6, fo: 0.9, z: [1.04, 1.24], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
-  { id: "feux",     a: T.bonne2 - 0.5, b: 99, fi: 0.9, fo: 0.01, z: [1.04, 1.14], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "feux", a: -0.6, b: T.leger + 0.1, fi: 0.01, fo: 0.6, z: [1.4, 1.08], dx: [0, 0], dy: [0, -60], rot: [0, 0], ease: "out" },
+  { id: "leger", a: T.leger - 0.5, b: T.lourd + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [-30, 40], rot: [0, 0] },
+  { id: "lourd", a: T.lourd - 0.5, b: T.reves + 0.1, fi: 0.6, fo: 0.6, z: [1.16, 1.05], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "projets", a: T.reves - 0.5, b: T.souffle + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.17], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "souffler", a: T.souffle - 0.5, b: T.sais + 0.1, fi: 0.6, fo: 0.6, z: [1.17, 1.05], dx: [0, 0], dy: [10, -20], rot: [0, 0] },
+  { id: "phare", a: T.sais - 0.5, b: T.avances + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [0, -20], rot: [0, 0] },
+  { id: "chemin", a: T.avances - 0.5, b: T.annee + 0.1, fi: 0.6, fo: 0.6, z: [1.04, 1.2], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "douce", a: T.annee - 0.5, b: T.force + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [20, -10], rot: [0, 0] },
+  { id: "force", a: T.force - 0.5, b: T.moments + 0.1, fi: 0.6, fo: 0.6, z: [1.15, 1.05], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "ensemble", a: T.moments - 0.5, b: T.sourire + 0.1, fi: 0.6, fo: 0.6, z: [1.18, 1.05], dx: [0, 0], dy: [0, 10], rot: [0, 0] },
+  { id: "sourire", a: T.sourire - 0.5, b: T.surprises + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.16], dx: [0, 0], dy: [10, -10], rot: [0, 0] },
+  { id: "surprises", a: T.surprises - 0.5, b: T.etsi + 0.1, fi: 0.6, fo: 0.6, z: [1.16, 1.05], dx: [0, 0], dy: [-20, 20], rot: [0, 0] },
+  { id: "brume", a: T.etsi - 0.5, b: T.aube + 0.1, fi: 0.6, fo: 0.6, z: [1.04, 1.22], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
+  { id: "rythme", a: T.presse - 0.5, b: T.jour + 0.1, fi: 0.6, fo: 0.6, z: [1.05, 1.18], dx: [0, 0], dy: [0, -20], rot: [0, 0] },
+  { id: "jour", a: T.jour - 0.5, b: T.bonne2 + 0.1, fi: 0.6, fo: 0.6, z: [1.16, 1.04], dx: [0, 0], dy: [-20, 20], rot: [0, 0] },
+  { id: "feux", a: T.bonne2 - 0.5, b: 999, fi: 0.9, fo: 0.01, z: [1.04, 1.14], dx: [0, 0], dy: [0, 0], rot: [0, 0] },
 ];
 
 // ---------- éléments ----------
@@ -144,7 +147,7 @@ function burst(t, t0, x, y, size, seed) {
 }
 
 // Rupture — nuit, une ligne d'or à l'horizon, puis la photo « aube » se dévoile depuis le soleil.
-const RUP = [T.aube - 0.7, T.bonne2 + 0.2];
+const RUP = [T.aube - 0.7, T.presse + 0.2];
 const SUN = { x: 540, y: 1010 };   // position de la lumière dans visuels/aube.jpg
 const room = document.createElement("canvas"); room.width = W; room.height = H;
 const rctx = room.getContext("2d");
@@ -154,9 +157,9 @@ function scenes(t) {
   ctx.save(); ctx.globalAlpha = a;
   ctx.fillStyle = rgba([3, 6, 14], 1); ctx.fillRect(0, 0, W, H);
   const im = IMG.aube, line = ss(T.aube + 0.2, T.aube + 1.8, t);
-  const rise = 0.30 * ss(T.aube + 0.6, T.lumiere, t) + 0.30 * ss(T.lumiere, T.doucement, t) + 0.40 * ss(T.doucement - 0.2, T.bonne2 - 0.4, t);
+  const rise = 0.14 * ss(T.aube + 0.6, T.commence, t) + 0.18 * ss(T.commence, T.avant, t) + 0.68 * ss(T.avant - 0.1, T.presse - 0.5, t);
   if (im) {
-    const z = lerp(1.0, 1.08, ss(T.aube, T.bonne2, t)), rx = 380 + 1700 * rise, ry = 60 + 1900 * rise;
+    const z = lerp(1.0, 1.08, ss(T.aube, T.presse, t)), rx = 380 + 1700 * rise, ry = 60 + 1900 * rise;
     rctx.setTransform(1, 0, 0, 1, 0, 0);
     rctx.globalCompositeOperation = "source-over"; rctx.clearRect(0, 0, W, H);
     rctx.translate(SUN.x, SUN.y); rctx.scale(z, z); rctx.translate(-SUN.x, -SUN.y);
@@ -207,7 +210,7 @@ function drawStills(t) {
 
 
 // Pictogrammes de l'appel (cœur, partage, abonnement), comme dans la 003
-const CTA = [T.envoie, T.envoie + 0.4, T.envoie + 0.8], CTA_OUT = [T.fin + 0.9, T.fin + 1.4];
+const CTA = [T.partage, T.partage + 0.4, T.partage + 0.8], CTA_OUT = [T.fin + 0.9, T.fin + 1.4];
 function ctaIcons(t, y) {
   const items = [["heart", "J'AIME"], ["share", "PARTAGER"], ["plus", "S'ABONNER"]];
   items.forEach(([kind, label], i) => {
@@ -280,31 +283,50 @@ function hook(t) {
 function lessons(t) {
   hook(t);
   const it = { style: "italic" }, or = { style: "italic", color: C.gold };
-  words("À toi qui commences l’année", CX, 430, t, T.leger, T.lourd, { ...it, size: 88 });
-  words("le cœur léger.", CX, 550, t, T.cLeger - 0.25, T.lourd, { ...or, size: 116 });
-  words("Et à toi qui la commences", CX, 430, t, T.lourd, T.projets, { ...it, size: 88 });
-  words("le cœur lourd.", CX, 550, t, T.cLourd - 0.25, T.projets, { ...or, size: 116 });
-  words("À toi qui as", CX, 430, t, T.projets, T.souffler, { ...it, size: 96 });
-  words("mille projets.", CX, 550, t, T.mille - 0.2, T.souffler, { ...or, size: 116 });
-  words("Et à toi qui veux seulement", CX, 430, t, T.souffler, T.annee, { ...it, size: 88 });
-  words("souffler un peu.", CX, 550, t, T.sPeu - 0.3, T.annee, { ...or, size: 112, step: 0.24 });
-  words("Que cette année", CX, 430, t, T.annee, T.sante, { ...it, size: 100 });
-  words("te soit douce.", CX, 555, t, T.douce - 0.35, T.sante, { ...or, size: 120 });
-  words("La santé.", CX, 400, t, T.sante + 0.4, T.chemin, { ...it, size: 100 });
-  words("La paix.", CX, 520, t, T.paix - 0.2, T.chemin, { ...it, size: 100 });
-  words("Du temps avec ceux que tu aimes.", CX, 645, t, T.temps - 0.1, T.chemin, { ...or, size: 88 });
-  words("Et si tu ne vois pas encore", CX, 430, t, T.chemin, T.aube - 0.1, { ...it, size: 88 });
-  words("le chemin…", CX, 550, t, T.chemin + 1.2, T.aube - 0.1, { ...or, size: 120 });
-  words("L’aube ne se lève jamais", CX, 430, t, T.aube, T.lumiere, { ...it, size: 92, backing: false });
-  words("d’un seul coup.", CX, 550, t, T.coup - 0.4, T.lumiere, { ...or, size: 112, backing: false });
-  words("Elle commence par", CX, 430, t, T.lumiere, T.doucement, { ...it, size: 96, backing: false });
-  words("un peu de lumière.", CX, 550, t, T.peu - 0.2, T.doucement, { ...or, size: 108, backing: false, step: 0.24 });
-  words("Commence doucement,", CX, 430, t, T.doucement, T.bonne2, { ...it, size: 100, backing: false });
-  words("toi aussi.", CX, 555, t, T.aussi - 0.2, T.bonne2, { ...or, size: 120, backing: false });
-  words("Bonne année", CX, 500, t, T.bonne2, 99, { color: C.gold, size: 150, step: 0.35 });
-  words("2027", CX, 650, t, T.bonne2 + 0.7, 99, { size: 130, spacing: 0 });
-  words("Envoie ces vœux", CX, 830, t, T.envoie, T.fin + 1.0, { ...it, size: 84 });
-  words("à quelqu’un que tu aimes.", CX, 935, t, T.quelquun, T.fin + 1.0, { ...it, size: 84 });
+  words("À toi qui commences", CX, 430, t, T.leger, T.lourd, { ...it, size: 92 });
+  words("le cœur léger.", CX, 550, t, T.cLeger - 0.2, T.lourd, { ...or, size: 116 });
+  words("Et à toi qui la commences", CX, 430, t, T.lourd, T.reves, { ...it, size: 88 });
+  words("le cœur un peu lourd.", CX, 550, t, T.cLourd - 0.2, T.reves, { ...or, size: 112 });
+  words("À toi qui portes", CX, 430, t, T.reves, T.souffle, { ...it, size: 92 });
+  words("mille rêves, mille projets.", CX, 550, t, T.mille - 0.2, T.souffle, { ...or, size: 112 });
+  words("Et à toi qui souhaites", CX, 430, t, T.souffle, T.sais, { ...it, size: 92 });
+  words("retrouver ton souffle.", CX, 550, t, T.retrouver - 0.2, T.sais, { ...or, size: 112 });
+  words("un peu de calme, de sérénité.", CX, 660, t, T.retrouver + 2.1, T.sais, { ...it, size: 84 });
+  words("À toi qui sais", CX, 430, t, T.sais, T.avances, { ...it, size: 96 });
+  words("où tu vas.", CX, 550, t, T.ouvas - 0.2, T.avances, { ...or, size: 120 });
+  words("Et à toi qui cherches", CX, 430, t, T.avances, T.annee, { ...it, size: 92 });
+  words("encore ton chemin.", CX, 550, t, T.savoir - 0.2, T.annee, { ...or, size: 112 });
+  words("Que cette nouvelle année", CX, 430, t, T.annee, T.sante, { ...it, size: 92 });
+  words("te soit douce.", CX, 550, t, T.douce - 0.2, T.sante, { ...or, size: 120 });
+  words("La santé.", CX, 430, t, T.sante, T.force, { ...it, size: 104 });
+  words("La paix intérieure.", CX, 550, t, T.paix, T.force, { ...or, size: 112 });
+  words("La force", CX, 430, t, T.force, T.moments, { ...it, size: 104 });
+  words("dans les épreuves.", CX, 550, t, T.epreuves - 0.2, T.moments, { ...or, size: 112 });
+  words("De précieux moments", CX, 430, t, T.moments, T.sourire, { ...it, size: 96 });
+  words("avec ceux que tu aimes.", CX, 550, t, T.aupres - 0.2, T.sourire, { ...or, size: 112 });
+  words("Des raisons de sourire,", CX, 430, t, T.sourire, T.surprises, { ...it, size: 92 });
+  words("même les jours ordinaires.", CX, 550, t, T.meme - 0.2, T.surprises, { ...or, size: 112 });
+  words("Et de belles surprises,", CX, 800, t, T.surprises, T.etsi, { ...it, size: 92 });
+  words("là où tu ne les attends pas.", CX, 920, t, T.parfois - 0.2, T.etsi, { ...or, size: 112 });
+  words("Et si tu ne vois pas encore", CX, 430, t, T.etsi, T.aube, { ...it, size: 88 });
+  words("le chemin…", CX, 550, t, T.lechemin - 0.2, T.aube, { ...or, size: 120 });
+  words("L’aube ne se lève jamais", CX, 430, t, T.aube, T.commence, { ...it, size: 92, backing: false });
+  words("d’un seul coup.", CX, 550, t, T.coup - 0.2, T.commence, { ...or, size: 112, backing: false });
+  words("Elle commence par", CX, 430, t, T.commence, T.avant, { ...it, size: 96, backing: false });
+  words("une lueur.", CX, 550, t, T.lueur - 0.2, T.avant, { ...or, size: 124, backing: false });
+  words("Puis le jour", CX, 430, t, T.avant, T.presse, { ...it, size: 96, backing: false });
+  words("prend toute sa place.", CX, 550, t, T.place - 0.2, T.presse, { ...or, size: 112, backing: false });
+  words("Ne te presse pas.", CX, 400, t, T.presse, T.jour, { ...it, size: 100 });
+  words("Avance à ton rythme.", CX, 520, t, T.rythme, T.jour, { ...it, size: 100 });
+  words("Accueille ce qui vient.", CX, 640, t, T.accueille, T.jour, { ...or, size: 100 });
+  words("Chaque nouveau jour", CX, 430, t, T.chaque, T.doucement, { ...it, size: 96 });
+  words("est une nouvelle possibilité.", CX, 550, t, T.possib - 0.2, T.doucement, { ...or, size: 112 });
+  words("Commence doucement,", CX, 430, t, T.doucement, T.bonne2, { ...it, size: 100 });
+  words("mais avec confiance.", CX, 550, t, T.confiance - 0.2, T.bonne2, { ...or, size: 112 });
+  words("Bonne année à toi", CX, 500, t, T.bonne2, 999, { color: C.gold, size: 130, step: 0.3 });
+  words("2027", CX, 650, t, T.bonne2 + 0.7, 999, { size: 130 });
+  words("Si ces mots te parlent,", CX, 830, t, T.envoie, T.fin + 1.0, { ...it, size: 84 });
+  words("partage-les.", CX, 940, t, T.partage, T.fin + 1.0, { ...or, size: 104 });
 }
 
 // ---------- rendu ----------
