@@ -1,6 +1,6 @@
 # Voix off : vœux de Nouvel An 2027 (v1 du 01/01/2027)
 
-Vœux de la chaîne, demandés par John pour ses contacts et ses pages. Texte original, sans enseignement source. Format court vertical. **Voix en attente de l'accord de John.**
+Vœux de la chaîne, demandés par John pour ses contacts et ses pages. Texte original, sans enseignement source. Format court vertical. Texte et voix validés par John le 01/01/2027 à 2 h 14.
 
 ## Texte v1
 
@@ -33,7 +33,7 @@ Envoie ces vœux à quelqu'un que tu aimes.
 | Année | « 2027 » à l'écran seulement | Évite une lecture de nombre par la voix. |
 | Appel | « Envoie ces vœux à quelqu'un que tu aimes. » | Une seule action, le partage. |
 
-## Version balisée pour ElevenLabs (à copier dans `animation/voix-off-elevenlabs.txt` après l'accord de John)
+## Version balisée pour ElevenLabs
 
 ```
 Bonne année, à toi. <break time="0.9s" />
