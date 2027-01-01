@@ -1,0 +1,443 @@
+{
+ "titre": "GARDE LE CAP",
+ "serie": "LA VIE, ICI · ÉPISODE 24",
+ "hook": [
+  {
+   "t": "Il fait encore nuit.",
+   "size": 120
+  },
+  {
+   "t": "Le réveil sonne.",
+   "size": 120,
+   "gold": true
+  }
+ ],
+ "hook_fin": "le réveil sonne",
+ "generique": "Si tu as déjà",
+ "images": [
+  {
+   "id": "reveil3"
+  },
+  {
+   "id": "lit1",
+   "at": "Tu t'assieds"
+  },
+  {
+   "id": "fenetre1",
+   "at": "Et une petite voix"
+  },
+  {
+   "id": "porte1",
+   "at": "Elle n'a pas"
+  },
+  {
+   "id": "lit1",
+   "at": "Et le lit"
+  },
+  {
+   "id": "ciel3",
+   "at": "Si tu as"
+  },
+  {
+   "id": "ancre3",
+   "at": "Une part de toi"
+  },
+  {
+   "id": "coquillage1",
+   "at": "C'est l'instinct"
+  },
+  {
+   "id": "galaxie2",
+   "at": "Et une autre part"
+  },
+  {
+   "id": "ancre3",
+   "at": "L'une serre"
+  },
+  {
+   "id": "tempete3",
+   "at": "Alors à chaque"
+  },
+  {
+   "id": "calme4",
+   "at": "Comprends-moi bien"
+  },
+  {
+   "id": "galaxie2",
+   "at": "C'est seulement"
+  },
+  {
+   "id": "voile1",
+   "at": "Regarde un voilier"
+  },
+  {
+   "id": "voile4",
+   "at": "Le vent le pousse"
+  },
+  {
+   "id": "voilier3",
+   "at": "Deux forces"
+  },
+  {
+   "id": "port1",
+   "at": "Ton doute n'est"
+  },
+  {
+   "id": "tempete1",
+   "at": "Souvent on attend"
+  },
+  {
+   "id": "boussole3",
+   "at": "regarder la boussole"
+  },
+  {
+   "id": "tempete3",
+   "at": "La douleur peut"
+  },
+  {
+   "id": "etoile3",
+   "at": "Et tu n'es"
+  },
+  {
+   "id": "calme4",
+   "at": "On peut aussi"
+  },
+  {
+   "id": "maison2",
+   "at": "D'accord mais"
+  },
+  {
+   "id": "horizon1",
+   "at": "Le chemin n'est"
+  },
+  {
+   "id": "fenetre1",
+   "at": "Dix minutes de"
+  },
+  {
+   "id": "sillage2",
+   "at": "Mais si tu"
+  },
+  {
+   "id": "ciel3",
+   "at": "Ce qui compte"
+  },
+  {
+   "id": "pain2",
+   "at": "Tu manges"
+  },
+  {
+   "id": "atelier2",
+   "at": "Tu travailles"
+  },
+  {
+   "id": "jouets3",
+   "at": "Ton enfant te"
+  },
+  {
+   "id": "barre1",
+   "at": "Tout peut changer"
+  },
+  {
+   "id": "boussole3",
+   "at": "Alors une proposition"
+  },
+  {
+   "id": "carnet3",
+   "at": "Un seul mot"
+  },
+  {
+   "id": "porte1",
+   "at": "Puis prends trois"
+  },
+  {
+   "id": "assiette1",
+   "at": "laver une assiette"
+  },
+  {
+   "id": "carnet3",
+   "at": "Et avant chacun"
+  },
+  {
+   "id": "barre1",
+   "at": "Un marin ne"
+  },
+  {
+   "id": "tempete3",
+   "at": "Peut-être qu'on ne"
+  },
+  {
+   "id": "galaxie2",
+   "at": "On se décourage parce"
+  },
+  {
+   "id": "horizon4",
+   "at": "Garde la tienne"
+  },
+  {
+   "id": "etoile3",
+   "at": "Et toi quelle"
+  }
+ ],
+ "textes": [
+  {
+   "t": "Quelques minutes de silence",
+   "at": "Tu t'assieds"
+  },
+  {
+   "t": "« À quoi bon ? »",
+   "at": "à quoi bon",
+   "size": 120,
+   "gold": true
+  },
+  {
+   "t": "Vu du dehors, c'est un peu fou.",
+   "at": "Vu du dehors"
+  },
+  {
+   "t": "Personne n'applaudit.",
+   "at": "personne n'applaudit"
+  },
+  {
+   "t": "Une part de toi se protège.",
+   "at": "Une part de toi",
+   "y": 470
+  },
+  {
+   "t": "L'autre veut s'ouvrir.",
+   "at": "Et une autre part",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Plus vaste que ce petit « moi »",
+   "at": "devenir plus vaste"
+  },
+  {
+   "t": "L'une serre.",
+   "at": "L'une serre",
+   "y": 470,
+   "size": 100
+  },
+  {
+   "t": "L'autre desserre.",
+   "at": "L'autre desserre",
+   "y": 600,
+   "size": 100,
+   "gold": true
+  },
+  {
+   "t": "Alors, à chaque pas, tu doutes.",
+   "at": "Alors à chaque"
+  },
+  {
+   "t": "S'ouvrir n'est pas se détruire.",
+   "at": "s'ouvrir ce n'est",
+   "gold": true
+  },
+  {
+   "t": "Cesser de se croire au centre",
+   "at": "C'est seulement"
+  },
+  {
+   "t": "Le vent pousse.",
+   "at": "Le vent le pousse",
+   "y": 470,
+   "size": 100
+  },
+  {
+   "t": "La quille résiste.",
+   "at": "Sous l'eau la",
+   "y": 600,
+   "size": 100
+  },
+  {
+   "t": "Deux forces contraires…",
+   "at": "Deux forces"
+  },
+  {
+   "t": "… qui font avancer",
+   "at": "Bien réglées elles",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Ton doute n'est pas une erreur de route.",
+   "at": "Ton doute n'est",
+   "y": 470
+  },
+  {
+   "t": "Tu as quitté le port.",
+   "at": "tu as quitté",
+   "y": 600,
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "On attend la tempête…",
+   "at": "Souvent on attend"
+  },
+  {
+   "t": "… pour regarder la boussole",
+   "at": "pour regarder la",
+   "gold": true
+  },
+  {
+   "t": "Personne ne mérite ses tempêtes.",
+   "at": "Mais personne ne"
+  },
+  {
+   "t": "Apprendre par temps calme",
+   "at": "On peut aussi",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Faut-il tout quitter ?",
+   "at": "faut-il tout",
+   "size": 110
+  },
+  {
+   "t": "Non.",
+   "at": "Non le chemin",
+   "size": 130,
+   "gold": true
+  },
+  {
+   "t": "Le chemin passe au milieu de ta vie.",
+   "at": "Il passe au",
+   "gold": true
+  },
+  {
+   "t": "Naviguer à temps partiel",
+   "at": "tu navigues à"
+  },
+  {
+   "t": "Pas en faire plus. Être là.",
+   "at": "ce n'est pas d'en",
+   "gold": true
+  },
+  {
+   "t": "Manger… avec gratitude",
+   "at": "Tu manges"
+  },
+  {
+   "t": "Travailler… avec soin",
+   "at": "Tu travailles"
+  },
+  {
+   "t": "Un maître de patience",
+   "at": "Voilà ton maître",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Tout peut changer.",
+   "at": "Tout peut changer",
+   "size": 110
+  },
+  {
+   "t": "Une proposition pour cette semaine",
+   "at": "Alors une proposition"
+  },
+  {
+   "t": "Choisis ton cap. Un seul mot.",
+   "at": "Choisis ton cap",
+   "gold": true
+  },
+  {
+   "t": "Présence. Douceur. Vérité.",
+   "at": "Présence",
+   "size": 100
+  },
+  {
+   "t": "Trois gestes de tous les jours",
+   "at": "Puis prends trois"
+  },
+  {
+   "t": "Avant chacun, redis-toi ce mot.",
+   "at": "Et avant chacun",
+   "gold": true
+  },
+  {
+   "t": "Tu vas oublier. C'est normal.",
+   "at": "Tu vas oublier"
+  },
+  {
+   "t": "Un cap, ça se corrige.",
+   "at": "Un marin ne",
+   "y": 470
+  },
+  {
+   "t": "Sans cesse. Sans se fâcher.",
+   "at": "sans cesse sans",
+   "y": 600,
+   "gold": true
+  },
+  {
+   "t": "Le chemin n'est pas trop long.",
+   "at": "Peut-être qu'on ne"
+  },
+  {
+   "t": "On change d'étoile tous les soirs.",
+   "at": "On se décourage parce",
+   "gold": true
+  },
+  {
+   "t": "Garde la tienne.",
+   "at": "Garde la tienne",
+   "size": 110
+  },
+  {
+   "t": "Possible. Dans cette vie.",
+   "at": "devient possible",
+   "gold": true,
+   "size": 100
+  },
+  {
+   "t": "Quelle est ton étoile ?",
+   "at": "quelle est ton",
+   "gold": true,
+   "size": 120,
+   "fin": "Si cet épisode t'a parlé"
+  }
+ ],
+ "chapitres": [
+  {
+   "label": "I · LE TIRAILLEMENT",
+   "at": "Une part de toi",
+   "fin": "Regarde un voilier"
+  },
+  {
+   "label": "II · LE VOILIER",
+   "at": "Regarde un voilier",
+   "fin": "D'accord mais alors"
+  },
+  {
+   "label": "III · AU MILIEU DE TA VIE",
+   "at": "D'accord mais alors",
+   "fin": "Imagine la mer"
+  }
+ ],
+ "rupture": {
+  "fin": "Tout peut changer",
+  "reperes": {
+   "mer": "Imagine la mer",
+   "bateau": "Un petit bateau",
+   "g1": "À gauche puis",
+   "d": "Puis à droite",
+   "g2": "Puis encore à",
+   "perdu": "On le croirait",
+   "bord": "Mais à bord",
+   "etoile": "toujours la même"
+  }
+ },
+ "mot": {
+  "avant": "Une seule chose ne change pas…",
+  "at": "le cap",
+  "t": "le cap",
+  "fin": "Alors une proposition"
+ },
+ "appel": "Si cet épisode t'a parlé",
+ "appel_texte": "Partage-le à quelqu'un qui doute en chemin."
+}
